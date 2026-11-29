@@ -1384,12 +1384,42 @@
       "a": "q195_preregistro_o4c_d3_v5p4",
       "de": "q200_persistencia_v54_tejido38",
       "tipo": "recoge"
+    },
+    {
+      "de": "q203_actualizacion_drive_v55",
+      "a": "q198_actualizacion_drive_v54",
+      "tipo": "recoge"
+    },
+    {
+      "de": "q203_actualizacion_drive_v55",
+      "a": "q195_preregistro_o4c_d3_v5p4",
+      "tipo": "recoge"
+    },
+    {
+      "de": "q204_persistencia_v55_tejido39",
+      "a": "q200_persistencia_v54_tejido38",
+      "tipo": "recoge"
+    },
+    {
+      "de": "q204_persistencia_v55_tejido39",
+      "a": "q199_decimosexto_ancla_gw250118",
+      "tipo": "recoge"
+    },
+    {
+      "de": "q205_decimoseptimo_ancla_gw240515",
+      "a": "q166_decimo_ancla_cribado",
+      "tipo": "recoge"
+    },
+    {
+      "de": "q205_decimoseptimo_ancla_gw240515",
+      "a": "q199_decimosexto_ancla_gw250118",
+      "tipo": "recoge"
     }
   ],
   "fecha": "2026-11-26",
   "huerfanos": [],
-  "n_aristas": 277,
-  "n_nodos": 157,
+  "n_aristas": 283,
+  "n_nodos": 160,
   "nodos": [
     {
       "id": "rh_vigilancia",
@@ -2017,6 +2047,18 @@
     },
     {
       "id": "q200_persistencia_v54_tejido38",
+      "tipo": "frente"
+    },
+    {
+      "id": "q203_actualizacion_drive_v55",
+      "tipo": "frente"
+    },
+    {
+      "id": "q204_persistencia_v55_tejido39",
+      "tipo": "frente"
+    },
+    {
+      "id": "q205_decimoseptimo_ancla_gw240515",
       "tipo": "frente"
     }
   ]
