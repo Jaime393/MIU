@@ -1154,12 +1154,62 @@
       "a": "q173_undecimo_ancla_gw241130",
       "de": "q175_preregistro_o4c_d3_v5p0",
       "tipo": "recoge"
+    },
+    {
+      "a": "q175_preregistro_o4c_d3_v5p0",
+      "de": "q178_persistencia_v50_tejido33",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q172_persistencia_v49_tejido31",
+      "de": "q178_persistencia_v50_tejido33",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q164_actualizacion_drive_v48",
+      "de": "q179_actualizacion_drive_v50",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q178_persistencia_v50_tejido33",
+      "de": "q179_actualizacion_drive_v50",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q166_decimo_ancla_cribado",
+      "de": "q180_duodecimo_ancla_gw241210",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q173_undecimo_ancla_gw241130",
+      "de": "q180_duodecimo_ancla_gw241210",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q178_persistencia_v50_tejido33",
+      "de": "q181_adenda_34",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q180_duodecimo_ancla_gw241210",
+      "de": "q181_adenda_34",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q180_duodecimo_ancla_gw241210",
+      "de": "q181_preregistro_o4c_d3_v5p1",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q175_preregistro_o4c_d3_v5p0",
+      "de": "q181_preregistro_o4c_d3_v5p1",
+      "tipo": "recoge"
     }
   ],
   "fecha": "2026-11-26",
   "huerfanos": [],
-  "n_aristas": 231,
-  "n_nodos": 134,
+  "n_aristas": 241,
+  "n_nodos": 139,
   "nodos": [
     {
       "id": "rh_vigilancia",
@@ -1695,6 +1745,26 @@
     },
     {
       "id": "q175_preregistro_o4c_d3_v5p0",
+      "tipo": "frente"
+    },
+    {
+      "id": "q178_persistencia_v50_tejido33",
+      "tipo": "frente"
+    },
+    {
+      "id": "q179_actualizacion_drive_v50",
+      "tipo": "frente"
+    },
+    {
+      "id": "q180_duodecimo_ancla_gw241210",
+      "tipo": "frente"
+    },
+    {
+      "id": "q181_adenda_34",
+      "tipo": "frente"
+    },
+    {
+      "id": "q181_preregistro_o4c_d3_v5p1",
       "tipo": "frente"
     }
   ]

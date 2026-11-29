@@ -1,12 +1,12 @@
 {
-  "apartados_nuevos": 40,
-  "apartados_total": 88,
+  "apartados_nuevos": 42,
+  "apartados_total": 90,
   "conflictos_abiertos": 4,
   "conflictos_nuevos": 4,
   "conflictos_resueltos": 40,
   "conflictos_total": 44,
-  "cruces_nuevos": 72,
-  "cruces_total": 134,
+  "cruces_nuevos": 77,
+  "cruces_total": 139,
   "fecha": "2026-11-26",
   "frentes": [
     "q38_comeau_reintento",
@@ -135,10 +135,15 @@
     "q174_actualizacion_drive_v49",
     "q170_preregistro_o4c_d3_v4p9",
     "q175_adenda_32",
-    "q175_preregistro_o4c_d3_v5p0"
+    "q175_preregistro_o4c_d3_v5p0",
+    "q178_persistencia_v50_tejido33",
+    "q179_actualizacion_drive_v50",
+    "q180_duodecimo_ancla_gw241210",
+    "q181_adenda_34",
+    "q181_preregistro_o4c_d3_v5p1"
   ],
-  "ladrillos_nuevos": 94,
-  "ladrillos_total": 310,
+  "ladrillos_nuevos": 99,
+  "ladrillos_total": 315,
   "pendientes_nuevos": 17,
   "pendientes_total": 67,
   "tanda": "Tanda 8 — síntesis y cierre"
