@@ -1204,12 +1204,142 @@
       "a": "q175_preregistro_o4c_d3_v5p0",
       "de": "q181_preregistro_o4c_d3_v5p1",
       "tipo": "recoge"
+    },
+    {
+      "a": "q181_adenda_34",
+      "de": "q183_adenda_35",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q181_preregistro_o4c_d3_v5p1",
+      "de": "q183_adenda_35",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q181_preregistro_o4c_d3_v5p1",
+      "de": "q184_persistencia_v51_tejido35",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q178_persistencia_v50_tejido33",
+      "de": "q184_persistencia_v51_tejido35",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q179_actualizacion_drive_v50",
+      "de": "q185_actualizacion_drive_v51",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q184_persistencia_v51_tejido35",
+      "de": "q185_actualizacion_drive_v51",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q166_decimo_ancla_cribado",
+      "de": "q186_decimotercer_ancla_gw240919",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q180_duodecimo_ancla_gw241210",
+      "de": "q186_decimotercer_ancla_gw240919",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q183_adenda_35",
+      "de": "q187_adenda_36",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q186_decimotercer_ancla_gw240919",
+      "de": "q187_adenda_36",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q186_decimotercer_ancla_gw240919",
+      "de": "q187_preregistro_o4c_d3_v5p2",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q181_preregistro_o4c_d3_v5p1",
+      "de": "q187_preregistro_o4c_d3_v5p2",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q187_preregistro_o4c_d3_v5p2",
+      "de": "q189_persistencia_v52_tejido36",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q184_persistencia_v51_tejido35",
+      "de": "q189_persistencia_v52_tejido36",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q185_actualizacion_drive_v51",
+      "de": "q190_actualizacion_drive_v52",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q189_persistencia_v52_tejido36",
+      "de": "q190_actualizacion_drive_v52",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q166_decimo_ancla_cribado",
+      "de": "q191_decimocuarto_ancla_gw240615",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q186_decimotercer_ancla_gw240919",
+      "de": "q191_decimocuarto_ancla_gw240615",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q187_adenda_36",
+      "de": "q192_adenda_37",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q191_decimocuarto_ancla_gw240615",
+      "de": "q192_adenda_37",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q191_decimocuarto_ancla_gw240615",
+      "de": "q192_preregistro_o4c_d3_v5p3",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q187_preregistro_o4c_d3_v5p2",
+      "de": "q192_preregistro_o4c_d3_v5p3",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q166_decimo_ancla_cribado",
+      "de": "q194_decimoquinto_ancla_gw250119",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q191_decimocuarto_ancla_gw240615",
+      "de": "q194_decimoquinto_ancla_gw250119",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q190_actualizacion_drive_v52",
+      "de": "q195_actualizacion_drive_v53",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q192_preregistro_o4c_d3_v5p3",
+      "de": "q195_actualizacion_drive_v53",
+      "tipo": "recoge"
     }
   ],
   "fecha": "2026-11-26",
   "huerfanos": [],
-  "n_aristas": 241,
-  "n_nodos": 139,
+  "n_aristas": 267,
+  "n_nodos": 152,
   "nodos": [
     {
       "id": "rh_vigilancia",
@@ -1765,6 +1895,58 @@
     },
     {
       "id": "q181_preregistro_o4c_d3_v5p1",
+      "tipo": "frente"
+    },
+    {
+      "id": "q183_adenda_35",
+      "tipo": "frente"
+    },
+    {
+      "id": "q184_persistencia_v51_tejido35",
+      "tipo": "frente"
+    },
+    {
+      "id": "q185_actualizacion_drive_v51",
+      "tipo": "frente"
+    },
+    {
+      "id": "q186_decimotercer_ancla_gw240919",
+      "tipo": "frente"
+    },
+    {
+      "id": "q187_adenda_36",
+      "tipo": "frente"
+    },
+    {
+      "id": "q187_preregistro_o4c_d3_v5p2",
+      "tipo": "frente"
+    },
+    {
+      "id": "q189_persistencia_v52_tejido36",
+      "tipo": "frente"
+    },
+    {
+      "id": "q190_actualizacion_drive_v52",
+      "tipo": "frente"
+    },
+    {
+      "id": "q191_decimocuarto_ancla_gw240615",
+      "tipo": "frente"
+    },
+    {
+      "id": "q192_adenda_37",
+      "tipo": "frente"
+    },
+    {
+      "id": "q192_preregistro_o4c_d3_v5p3",
+      "tipo": "frente"
+    },
+    {
+      "id": "q194_decimoquinto_ancla_gw250119",
+      "tipo": "frente"
+    },
+    {
+      "id": "q195_actualizacion_drive_v53",
       "tipo": "frente"
     }
   ]
