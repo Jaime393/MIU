@@ -1334,12 +1334,62 @@
       "a": "q192_preregistro_o4c_d3_v5p3",
       "de": "q195_actualizacion_drive_v53",
       "tipo": "recoge"
+    },
+    {
+      "a": "q192_adenda_37",
+      "de": "q196_adenda_38",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q194_decimoquinto_ancla_gw250119",
+      "de": "q196_adenda_38",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q194_decimoquinto_ancla_gw250119",
+      "de": "q195_preregistro_o4c_d3_v5p4",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q192_preregistro_o4c_d3_v5p3",
+      "de": "q195_preregistro_o4c_d3_v5p4",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q166_decimo_ancla_cribado",
+      "de": "q199_decimosexto_ancla_gw250118",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q194_decimoquinto_ancla_gw250119",
+      "de": "q199_decimosexto_ancla_gw250118",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q195_actualizacion_drive_v53",
+      "de": "q198_actualizacion_drive_v54",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q195_preregistro_o4c_d3_v5p4",
+      "de": "q198_actualizacion_drive_v54",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q196_adenda_38",
+      "de": "q200_persistencia_v54_tejido38",
+      "tipo": "recoge"
+    },
+    {
+      "a": "q195_preregistro_o4c_d3_v5p4",
+      "de": "q200_persistencia_v54_tejido38",
+      "tipo": "recoge"
     }
   ],
   "fecha": "2026-11-26",
   "huerfanos": [],
-  "n_aristas": 267,
-  "n_nodos": 152,
+  "n_aristas": 277,
+  "n_nodos": 157,
   "nodos": [
     {
       "id": "rh_vigilancia",
@@ -1947,6 +1997,26 @@
     },
     {
       "id": "q195_actualizacion_drive_v53",
+      "tipo": "frente"
+    },
+    {
+      "id": "q196_adenda_38",
+      "tipo": "frente"
+    },
+    {
+      "id": "q195_preregistro_o4c_d3_v5p4",
+      "tipo": "frente"
+    },
+    {
+      "id": "q198_actualizacion_drive_v54",
+      "tipo": "frente"
+    },
+    {
+      "id": "q199_decimosexto_ancla_gw250118",
+      "tipo": "frente"
+    },
+    {
+      "id": "q200_persistencia_v54_tejido38",
       "tipo": "frente"
     }
   ]
