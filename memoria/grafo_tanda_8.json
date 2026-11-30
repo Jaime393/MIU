@@ -1504,12 +1504,72 @@
       "de": "q207_preregistro_o4c_d3_v5p7",
       "a": "q206_preregistro_o4c_d3_v5p6",
       "tipo": "recoge"
+    },
+    {
+      "de": "q213_actualizacion_drive_v57",
+      "a": "q208_actualizacion_drive_v56",
+      "tipo": "recoge"
+    },
+    {
+      "de": "q213_actualizacion_drive_v57",
+      "a": "q207_preregistro_o4c_d3_v5p7",
+      "tipo": "recoge"
+    },
+    {
+      "de": "q215_persistencia_v57_tejido41",
+      "a": "q209_persistencia_v56_tejido40",
+      "tipo": "recoge"
+    },
+    {
+      "de": "q215_persistencia_v57_tejido41",
+      "a": "q207_preregistro_o4c_d3_v5p7",
+      "tipo": "recoge"
+    },
+    {
+      "de": "q216_decimonoveno_ancla_gw230811",
+      "a": "q210_cribado",
+      "tipo": "recoge"
+    },
+    {
+      "de": "q216_decimonoveno_ancla_gw230811",
+      "a": "q211_decimoctavo_ancla_gw230924",
+      "tipo": "recoge"
+    },
+    {
+      "de": "q217_preregistro_o4c_d3_v5p8",
+      "a": "q216_decimonoveno_ancla_gw230811",
+      "tipo": "recoge"
+    },
+    {
+      "de": "q217_preregistro_o4c_d3_v5p8",
+      "a": "q207_preregistro_o4c_d3_v5p7",
+      "tipo": "recoge"
+    },
+    {
+      "de": "q218_preregistro_o4c_d3_v5p8",
+      "a": "q217_preregistro_o4c_d3_v5p8",
+      "tipo": "recoge"
+    },
+    {
+      "de": "q218_preregistro_o4c_d3_v5p8",
+      "a": "q207_preregistro_o4c_d3_v5p7",
+      "tipo": "recoge"
+    },
+    {
+      "de": "q219_drive_v58",
+      "a": "q213_actualizacion_drive_v57",
+      "tipo": "recoge"
+    },
+    {
+      "de": "q219_drive_v58",
+      "a": "q218_preregistro_o4c_d3_v5p8",
+      "tipo": "recoge"
     }
   ],
   "fecha": "2026-11-26",
   "huerfanos": [],
-  "n_aristas": 301,
-  "n_nodos": 169,
+  "n_aristas": 313,
+  "n_nodos": 175,
   "nodos": [
     {
       "id": "rh_vigilancia",
@@ -2185,6 +2245,30 @@
     },
     {
       "id": "q207_preregistro_o4c_d3_v5p7",
+      "tipo": "frente"
+    },
+    {
+      "id": "q213_actualizacion_drive_v57",
+      "tipo": "frente"
+    },
+    {
+      "id": "q215_persistencia_v57_tejido41",
+      "tipo": "frente"
+    },
+    {
+      "id": "q216_decimonoveno_ancla_gw230811",
+      "tipo": "frente"
+    },
+    {
+      "id": "q217_preregistro_o4c_d3_v5p8",
+      "tipo": "frente"
+    },
+    {
+      "id": "q218_preregistro_o4c_d3_v5p8",
+      "tipo": "frente"
+    },
+    {
+      "id": "q219_drive_v58",
       "tipo": "frente"
     }
   ]
