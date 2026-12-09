@@ -1,0 +1,670 @@
+{
+  "fecha_utc": "2026-12-09T23:0xZ (sonda en vivo)",
+  "relay_total_http": 206,
+  "relay_total": "1117",
+  "relay_total_headers_http": 0,
+  "recientes_http": 206,
+  "recientes": [
+    {
+      "clave": "pulso_v1_estado",
+      "updated_at": "2026-12-09T23:00:00.15473+00:00"
+    },
+    {
+      "clave": "termux_estado",
+      "updated_at": "2026-12-09T23:00:00.15473+00:00"
+    },
+    {
+      "clave": "espejo_v152_estado",
+      "updated_at": "2026-12-09T23:00:00.15473+00:00"
+    },
+    {
+      "clave": "heartbeat_ultimo_visto",
+      "updated_at": "2026-12-09T23:00:00.15473+00:00"
+    },
+    {
+      "clave": "puente_estado",
+      "updated_at": "2026-12-09T23:00:00.15473+00:00"
+    },
+    {
+      "clave": "workflow_estado",
+      "updated_at": "2026-12-09T23:00:00.15473+00:00"
+    },
+    {
+      "clave": "heartbeat_estado",
+      "updated_at": "2026-12-09T23:00:00.15473+00:00"
+    },
+    {
+      "clave": "barrido_fase3_codigo_vivo_2026-12-09",
+      "updated_at": "2026-12-09T19:34:21.433175+00:00"
+    },
+    {
+      "clave": "barrido_fase3_estatuto_v152_2026-12-09",
+      "updated_at": "2026-12-09T19:19:46.74161+00:00"
+    },
+    {
+      "clave": "estatuto_boveda_v152_2026-12-09",
+      "updated_at": "2026-12-09T19:18:28.16333+00:00"
+    },
+    {
+      "clave": "canada_pro_descartada_2026-12-09",
+      "updated_at": "2026-12-09T19:16:01.996858+00:00"
+    },
+    {
+      "clave": "barrido_fase3_depositar_manifiestos_2026-12-09",
+      "updated_at": "2026-12-09T19:15:59.310959+00:00"
+    },
+    {
+      "clave": "barrido_fase3_venice_llm_2026-12-09",
+      "updated_at": "2026-12-09T19:15:56.867405+00:00"
+    },
+    {
+      "clave": "barrido_fase3_vigia_284_2026-12-09_cierre_20261209",
+      "updated_at": "2026-12-09T19:15:54.326386+00:00"
+    },
+    {
+      "clave": "barrido_fase3_siembra_corpus_2026-12-09",
+      "updated_at": "2026-12-09T19:15:50.554502+00:00"
+    },
+    {
+      "clave": "barrido_fase3_deadmen_p3_2026-12-09",
+      "updated_at": "2026-12-09T19:15:47.502773+00:00"
+    },
+    {
+      "clave": "barrido_fase3_medicion_semanal_2026-12-09",
+      "updated_at": "2026-12-09T19:15:44.930496+00:00"
+    },
+    {
+      "clave": "barrido_fase3_replica_relay_2026-12-09",
+      "updated_at": "2026-12-09T19:15:42.016646+00:00"
+    },
+    {
+      "clave": "barrido_fase3_distribuidor_v2_2026-12-09",
+      "updated_at": "2026-12-09T19:15:39.277946+00:00"
+    },
+    {
+      "clave": "barrido_fase2_2026-12-09",
+      "updated_at": "2026-12-09T19:15:35.947562+00:00"
+    },
+    {
+      "clave": "barrido_fase3_vigia_284_2026-12-09",
+      "updated_at": "2026-12-09T19:07:41.449779+00:00"
+    },
+    {
+      "clave": "vigilante_claves_cursor",
+      "updated_at": "2026-12-09T19:03:47.537044+00:00"
+    },
+    {
+      "clave": "vigilante_claves_ultima",
+      "updated_at": "2026-12-09T19:03:47.537044+00:00"
+    },
+    {
+      "clave": "resondeo_req_llm_groq_key_4",
+      "updated_at": "2026-12-09T19:03:22.875307+00:00"
+    },
+    {
+      "clave": "resondeo_req_groq_api_key_3",
+      "updated_at": "2026-12-09T19:03:22.875307+00:00"
+    },
+    {
+      "clave": "resondeo_req_llm_groq_key_5",
+      "updated_at": "2026-12-09T19:03:22.875307+00:00"
+    },
+    {
+      "clave": "resondeo_req_groq_key3",
+      "updated_at": "2026-12-09T19:03:22.875307+00:00"
+    },
+    {
+      "clave": "llm_rotacion_cuenta_pendiente",
+      "updated_at": "2026-12-09T18:55:35.315461+00:00"
+    },
+    {
+      "clave": "llm_no_claves_lista",
+      "updated_at": "2026-12-09T18:55:32.629842+00:00"
+    },
+    {
+      "clave": "llm_venice_key26",
+      "updated_at": "2026-12-09T18:55:29.114117+00:00"
+    },
+    {
+      "clave": "llm_venice_key25",
+      "updated_at": "2026-12-09T18:55:28.387346+00:00"
+    },
+    {
+      "clave": "llm_venice_key24",
+      "updated_at": "2026-12-09T18:55:27.446341+00:00"
+    },
+    {
+      "clave": "llm_venice_key23",
+      "updated_at": "2026-12-09T18:55:26.768827+00:00"
+    },
+    {
+      "clave": "llm_venice_key22",
+      "updated_at": "2026-12-09T18:55:26.002954+00:00"
+    },
+    {
+      "clave": "llm_venice_key21",
+      "updated_at": "2026-12-09T18:55:24.825101+00:00"
+    },
+    {
+      "clave": "llm_venice_key20",
+      "updated_at": "2026-12-09T18:55:23.97403+00:00"
+    },
+    {
+      "clave": "llm_venice_key19",
+      "updated_at": "2026-12-09T18:55:22.9959+00:00"
+    },
+    {
+      "clave": "llm_venice_key18",
+      "updated_at": "2026-12-09T18:55:22.303332+00:00"
+    },
+    {
+      "clave": "llm_venice_key17",
+      "updated_at": "2026-12-09T18:55:21.567053+00:00"
+    },
+    {
+      "clave": "llm_venice_key16",
+      "updated_at": "2026-12-09T18:55:20.668863+00:00"
+    },
+    {
+      "clave": "llm_venice_key15",
+      "updated_at": "2026-12-09T18:55:20.006636+00:00"
+    },
+    {
+      "clave": "llm_venice_key14",
+      "updated_at": "2026-12-09T18:55:19.135486+00:00"
+    },
+    {
+      "clave": "llm_venice_key13",
+      "updated_at": "2026-12-09T18:55:18.1248+00:00"
+    },
+    {
+      "clave": "llm_venice_key12",
+      "updated_at": "2026-12-09T18:55:17.248329+00:00"
+    },
+    {
+      "clave": "llm_venice_key11",
+      "updated_at": "2026-12-09T18:55:16.391909+00:00"
+    },
+    {
+      "clave": "llm_venice_key10",
+      "updated_at": "2026-12-09T18:55:15.65677+00:00"
+    },
+    {
+      "clave": "llm_venice_key9",
+      "updated_at": "2026-12-09T18:55:14.769437+00:00"
+    },
+    {
+      "clave": "llm_venice_key8",
+      "updated_at": "2026-12-09T18:55:13.753834+00:00"
+    },
+    {
+      "clave": "llm_venice_key7",
+      "updated_at": "2026-12-09T18:55:12.788303+00:00"
+    },
+    {
+      "clave": "llm_venice_key6",
+      "updated_at": "2026-12-09T18:55:11.951449+00:00"
+    },
+    {
+      "clave": "llm_venice_key5",
+      "updated_at": "2026-12-09T18:55:11.082467+00:00"
+    },
+    {
+      "clave": "llm_venice_key4",
+      "updated_at": "2026-12-09T18:55:10.145134+00:00"
+    },
+    {
+      "clave": "llm_venice_key3",
+      "updated_at": "2026-12-09T18:55:09.270225+00:00"
+    },
+    {
+      "clave": "llm_venice_key2",
+      "updated_at": "2026-12-09T18:55:08.30343+00:00"
+    },
+    {
+      "clave": "llm_venice_key1",
+      "updated_at": "2026-12-09T18:55:07.517382+00:00"
+    },
+    {
+      "clave": "recordatorio_panel_mensual_2027-01-05",
+      "updated_at": "2026-12-09T18:42:31.432256+00:00"
+    },
+    {
+      "clave": "medicion_semanal_ultima",
+      "updated_at": "2026-12-09T18:39:54.513723+00:00"
+    },
+    {
+      "clave": "_dist_coord_v2_last",
+      "updated_at": "2026-12-09T18:39:34.710972+00:00"
+    },
+    {
+      "clave": "_supa_ext_faltantes",
+      "updated_at": "2026-12-09T18:39:34.710972+00:00"
+    },
+    {
+      "clave": "_dist_coord_v2_cursor",
+      "updated_at": "2026-12-09T18:39:34.710972+00:00"
+    }
+  ],
+  "desde_orden_http": 200,
+  "desde_orden": [
+    {
+      "clave": "pulso_v1_estado",
+      "updated_at": "2026-12-09T23:00:00.15473+00:00"
+    },
+    {
+      "clave": "termux_estado",
+      "updated_at": "2026-12-09T23:00:00.15473+00:00"
+    },
+    {
+      "clave": "workflow_estado",
+      "updated_at": "2026-12-09T23:00:00.15473+00:00"
+    },
+    {
+      "clave": "puente_estado",
+      "updated_at": "2026-12-09T23:00:00.15473+00:00"
+    },
+    {
+      "clave": "heartbeat_ultimo_visto",
+      "updated_at": "2026-12-09T23:00:00.15473+00:00"
+    },
+    {
+      "clave": "heartbeat_estado",
+      "updated_at": "2026-12-09T23:00:00.15473+00:00"
+    },
+    {
+      "clave": "espejo_v152_estado",
+      "updated_at": "2026-12-09T23:00:00.15473+00:00"
+    }
+  ],
+  "patrones": {
+    "motor": {
+      "http": 200,
+      "n": 0,
+      "nombres": []
+    },
+    "cloudflare": {
+      "http": 200,
+      "n": 0,
+      "nombres": []
+    },
+    "engine": {
+      "http": 200,
+      "n": 0,
+      "nombres": []
+    },
+    "reapunt": {
+      "http": 200,
+      "n": 1,
+      "nombres": [
+        [
+          "frente_a_reapunte_scripts",
+          "2026-12-09T01:05:13.130123+00:00"
+        ]
+      ]
+    },
+    "frente_ajeno": {
+      "http": 200,
+      "n": 0,
+      "nombres": []
+    },
+    "track": {
+      "http": 200,
+      "n": 0,
+      "nombres": []
+    },
+    "email": {
+      "http": 200,
+      "n": 0,
+      "nombres": []
+    },
+    "barrido_fase4": {
+      "http": 200,
+      "n": 0,
+      "nombres": []
+    },
+    "vigia": {
+      "http": 200,
+      "n": 4,
+      "nombres": [
+        [
+          "barrido_fase3_vigia_284_2026-12-09_cierre_20261209",
+          "2026-12-09T19:15:54.326386+00:00"
+        ],
+        [
+          "barrido_fase3_vigia_284_2026-12-09",
+          "2026-12-09T19:07:41.449779+00:00"
+        ],
+        [
+          "canada_vigia_doc",
+          "2026-12-09T03:56:41.395793+00:00"
+        ],
+        [
+          "vigia_canada_estado",
+          "2026-12-09T01:04:59.276122+00:00"
+        ]
+      ]
+    },
+    "cf_motor": {
+      "http": 200,
+      "n": 0,
+      "nombres": []
+    },
+    "motor_cloudflare": {
+      "http": 200,
+      "n": 0,
+      "nombres": []
+    },
+    "security": {
+      "http": 200,
+      "n": 0,
+      "nombres": []
+    }
+  },
+  "gossip_reciente_http": 206,
+  "gossip_reciente": [
+    {
+      "id": 9616,
+      "ts": "2026-12-09T23:01:11.146994+00:00",
+      "tipo": "navegador_resultado",
+      "origen": "navegador@cloudflare"
+    },
+    {
+      "id": 9615,
+      "ts": "2026-12-09T23:00:54.959+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9614,
+      "ts": "2026-12-09T23:00:53.918141+00:00",
+      "tipo": "vigia_silencio",
+      "origen": "miu-vigia-silencio"
+    },
+    {
+      "id": 9613,
+      "ts": "2026-12-09T23:00:00.15473+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9612,
+      "ts": "2026-12-09T22:57:53.306+00:00",
+      "tipo": "heartbeat",
+      "origen": null
+    },
+    {
+      "id": 9611,
+      "ts": "2026-12-09T22:51:11.13564+00:00",
+      "tipo": "navegador_resultado",
+      "origen": "navegador@cloudflare"
+    },
+    {
+      "id": 9610,
+      "ts": "2026-12-09T22:46:34.708+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9609,
+      "ts": "2026-12-09T22:45:00.130272+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9608,
+      "ts": "2026-12-09T22:42:18.964+00:00",
+      "tipo": "heartbeat",
+      "origen": null
+    },
+    {
+      "id": 9607,
+      "ts": "2026-12-09T22:34:00.26+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9606,
+      "ts": "2026-12-09T22:30:53.249917+00:00",
+      "tipo": "vigia_silencio",
+      "origen": "miu-vigia-silencio"
+    },
+    {
+      "id": 9605,
+      "ts": "2026-12-09T22:30:00.1117+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9604,
+      "ts": "2026-12-09T22:27:17.177+00:00",
+      "tipo": "heartbeat",
+      "origen": null
+    },
+    {
+      "id": 9603,
+      "ts": "2026-12-09T22:21:58.023+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9602,
+      "ts": "2026-12-09T22:15:54.219772+00:00",
+      "tipo": "vigia_silencio",
+      "origen": "miu-vigia-silencio"
+    },
+    {
+      "id": 9601,
+      "ts": "2026-12-09T22:15:00.163958+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9600,
+      "ts": "2026-12-09T22:12:14.992+00:00",
+      "tipo": "heartbeat",
+      "origen": null
+    },
+    {
+      "id": 9599,
+      "ts": "2026-12-09T22:11:14.925+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9598,
+      "ts": "2026-12-09T22:08:30.154968+00:00",
+      "tipo": "navegador_resultado",
+      "origen": "navegador@github-actions"
+    },
+    {
+      "id": 9597,
+      "ts": "2026-12-09T22:00:51.704858+00:00",
+      "tipo": "vigia_silencio",
+      "origen": "miu-vigia-silencio"
+    },
+    {
+      "id": 9596,
+      "ts": "2026-12-09T22:00:00.135637+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9595,
+      "ts": "2026-12-09T21:59:43.762+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9594,
+      "ts": "2026-12-09T21:57:30.719105+00:00",
+      "tipo": "navegador_resultado",
+      "origen": "navegador@github-actions"
+    },
+    {
+      "id": 9593,
+      "ts": "2026-12-09T21:57:16.408+00:00",
+      "tipo": "heartbeat",
+      "origen": null
+    },
+    {
+      "id": 9592,
+      "ts": "2026-12-09T21:49:25.544+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9591,
+      "ts": "2026-12-09T21:49:06.410296+00:00",
+      "tipo": "navegador_resultado",
+      "origen": "navegador@github-actions"
+    },
+    {
+      "id": 9590,
+      "ts": "2026-12-09T21:49:03.826519+00:00",
+      "tipo": "navegador_resultado",
+      "origen": "navegador@github-actions"
+    },
+    {
+      "id": 9589,
+      "ts": "2026-12-09T21:45:51.519823+00:00",
+      "tipo": "vigia_silencio",
+      "origen": "miu-vigia-silencio"
+    },
+    {
+      "id": 9588,
+      "ts": "2026-12-09T21:45:00.118438+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9587,
+      "ts": "2026-12-09T21:43:55.997601+00:00",
+      "tipo": "navegador_resultado",
+      "origen": "navegador@github-actions"
+    },
+    {
+      "id": 9586,
+      "ts": "2026-12-09T21:42:22.446+00:00",
+      "tipo": "heartbeat",
+      "origen": null
+    },
+    {
+      "id": 9585,
+      "ts": "2026-12-09T21:35:51.568+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9584,
+      "ts": "2026-12-09T21:35:40.204269+00:00",
+      "tipo": "navegador_resultado",
+      "origen": "navegador@github-actions"
+    },
+    {
+      "id": 9583,
+      "ts": "2026-12-09T21:33:06.110887+00:00",
+      "tipo": "navegador_resultado",
+      "origen": "navegador@github-actions"
+    },
+    {
+      "id": 9582,
+      "ts": "2026-12-09T21:32:10.06674+00:00",
+      "tipo": "navegador_resultado",
+      "origen": "navegador@github-actions"
+    },
+    {
+      "id": 9581,
+      "ts": "2026-12-09T21:30:51.249207+00:00",
+      "tipo": "vigia_silencio",
+      "origen": "miu-vigia-silencio"
+    },
+    {
+      "id": 9580,
+      "ts": "2026-12-09T21:30:00.11142+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9579,
+      "ts": "2026-12-09T21:27:52.471+00:00",
+      "tipo": "bcrp",
+      "origen": null
+    },
+    {
+      "id": 9578,
+      "ts": "2026-12-09T21:27:17.711+00:00",
+      "tipo": "heartbeat",
+      "origen": null
+    },
+    {
+      "id": 9577,
+      "ts": "2026-12-09T21:22:10.191+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    }
+  ],
+  "gossip_desde_orden_http": 200,
+  "gossip_desde_orden": [
+    {
+      "id": 9616,
+      "ts": "2026-12-09T23:01:11.146994+00:00",
+      "tipo": "navegador_resultado",
+      "origen": "navegador@cloudflare"
+    },
+    {
+      "id": 9615,
+      "ts": "2026-12-09T23:00:54.959+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9614,
+      "ts": "2026-12-09T23:00:53.918141+00:00",
+      "tipo": "vigia_silencio",
+      "origen": "miu-vigia-silencio"
+    },
+    {
+      "id": 9613,
+      "ts": "2026-12-09T23:00:00.15473+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9612,
+      "ts": "2026-12-09T22:57:53.306+00:00",
+      "tipo": "heartbeat",
+      "origen": null
+    },
+    {
+      "id": 9611,
+      "ts": "2026-12-09T22:51:11.13564+00:00",
+      "tipo": "navegador_resultado",
+      "origen": "navegador@cloudflare"
+    },
+    {
+      "id": 9610,
+      "ts": "2026-12-09T22:46:34.708+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9609,
+      "ts": "2026-12-09T22:45:00.130272+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9608,
+      "ts": "2026-12-09T22:42:18.964+00:00",
+      "tipo": "heartbeat",
+      "origen": null
+    },
+    {
+      "id": 9607,
+      "ts": "2026-12-09T22:34:00.26+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    }
+  ]
+}
