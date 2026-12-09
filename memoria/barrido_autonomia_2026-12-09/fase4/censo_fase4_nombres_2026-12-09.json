@@ -1,0 +1,299 @@
+{
+  "elevenlabs_": {
+    "http": 200,
+    "n": 6,
+    "nombres": [
+      "elevenlabs_api_key",
+      "elevenlabs_cuenta",
+      "elevenlabs_micelio_agent_id",
+      "elevenlabs_micelio_kb_text",
+      "elevenlabs_micelio_kb_url",
+      "elevenlabs_micelio_widget"
+    ]
+  },
+  "zapier_": {
+    "http": 200,
+    "n": 6,
+    "nombres": [
+      "zapier_mcp_2_token_prefix",
+      "zapier_mcp_franrussell81",
+      "zapier_mcp_javier19051997",
+      "zapier_mcp_jhuarcaya938",
+      "zapier_mcp_token",
+      "zapier_mcp_y_heartbeat_20261114"
+    ]
+  },
+  "groq_": {
+    "http": 200,
+    "n": 8,
+    "nombres": [
+      "groq_api_key_3",
+      "groq_key2",
+      "groq_key3",
+      "groq_key_miu_orchestrator",
+      "groq_keys_all",
+      "groq_keys_ok",
+      "groq_model_correcto",
+      "groq_pool"
+    ]
+  },
+  "openrouter_": {
+    "http": 200,
+    "n": 8,
+    "nombres": [
+      "openrouter_k1",
+      "openrouter_k2",
+      "openrouter_k3",
+      "openrouter_k4",
+      "openrouter_k5",
+      "openrouter_k6",
+      "openrouter_k7",
+      "openrouter_keys_pool"
+    ]
+  },
+  "deepseek_": {
+    "http": 200,
+    "n": 1,
+    "nombres": [
+      "deepseek_pool"
+    ]
+  },
+  "anthropic_": {
+    "http": 200,
+    "n": 1,
+    "nombres": [
+      "anthropic_keys_pool_v1"
+    ]
+  },
+  "cohere_": {
+    "http": 200,
+    "n": 1,
+    "nombres": [
+      "cohere_pool"
+    ]
+  },
+  "sambanova_": {
+    "http": 200,
+    "n": 1,
+    "nombres": [
+      "sambanova_pool"
+    ]
+  },
+  "hf_": {
+    "http": 200,
+    "n": 9,
+    "nombres": [
+      "hf_push_coord_url",
+      "hf_repos_virgenes",
+      "hf_space_miu_status",
+      "hf_space_miu_status_jaime363",
+      "hf_token",
+      "hf_token1",
+      "hf_token_jaime363_write",
+      "hf_tokens_pool",
+      "hf_user"
+    ]
+  },
+  "github_": {
+    "http": 200,
+    "n": 6,
+    "nombres": [
+      "github_copilot_secret",
+      "github_mcp_secret",
+      "github_password",
+      "github_repo_actions",
+      "github_token1",
+      "github_token2"
+    ]
+  },
+  "vercel_": {
+    "http": 200,
+    "n": 10,
+    "nombres": [
+      "vercel_chk170_miufo",
+      "vercel_miu_global_5",
+      "vercel_suelos_estado",
+      "vercel_token_cipher",
+      "vercel_token_franrussell81_b",
+      "vercel_token_jaime393",
+      "vercel_token_javier19051997",
+      "vercel_token_tabletonephantom",
+      "vercel_tokens",
+      "vercel_v92"
+    ]
+  },
+  "telegram_": {
+    "http": 200,
+    "n": 15,
+    "nombres": [
+      "telegram_bot_names",
+      "telegram_bot_token_1",
+      "telegram_bot_token_10",
+      "telegram_bot_token_11",
+      "telegram_bot_token_12",
+      "telegram_bot_token_2",
+      "telegram_bot_token_3",
+      "telegram_bot_token_4",
+      "telegram_bot_token_5",
+      "telegram_bot_token_6",
+      "telegram_bot_token_7",
+      "telegram_bot_token_8",
+      "telegram_bot_token_9",
+      "telegram_bots_vivos_v1",
+      "telegram_grupos"
+    ]
+  },
+  "supa_sbp_": {
+    "http": 200,
+    "n": 16,
+    "nombres": [
+      "supa_sbp_cipher19051997",
+      "supa_sbp_dereckcito",
+      "supa_sbp_dereckcito_vg16_b",
+      "supa_sbp_dereckcito_vg16_c",
+      "supa_sbp_dieguito",
+      "supa_sbp_dieguito_vg16_b",
+      "supa_sbp_fcdbe145",
+      "supa_sbp_franchescopalacios",
+      "supa_sbp_franrussell81",
+      "supa_sbp_jaimedaniel",
+      "supa_sbp_jaimepviccente",
+      "supa_sbp_jaimepvicente",
+      "supa_sbp_javier19051997",
+      "supa_sbp_jhuarcaya938_1",
+      "supa_sbp_jhuarcaya938_2",
+      "supa_sbp_tabletonephantom"
+    ]
+  },
+  "cf_token": {
+    "http": 200,
+    "n": 10,
+    "nombres": [
+      "cf_token_canonico_franrussell81",
+      "cf_token_canonico_jaimepvicente",
+      "cf_token_d1",
+      "cf_token_kv_write_sha_activo",
+      "cf_token_yrwokzjb",
+      "cf_tokens_expirados",
+      "cf_tokens_politica",
+      "cf_tokens_pool",
+      "cf_tokens_total",
+      "cf_tokens_vivos"
+    ]
+  },
+  "cfk_": {
+    "http": 200,
+    "n": 5,
+    "nombres": [
+      "cfk_dieguito_vg16",
+      "cfk_duenos_asignados_20261114",
+      "cfk_jaime_p_viccente",
+      "cfk_javier19051997",
+      "cfk_reaudit_20261114"
+    ]
+  },
+  "cfut_": {
+    "http": 200,
+    "n": 2,
+    "nombres": [
+      "cfut_franrussell81_fondo_vivo",
+      "cfut_javier19051997"
+    ]
+  },
+  "vigilante_": {
+    "http": 200,
+    "n": 2,
+    "nombres": [
+      "vigilante_claves_cursor",
+      "vigilante_claves_ultima"
+    ]
+  },
+  "resend": {
+    "http": 200,
+    "n": 0,
+    "nombres": []
+  },
+  "brevo": {
+    "http": 200,
+    "n": 0,
+    "nombres": []
+  },
+  "tavily": {
+    "http": 200,
+    "n": 0,
+    "nombres": []
+  },
+  "ably": {
+    "http": 200,
+    "n": 0,
+    "nombres": []
+  },
+  "pusher": {
+    "http": 200,
+    "n": 0,
+    "nombres": []
+  },
+  "netlify": {
+    "http": 200,
+    "n": 0,
+    "nombres": []
+  },
+  "upstash": {
+    "http": 200,
+    "n": 0,
+    "nombres": []
+  },
+  "tidb": {
+    "http": 200,
+    "n": 0,
+    "nombres": []
+  },
+  "aiven": {
+    "http": 200,
+    "n": 0,
+    "nombres": []
+  },
+  "atlas": {
+    "http": 200,
+    "n": 0,
+    "nombres": []
+  },
+  "firebase": {
+    "http": 200,
+    "n": 0,
+    "nombres": []
+  },
+  "neon": {
+    "http": 200,
+    "n": 0,
+    "nombres": []
+  },
+  "activepieces": {
+    "http": 200,
+    "n": 0,
+    "nombres": []
+  },
+  "betterstack": {
+    "http": 200,
+    "n": 0,
+    "nombres": []
+  },
+  "cronitor": {
+    "http": 200,
+    "n": 0,
+    "nombres": []
+  },
+  "uptimerobot": {
+    "http": 200,
+    "n": 0,
+    "nombres": []
+  },
+  "tokens_estado": {
+    "http": 200,
+    "count_range": "*/0"
+  },
+  "veredictos_frente": {
+    "http": 200,
+    "count_range": "*/0"
+  }
+}
