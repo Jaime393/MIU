@@ -1,0 +1,155 @@
+{
+  "documento": "Payloads Coord fase 4 bloque economico (tanda 2 de 4) — PREPARACION, no aplicado",
+  "fecha_preparacion_utc": "2026-12-09T23:10:00Z",
+  "proyecto": "coord",
+  "ref": "fepyzxwyneervidlybvi",
+  "tabla": "relay_config",
+  "reglas": [
+    "Solo PUNTEROS (rutas de archivo, nombres de documento, conteos, fechas). Ningun valor es ni parece una clave/token/JWT: verificado uno por uno (sin fragmento eyJ; sin racha alfanumerica >=40 caracteres sin espacios en el valor).",
+    "Leer antes de escribir: cada fila se consulta antes de publicar. Si existe con el mismo valor (mismo sha256) no se toca. Si existe con valor distinto, se publica bajo sufijo _cierre_20261209 (y _cierre2_20261209 si ese tambien existe distinto). Nunca reemplazar, nunca revocar.",
+    "Publicar solo con la palabra de Jardinero (skill miu_api_direct seccion 3: POST solo con orden explicita suya).",
+    "Cero pago, cero Pro, cero soporte, cero rotacion de claves. Solo aditivo."
+  ],
+  "interpretaciones": {
+    "atlas": "atlas_recursos_accesos.md, ensamblado por el frente paralelo de la tanda 2 (89.133 B, mtime 2026-12-09 23:07Z; crecio de 51.406 B durante esta preparacion — re-medir antes de desplegar). El frente del atlas propone como clave propia en Coord 'atlas_recursos_accesos_2026-12-09' (atlas_indice.json, despliegue_pendiente); tambien ausente en Coord a las 23:09Z. Este payload usa la clave de la serie del barrido ('barrido_fase4_atlas_2026-12-09'); el coordinador decide si se publica una, la otra, o ambas (precedente fase 3: estatuto con clave propia + puntero de cierre).",
+    "frente_ajeno": "Motor Cloudflare re-apuntado a Coord por otro chat ('Track email security errors'), orden de Jardinero 2026-12-09 17:32 -05. Documentos: frente_ajeno_motor_cloudflare.md + frente_ajeno_sonda_2026-12-09.json. Veredicto de la sonda (~23:05Z): el otro chat no ha publicado nada en relay_config; solo 2 filas gossip (ids 9611/9616, origen navegador@cloudflare). Este puntero registra la sonda, no afirma el estado del motor.",
+    "lista_de_decisiones": "lista_decisiones_fase4.md (9.653 B), compilada por el frente paralelo de la tanda 2 desde cierre fase 2 (decisiones 1-11), ejecucion fase 3 y censos tanda 1. EN CURSO: termina a mitad de B-2; el item C-1 (INVALIDO, pago) anunciado en cabecera aun no esta escrito. Los items son propuestas pendientes de palabra, no decisiones aprobadas.",
+    "reglas_rotacion_reparto": "No existe como documento aparte: las reglas viven en atlas seccion 3 y tiempo seccion 4; el valor del puntero las resume."
+  },
+  "resumen": {
+    "filas_totales": 9,
+    "listas_para_publicar": 9,
+    "pendientes_confirmacion": 0,
+    "existentes_con_mismo_valor": 0,
+    "existentes_con_valor_distinto": 0,
+    "relay_esperado_tras_publicar": "1.117 + 9 = 1.126 (si nada mas escribe entre la verificacion y la aplicacion; el script re-lee el total antes de publicar)"
+  },
+  "filas": [
+    {
+      "clave": "barrido_fase4_atlas_2026-12-09",
+      "valor": "Atlas de recursos y accesos MIU, bloque economico, fase 4 tanda 2, 2026-12-09 (BORRADOR hasta su palabra): mapa maestro Supabase 25 refs + Cloudflare 11 cuentas + pool LLM + GitHub 239 repos + Vercel 94 proyectos + Drive 2-C + GAS + logins base; diagnostico: el limite no esta en los recursos, esta en como se maneja la informacion; reglas de rotacion/reparto por familia (seccion 3) + tiempo por nodo (seccion 4) + como lo usa cualquier nodo (seccion 5). Local: hidden_files/fase4/atlas_recursos_accesos.md (89.133 B, medido 2026-12-09 23:09Z). Indice: atlas_indice.json.",
+      "valor_len": 572,
+      "valor_sha256_12": "f73f4ee27e06",
+      "estado": "listo",
+      "accion_si_aplica": "publicar",
+      "existente_verificado": {
+        "metodo": "GET PostgREST relay_config clave=in.(...) con anon Coord del volcado local, skill miu_api_direct",
+        "fecha_utc": "2026-12-09T23:09:00Z",
+        "resultado": "ausente (0 filas)",
+        "relay_config_total_en_ese_momento": 1117
+      }
+    },
+    {
+      "clave": "barrido_fase4_censo_supabase_cloudflare_2026-12-09",
+      "valor": "Censo Supabase+Cloudflare fase 4 tanda 1, 2026-12-09 22:41-23:02Z: 25 refs (1 vivo coord, 2 vivos sin anon, 9 congelados, 1 caida canada root 0, 3 muertos, 9 en 000 sin anon); coord relay 1.117/2.000 (55,9%), gossip 6.065, corpus 3.175; Cloudflare 11 cuentas, 27 tokens vivos de 48 distintos, 249 Workers en 9 cuentas, crons 5/5 solo en 5ea7cd88. Local: hidden_files/fase4/censo_supabase_cloudflare.md (25.576 B) + 3 brutos JSON.",
+      "valor_len": 429,
+      "valor_sha256_12": "93ea06d0c217",
+      "estado": "listo",
+      "accion_si_aplica": "publicar",
+      "existente_verificado": {
+        "metodo": "GET PostgREST relay_config clave=in.(...) con anon Coord del volcado local, skill miu_api_direct",
+        "fecha_utc": "2026-12-09T23:09:00Z",
+        "resultado": "ausente (0 filas)",
+        "relay_config_total_en_ese_momento": 1117
+      }
+    },
+    {
+      "clave": "barrido_fase4_censo_llm_servicios_2026-12-09",
+      "valor": "Censo pool LLM y servicios fase 4 tanda 1, 2026-12-09 ~22:30-22:45Z: Groq 527 golden distintos (30 probados 1 dic), Gemini 14 claves Coord + 53 golden, OpenRouter 27, Venice 26 (vigencia NO SE), DeepSeek saldo $0 (capacidad cero), Requesty cerrado 2026-12-02, SambaNova 11 claves solo en Canada; Tavily/Activepieces/ElevenLabs/Ably/Pusher sin medidor, uso ~0; Workers AI >=109.800 neuronas/dia libres. Local: hidden_files/fase4/censo_llm_servicios.md (24.500 B) + 3 brutos JSON.",
+      "valor_len": 478,
+      "valor_sha256_12": "bc2829f2eee4",
+      "estado": "listo",
+      "accion_si_aplica": "publicar",
+      "existente_verificado": {
+        "metodo": "GET PostgREST relay_config clave=in.(...) con anon Coord del volcado local, skill miu_api_direct",
+        "fecha_utc": "2026-12-09T23:09:00Z",
+        "resultado": "ausente (0 filas)",
+        "relay_config_total_en_ese_momento": 1117
+      }
+    },
+    {
+      "clave": "barrido_fase4_censo_github_vercel_drive_gas_2026-12-09",
+      "valor": "Censo GitHub+Vercel+Drive+GAS+Telegram+logins fase 4 tanda 1, 2026-12-09 22:41-22:57Z: 239 repos Jaime393; 45 workflows (31 eco + 14 MIU) activos; Vercel 8 equipos 94 proyectos, colmena 59/59 READY; Drive 2-C 15 GB uso 59,85%, L7 162 hijos; latido GAS vivo (ultimo 22:27:17Z), puente en contrato (11:47:44Z, 10:53 h); Telegram 12/12 vivos por getMe; logins base 0/11 alcanzables desde VM. Local: hidden_files/fase4/censo_github_vercel_drive_gas.md (40.199 B).",
+      "valor_len": 459,
+      "valor_sha256_12": "6e8b690e133b",
+      "estado": "listo",
+      "accion_si_aplica": "publicar",
+      "existente_verificado": {
+        "metodo": "GET PostgREST relay_config clave=in.(...) con anon Coord del volcado local, skill miu_api_direct",
+        "fecha_utc": "2026-12-09T23:09:00Z",
+        "resultado": "ausente (0 filas)",
+        "relay_config_total_en_ese_momento": 1117
+      }
+    },
+    {
+      "clave": "barrido_fase4_tiempo_propiedades_nodos_2026-12-09",
+      "valor": "Tabla de tiempo y propiedades fase 4 tanda 1, 2026-12-09 22:40-22:47Z: 12 jobs pg_cron Coord (~568 corridas/dia); latido GAS 96/dia; vigia silencio 92-94/dia; puente ~2 aterrizajes/dia; gossip Coord 413/dia (tope ~106 dias); relay Coord 1.117/2.000 (tope ~7-13 ene 2027); BD Coord 23 MB; choque :00 UTC en Actions (15 workflows) y pg_cron (7 jobs). Local: hidden_files/fase4/tiempo_propiedades_nodos.md (33.194 B).",
+      "valor_len": 414,
+      "valor_sha256_12": "814d17b893a2",
+      "estado": "listo",
+      "accion_si_aplica": "publicar",
+      "existente_verificado": {
+        "metodo": "GET PostgREST relay_config clave=in.(...) con anon Coord del volcado local, skill miu_api_direct",
+        "fecha_utc": "2026-12-09T23:09:00Z",
+        "resultado": "ausente (0 filas)",
+        "relay_config_total_en_ese_momento": 1117
+      }
+    },
+    {
+      "clave": "barrido_fase4_rotacion_reparto_2026-12-09",
+      "valor": "Reglas rotacion/reparto fase 4 (atlas seccion 3 + tiempo seccion 4, 2026-12-09): gossip repartir por hash entre 10 legibles (~41/dia c/u) + rotacion mensual con archivo previo (P6 ejecutada 8.803->5.973); relay NO se alarga con replica (copia completa crece igual) - frenar crecimiento y rotar el pool; replica a 3 proyectos compra supervivencia, no tiempo; corpus-sync 4/dia y distribuidor v2 4/dia mantener; deadman P3 96/dia mantener; latido segundo trigger fase ~7 min con contador (propuesta, sin aplicar); CF crons repartir entre cuentas (5ea7cd88 en 5/5).",
+      "valor_len": 562,
+      "valor_sha256_12": "dfb574a594a1",
+      "estado": "listo",
+      "accion_si_aplica": "publicar",
+      "existente_verificado": {
+        "metodo": "GET PostgREST relay_config clave=in.(...) con anon Coord del volcado local, skill miu_api_direct",
+        "fecha_utc": "2026-12-09T23:09:00Z",
+        "resultado": "ausente (0 filas)",
+        "relay_config_total_en_ese_momento": 1117
+      }
+    },
+    {
+      "clave": "barrido_fase4_frente_ajeno_2026-12-09",
+      "valor": "Frente ajeno en curso (fase 4 tanda 2, 2026-12-09): motor Cloudflare re-apuntado a Coord por otro chat ('Track email security errors'), orden de Jardinero 2026-12-09 17:32 -05 (22:32Z). Sonda 2026-12-09 ~23:05Z (SE): el otro chat NO ha publicado nada en relay_config (total 1.117 inmovil; 0 filas para motor/cloudflare/engine/frente_ajeno/track/email/barrido_fase4); unicas trazas: 2 filas gossip ids 9611/9616, origen navegador@cloudflare (22:51Z y 23:01Z). Local: hidden_files/fase4/frente_ajeno_motor_cloudflare.md + frente_ajeno_sonda_2026-12-09.json.",
+      "valor_len": 555,
+      "valor_sha256_12": "e86ca801aa90",
+      "estado": "listo",
+      "accion_si_aplica": "publicar",
+      "existente_verificado": {
+        "metodo": "GET PostgREST relay_config clave=in.(...) con anon Coord del volcado local, skill miu_api_direct",
+        "fecha_utc": "2026-12-09T23:09:00Z",
+        "resultado": "ausente (0 filas)",
+        "relay_config_total_en_ese_momento": 1117
+      }
+    },
+    {
+      "clave": "barrido_fase4_decisiones_2026-12-09",
+      "valor": "Lista de decisiones fase 4 bloque economico (tanda 2, 2026-12-09): items A-1..A-6 (5 YAML para navegador; desbloqueo replica; vigilante v3.6-coord; enganche serie Canada en job 6; reescritura failover; vigia GitHub con auth) + B-1 (feeder V152/Pulso_V1) + B-2 (arreglo POST termux_heartbeat, telefono). Documento EN CURSO: termina a mitad de B-2; el item C-1 (INVALIDO, pago) anunciado en cabecera aun no esta escrito. Todo pendiente de palabra; nada ejecutado. Local: hidden_files/fase4/lista_decisiones_fase4.md (9.653 B).",
+      "valor_len": 524,
+      "valor_sha256_12": "f24ac92d1c59",
+      "estado": "listo",
+      "accion_si_aplica": "publicar",
+      "existente_verificado": {
+        "metodo": "GET PostgREST relay_config clave=in.(...) con anon Coord del volcado local, skill miu_api_direct",
+        "fecha_utc": "2026-12-09T23:09:00Z",
+        "resultado": "ausente (0 filas)",
+        "relay_config_total_en_ese_momento": 1117
+      }
+    },
+    {
+      "clave": "barrido_fase4_2026-12-09",
+      "valor": "Fase 4 bloque economico, tanda 1 censos + tanda 2 atlas, decisiones, frente ajeno y despliegue, 2026-12-09: 4 censos (Supabase+Cloudflare, LLM+servicios, GitHub+Vercel+Drive+GAS+Telegram+logins, tiempo+propiedades) + atlas de recursos y accesos + lista de decisiones + sonda del frente ajeno + verificacion de consistencia + 6 brutos JSON. Coord relay 1.117, gossip 6.065 (medidos 22:40-23:02Z). Local: hidden_files/fase4/. Drive L7 (raiz) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase4/ pendientes de tarjeta (tanda 3). Punteros: barrido_fase4_*_2026-12-09. Solo lectura en esta tanda; cero escrituras en MIU vivo.",
+      "valor_len": 633,
+      "valor_sha256_12": "37b6132afc24",
+      "estado": "listo",
+      "accion_si_aplica": "publicar",
+      "existente_verificado": {
+        "metodo": "GET PostgREST relay_config clave=in.(...) con anon Coord del volcado local, skill miu_api_direct",
+        "fecha_utc": "2026-12-09T23:09:00Z",
+        "resultado": "ausente (0 filas)",
+        "relay_config_total_en_ese_momento": 1117
+      }
+    }
+  ]
+}
