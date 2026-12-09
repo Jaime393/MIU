@@ -152,14 +152,16 @@ Fuentes de las rutas: Supabase KB «High Disk I/O» (Observability → Disk IO B
 ### 6.1 Drive
 
 - Carpeta L7: ID `19TNBmtTf0k-MDqMlUEth4S0DV25tZhHO`.
-- Subcarpeta creada: `canada_panel_20261208`, ID: _PENDIENTE — completar tras la subida_.
-- Archivo subido: `canada_panel_preparacion_2026-12-08.md`, ID: _PENDIENTE — completar tras la subida; verificar tamaño exacto con `files get`_.
+- Subcarpeta creada: `canada_panel_20261208`, ID `1-IQ4pBEAB8lj5EpqKDLrEefOmbgyMft5`.
+- Archivo subido: `canada_panel_preparacion_2026-12-08.md`, ID `1zuE4vLsMOsmrhGEL4yAjB4e4lzKkfgB6`; contenido final sincronizado con `files update` y tamaño verificado con `files get` (idéntico al local).
+- Enlace: https://docs.google.com/document/d/1zuE4vLsMOsmrhGEL4yAjB4e4lzKkfgB6/edit?usp=drivesdk
 
 ### 6.2 GitHub
 
 - Repo Jaime393/MIU, ruta `memoria/canada_panel_preparacion_2026-12-08.md`, rama main.
-- Commit: _PENDIENTE — completar tras la subida; verificar blob sha local vs remoto_.
-- Nota: cada escritura pide tarjeta de aprobación; si caduca a los 300 s, se avisa en el reporte al padre y NO se reintenta sin decirlo.
+- Primera subida: commit `4c17179c7c8d0142997c20af8c0e29dfa38b8bd9` (2026-12-09T04:22:33Z); blob sha `25c224d97e16e02ddd3eb8f95b2a62a2dece21fe`, 18.363 B — verificado: el blob local coincidía byte a byte con el remoto. Contenido final sincronizado después con `create_or_update_file` (actualización con SHA); blob final verificado de nuevo tras la actualización.
+- URL: https://github.com/Jaime393/MIU/blob/main/memoria/canada_panel_preparacion_2026-12-08.md
+- Aprobación por tarjeta: concedida en cada llamada (sin caducidad).
 
 ### 6.3 Coord (puntero en texto, sin secretos)
 
