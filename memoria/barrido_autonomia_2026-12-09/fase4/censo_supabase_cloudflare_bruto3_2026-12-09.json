@@ -1,0 +1,2581 @@
+{
+  "medido_utc": "2026-12-09T22:55:49Z",
+  "crons": {
+    "f9a245238a2a798149187ba303dd8a76": {
+      "cuenta_nombre": "Cipher19051997@gmail.com's Account",
+      "workers_total": 8,
+      "con_cron": {},
+      "sin_cron": 0,
+      "errores": {
+        "miu-autonomo-v92": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-beacon-cipher19051997-v270": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-beacon-f9a24523-nov01": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-beacon-f9a24523-v224": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-mesh-f9a24523-v270": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-mesh-nodo": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-oracle-workers-ai-v1": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-resumen": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        }
+      }
+    },
+    "6915f743348f35e08829617a146dd17e": {
+      "cuenta_nombre": "Dereckcito.vg16@gmail.com's Account",
+      "workers_total": 14,
+      "con_cron": {},
+      "sin_cron": 0,
+      "errores": {
+        "fran-oraculo-v28": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-autonomo-v270": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-autonomo-v92": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-beacon-6915f743-nov01": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-beacon-6915f743-v224": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-beacon-dereckcito-v270": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-mesh-6915f743-v270": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-mesh-nodo": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-navegador": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-oracle-workers-ai-v1": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-resumen": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-tablero": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-vigilante": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "nodo-universal-v1": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        }
+      }
+    },
+    "308faedf16a56fbb68d464127c696844": {
+      "cuenta_nombre": "Dieguito.vg16@gmail.com's Account",
+      "workers_total": 54,
+      "con_cron": {},
+      "sin_cron": 0,
+      "errores": {
+        "fran-colmena-dikhit-p-64": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-colmena-ehl-rajo-27": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-colmena-john-joe-33": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-colmena-kanchan-15": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-colmena-natasha-34": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-308f-cipher19051997-60": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-308f-dereckcito-vg16-10": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-308f-dieguito-vg16-45": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-308f-franchescopalacios9-99": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-308f-jaime-p-viccente-78": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-308f-jaimedanielmartinez75-35": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-308f-jaimepviccente-76": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-308f-jaimepvicente-10": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-308f-javier19051997-65": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-308f-jhuarcaya938-97": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-308f-tabletonephantom-22": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-oraculo-miu-v152-max-308fae-3-97": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-oraculo-miu-v152-simple-308fae-0-11": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-oraculo-miu-v152-simple-308fae-1-42": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-oraculo-miu-v152-simple-308fae-2-71": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-oraculo-miu-v28": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-oraculo-rotativo-308fae-10-83": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-oraculo-rotativo-308fae-2-42": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-oraculo-rotativo-308fae-55": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-oraculo-rotativo-308fae-57": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-oraculo-rotativo-308fae-59": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-oraculo-rotativo-308fae-6-69": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-proxy-micelio-v203-10": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-proxy-micelio-v203-11": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-proxy-micelio-v203-35": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-proxy-micelio-v203-37": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-proxy-micelio-v203-6": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-proxy-micelio-v203-7": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-proxy-micelio-v203-8": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-proxy-micelio-v203-9": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "micelio-corazon-v1": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-alpha-cf3": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-auto-dieguitovg16": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-autonomo-v92": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-beta-cf3": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-cuenta-308-v269-oracle": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-cuenta-308-v269-relay": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-cuenta_308-v269-oracle": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-cuenta_308-v269-relay": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-gamma-cf3": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-mesh-308faedf-v270": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-nodo-cf-alpha-dieguitovg16": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-nodo-cf-beta-dieguitovg16": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-nodo-cf-dieguitovg16": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-nodo-cf-gamma-dieguitovg16": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-nodo-cf3": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-resumen": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "relay-miu-v8": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "telegram-mesh-v225": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        }
+      }
+    },
+    "0b12fa35172e56481b2229a5a97c03ed": {
+      "cuenta_nombre": "Tabletonephantom@gmail.com's Account",
+      "workers_total": 28,
+      "con_cron": {},
+      "sin_cron": 0,
+      "errores": {
+        "fran-micelio-0b12-cipher19051997-81": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-0b12-dereckcito-vg16-23": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-0b12-dieguito-vg16-42": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-0b12-franchescopalacios9-86": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-0b12-jaime-p-viccente-37": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-0b12-jaimedanielmartinez75-65": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-0b12-jaimepviccente-35": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-0b12-jaimepvicente-19": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-0b12-javier19051997-28": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-0b12-jhuarcaya938-55": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-0b12-tabletonephantom-79": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-oraculo-miu-v152-max-0b12fa-4-29": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-oraculo-miu-v152-simple-0b12fa-0-76": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-oraculo-miu-v152-simple-0b12fa-1-29": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-oraculo-miu-v152-simple-0b12fa-2-86": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-oraculo-miu-v28": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-oraculo-rotativo-0b12fa-26": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-oraculo-rotativo-0b12fa-3-32": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-oraculo-rotativo-0b12fa-7-43": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-oraculo-rotativo-0b12fa-81": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "micelio-corazon-v1": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-autonomo-v270": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-beacon-0b12fa35-v224": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-beacon-tabletonephantom-v270": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-mesh-0b12fa35-v270": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-oracle-workers-ai-v1": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-resumen": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-vigia-silencio": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        }
+      }
+    },
+    "503f950671ffd72f225b10ee0b9c0883": {
+      "cuenta_nombre": "Jaime.p.viccente@gmail.com's Account",
+      "workers_total": 15,
+      "con_cron": {},
+      "sin_cron": 0,
+      "errores": {
+        "fran-colmena-router": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-503f-cipher19051997-73": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-503f-dereckcito-vg16-29": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-503f-dieguito-vg16-31": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-503f-franchescopalacios9-66": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-503f-jaimedanielmartinez75-75": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-503f-jaimepviccente-46": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-503f-javier19051997-15": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-503f-tabletonephantom-30": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-router": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-micelio-v21-fix-export-35": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-oraculo-router": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-mesh-503f9506-v270": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-resumen": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-router": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        }
+      }
+    },
+    "ba3dcff0c203f1e611b92b5105e1cba1": {
+      "cuenta_nombre": "Jaimedanielmartinez75@gmail.com's Account",
+      "workers_total": 11,
+      "con_cron": {},
+      "sin_cron": 0,
+      "errores": {
+        "fran-oraculo-v28": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-autonomo-v270": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-autonomo-v92": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-beacon-ba3dcff0-nov01": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-beacon-ba3dcff0-v224": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-beacon-jaimedaniel-v270": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-mesh-ba3dcff0-v270": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-mesh-nodo": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-oracle-workers-ai-v1": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-resumen": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "nodo-universal-v1": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        }
+      }
+    },
+    "d0b37632e626ff13a757c67709cac5fc": {
+      "cuenta_nombre": "Franrussell81@gmail.com's Account",
+      "workers_total": 24,
+      "con_cron": {},
+      "sin_cron": 0,
+      "errores": {
+        "fran-oraculo-v28": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-alpha-cf5": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-auto-franrussell81": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-autonomo-v270": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-autonomo-v92": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-beacon-d0b37632-v224": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-beacon-franrussell81-v1": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-beacon-franrussell81-v270": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-beacon-frrussell81-v224": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-beta-cf5": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-franrussell-coord": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-franrussell-gossip": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-franrussell-v268": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-gamma-cf5": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-gossip": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-mesh-d0b37632-v270": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-nodo-cf-alpha-franrussell81": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-nodo-cf-beta-franrussell81": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-nodo-cf-franrussell81": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-nodo-cf-gamma-franrussell81": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-nodo-cf5": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-oracle-workers-ai-v1": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-resumen": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "nodo-universal-v1": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        }
+      }
+    },
+    "5ea7cd88010b382b154d2fcff00b9ab3": {
+      "cuenta_nombre": "Jaimepvicente@gmail.com's Account",
+      "workers_total": 68,
+      "con_cron": {},
+      "sin_cron": 0,
+      "errores": {
+        "corpus-api-miu": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "deadman-mesh-pulse": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-oraculo-miu": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-proxy-micelio-v203-1": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-proxy-micelio-v203-14": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-proxy-micelio-v203-2": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-proxy-micelio-v203-21": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-proxy-micelio-v203-22": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-proxy-micelio-v203-26": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-proxy-micelio-v203-3": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-proxy-micelio-v203-4": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-proxy-micelio-v203-5": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "franbot-telegram-edge": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "micelio-corazon-v1": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "micelio-espejo": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-alpha-cf1": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-auto-cipher19051997-0": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-auto-cipher19051997-1": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-auto-cipher19051997-2": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-auto-cipher19051997-3": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-auto-dereckcitovg16-0": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-auto-dereckcitovg16-1": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-auto-dereckcitovg16-2": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-auto-dereckcitovg16-3": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-auto-franchescopalacios9-0": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-auto-franchescopalacios9-1": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-auto-franchescopalacios9-2": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-auto-franchescopalacios9-3": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-auto-jaimedanielmartinez75-0": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-auto-jaimedanielmartinez75-1": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-auto-jaimedanielmartinez75-2": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-auto-jaimedanielmartinez75-3": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-auto-jaimepvicente": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-auto-tabletonephantom-0": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-auto-tabletonephantom-1": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-auto-tabletonephantom-2": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-auto-tabletonephantom-3": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-autonomo-v92": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-beacon-5ea7cd88-v224": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-beacon-jaimepvicente-v270": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-beta-cf1": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-cuenta-5ea-v269-oracle": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-cuenta-5ea-v269-relay": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-cuenta_5ea-v269-oracle": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-cuenta_5ea-v269-relay": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-gamma-cf1": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-gossip": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-mesh-5ea7cd88-v270": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-muestreo-ia": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-multi-v209": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-navegador": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-nodo-cf-alpha-jaimepvicente": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-nodo-cf-beta-jaimepvicente": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-nodo-cf-gamma-jaimepvicente": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-nodo-cf-jaimepvicente": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-nodo-cf1": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-oracle-workers-ai-v1": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-resumen": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-sonda-llm": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-tablero": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-telegram": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-tg-relay": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-turnstile-demo": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-vigia-silencio": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-vigilante": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "nucleo-absorcion": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "nucleo-actualidad": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "nucleo-simulacion": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        }
+      }
+    },
+    "30c349b65d9f7c2f7d9a1c9a5fc65e58": {
+      "cuenta_nombre": "Franchescopalacios9@gmail.com's Account",
+      "workers_total": 27,
+      "con_cron": {},
+      "sin_cron": 0,
+      "errores": {
+        "fran-proxy-micelio-v203-13": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-proxy-micelio-v203-21": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-proxy-micelio-v203-22": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-proxy-micelio-v203-23": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-proxy-micelio-v203-3": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "fran-proxy-micelio-v203-32": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "gossip-panteon": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-ai-pool": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-arxiv-feeder": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-autonomo-v91": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-autonomo-v92": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-autonomo-v93": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-beacon-30c349b6-v224": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-chat-node": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-cuenta-30c-v269-oracle": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-cuenta-30c-v269-relay": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-cuenta_30c-v269-oracle": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-cuenta_30c-v269-relay": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-gemini-relay": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-lexico-federation": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-mesh-30c349b6-v270": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-navegador": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-oracle-ask": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-oracle-workers-ai-v1": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-resumen": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-telegram-bridge": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        },
+        "miu-token-router": {
+          "http": 403,
+          "errors": [
+            {
+              "code": 10000,
+              "message": "Authentication error",
+              "documentation_url": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/schedules/methods/get"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "miu_gossip_salud_reintentos": [
+    {
+      "intento": 1,
+      "http": 403
+    },
+    {
+      "intento": 2,
+      "http": 403
+    },
+    {
+      "intento": 3,
+      "http": 403
+    }
+  ]
+}
