@@ -1,0 +1,48 @@
+{
+ "fecha": "2026-12-10T15:02:07.270876+00:00",
+ "ref": "fepyzxwyneervidlybvi",
+ "cron_job_9_11": {
+  "http": "201",
+  "raw": "[{\"jobid\":9,\"jobname\":\"medicion-semanal\",\"schedule\":\"0 6 * * 0\",\"active\":true,\"command\":\"SELECT public.fn_medicion_semanal(NULL)\"},{\"jobid\":11,\"jobname\":\"resondeo-excluidos-semanal\",\"schedule\":\"0 5 * * 0\",\"active\":true,\"command\":\"SELECT fn_resondeo_excluidos();\"}]"
+ },
+ "job_run_details_9_11": {
+  "http": "201",
+  "raw": "[]"
+ },
+ "tokens_estado_muertos": {
+  "http": "201",
+  "raw": "[{\"total\":17,\"muertos\":17,\"max_fallos\":110}]"
+ },
+ "resondeo_req_actual": {
+  "http": "201",
+  "raw": "[{\"clave\":\"resondeo_req_groq_api_key_3\",\"valor\":\"{\\\"ts\\\": \\\"2026-12-09T19:03:22.875307+00:00\\\", \\\"req\\\": 9729}\",\"updated_at\":\"2026-12-09 19:03:22.875307+00\"},{\"clave\":\"resondeo_req_groq_key3\",\"valor\":\"{\\\"ts\\\": \\\"2026-12-09T19:03:22.875307+00:00\\\", \\\"req\\\": 9730}\",\"updated_at\":\"2026-12-09 19:03:22.875307+00\"},{\"clave\":\"resondeo_req_llm_groq_key_4\",\"valor\":\"{\\\"ts\\\": \\\"2026-12-09T19:03:22.875307+00:00\\\", \\\"req\\\": 9731}\",\"updated_at\":\"2026-12-09 19:03:22.875307+00\"},{\"clave\":\"resondeo_req_llm_groq_key_5\",\"valor\":\"{\\\"ts\\\": \\\"2026-12-09T19:03:22.875307+00:00\\\", \\\"req\\\": 9732}\",\"updated_at\":\"2026-12-09 19:03:22.875307+00\"}]"
+ },
+ "veredictos_frente_recientes": {
+  "http": "201",
+  "raw": "[]"
+ },
+ "medicion_semanal_por_semana": {
+  "http": "201",
+  "raw": "[{\"semana_id\":\"2026-W50\",\"n\":12}]"
+ },
+ "medicion_no_medido": {
+  "http": "201",
+  "raw": "[{\"n\":6}]"
+ },
+ "medicion_puntero": {
+  "http": "201",
+  "raw": "[{\"clave\":\"medicion_semanal_ultima\",\"valor\":\"{\\\"avisos\\\": [], \\\"frenos\\\": [], \\\"medido_en\\\": \\\"2026-12-09T18:39:54.513723+00:00\\\", \\\"semana_id\\\": \\\"2026-W50\\\", \\\"proyectos_ok\\\": 1, \\\"pg_net_en_coord\\\": true, \\\"proyectos_error\\\": 10}\",\"updated_at\":\"2026-12-09 18:39:54.513723+00\"}]"
+ },
+ "gossip_medicion_semanal": {
+  "http": "201",
+  "raw": "[{\"id\":9500,\"tipo\":\"medicion_semanal\",\"origen\":\"pg_cron-medicion-semanal\",\"ts\":\"2026-12-09 18:39:54.513723+00\"},{\"id\":9498,\"tipo\":\"medicion_semanal\",\"origen\":\"pg_cron-medicion-semanal\",\"ts\":\"2026-12-09 18:38:36.604882+00\"}]"
+ },
+ "job_run_details_10_8": {
+  "http": "201",
+  "raw": "[{\"jobid\":10,\"runid\":10080,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 12:30:00.148379+00\",\"end_time\":\"2026-12-10 12:30:00.260867+00\",\"msg\":\"1 row\"},{\"jobid\":8,\"runid\":10061,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 12:00:00.179309+00\",\"end_time\":\"2026-12-10 12:00:00.192657+00\",\"msg\":\"INSERT 0 1\"},{\"jobid\":10,\"runid\":9937,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 06:30:00.135149+00\",\"end_time\":\"2026-12-10 06:30:00.271682+00\",\"msg\":\"1 row\"},{\"jobid\":10,\"runid\":9796,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 00:30:00.130566+00\",\"end_time\":\"2026-12-10 00:30:00.268138+00\",\"msg\":\"1 row\"}]"
+ },
+ "heartbeat_vigia_prueba": {
+  "http": "201",
+  "raw": "[{\"n\":1,\"max_ts\":\"2026-12-10 12:00:00.179363+00\"}]"
+ }
+}
