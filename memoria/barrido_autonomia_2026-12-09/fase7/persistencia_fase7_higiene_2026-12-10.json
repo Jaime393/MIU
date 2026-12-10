@@ -1,0 +1,183 @@
+{
+  "fecha_utc": "2026-12-10T16:34:37Z",
+  "archivos_escaneados": 63,
+  "totales_por_patron": {
+    "jwt_eyJ_10plus": 0,
+    "jwt_eyJ_20plus": 0,
+    "telegram_bot_token": 0,
+    "sbp_valor": 0,
+    "sk_valor": 0,
+    "sk_proj_valor": 0,
+    "ghp_valor": 0,
+    "gsk_valor": 0,
+    "AIza_valor": 0,
+    "xoxb_valor": 0,
+    "AKIA_valor": 0,
+    "bearer_largo": 0,
+    "flag_jwt_redactado": 29,
+    "flag_telegram_redacted": 61
+  },
+  "por_archivo": {
+    "borradores_listos_para_palabra_2026-12-10.md": {},
+    "cierre_fase6_verificacion_2026-12-10.md": {},
+    "diagnostico_ciclo_llm_mudo_2026-12-10.md": {},
+    "fase7_coord_relay_nombres_2026-12-10.json": {},
+    "fase7_dryrun.py": {},
+    "fase7_dryrun_2026-12-10.json": {},
+    "fase7_followup_2026-12-10.json": {},
+    "fase7_frenteB4_llamada_diagnostica_venice_2026-12-10.json": {},
+    "fase7_frenteB4_sonda_coord_2026-12-10.json": {},
+    "fase7_frenteB4_sonda_groq_2026-12-10.json": {},
+    "fase7_frenteB4_sonda_venice_2026-12-10.json": {},
+    "fase7_net_req.py": {},
+    "fase7_net_req_2026-12-10.json": {},
+    "fase7_prep_jobs9_11.py": {},
+    "fase7_prep_jobs9_11_2026-12-10.json": {},
+    "fase7_sonda2_conteos.py": {},
+    "fase7_sonda2_conteos_bruto_2026-12-10.json": {},
+    "fase7_sonda3.py": {},
+    "fase7_sonda3_bruto_2026-12-10.json": {},
+    "fase7_sonda4.py": {},
+    "fase7_sonda4_bruto_2026-12-10.json": {},
+    "fase7_sonda_replica.py": {},
+    "fase7_sonda_replica_bruto_2026-12-10.json": {},
+    "fase7_tokens_detalle.py": {},
+    "fase7_tokens_detalle2.py": {},
+    "fase7_tokens_detalle2_2026-12-10.json": {},
+    "fase7_tokens_detalle_2026-12-10.json": {},
+    "fase7_verif_job10_4ta.py": {},
+    "fase7_verificacion_borradores.py": {},
+    "fase7_verificacion_borradores_2026-12-10.json": {},
+    "lista_decisiones_fase7.md": {},
+    "persistencia_fase7_coord_aplicar.py": {},
+    "persistencia_fase7_coord_aplicar_2026-12-10.json": {},
+    "persistencia_fase7_coord_generar.py": {},
+    "persistencia_fase7_coord_payloads.json": {},
+    "persistencia_fase7_coord_verif_2026-12-10.json": {},
+    "persistencia_fase7_drive_antes_2026-12-10.json": {},
+    "persistencia_fase7_drive_despues_2026-12-10.json": {},
+    "persistencia_fase7_drive_log_2026-12-10.jsonl": {},
+    "persistencia_fase7_drive_subir.py": {},
+    "persistencia_fase7_github_log_2026-12-10.jsonl": {},
+    "persistencia_fase7_github_push_bruto.sh": {},
+    "persistencia_fase7_github_subir.py": {},
+    "persistencia_fase7_github_verif.py": {},
+    "persistencia_fase7_github_verif_2026-12-10.json": {},
+    "persistencia_fase7_higiene.py": {},
+    "persistencia_fase7_higiene_2026-12-10.json": {
+      "flag_telegram_redacted": 5
+    },
+    "persistencia_fase7_manifiesto_generar.py": {
+      "flag_jwt_redactado": 2,
+      "flag_telegram_redacted": 1
+    },
+    "reparacion_ciclo_llm_borrador.md": {},
+    "replica_rutas_actualizado_2026-12-10.md": {},
+    "verif_drive_fase6.py": {},
+    "verif_drive_l7_fase6.json": {},
+    "verif_github_fase6.json": {},
+    "verif_github_fase6.py": {},
+    "verificacion_consistencia_fase7.md": {
+      "flag_jwt_redactado": 1
+    },
+    "verificacion_retorno_canada.py": {},
+    "verificacion_retorno_canada_2026-12-10.md": {
+      "flag_jwt_redactado": 1
+    },
+    "verificacion_retorno_canada_bruto2_2026-12-10.json": {},
+    "verificacion_retorno_canada_bruto3_2026-12-10.json": {},
+    "verificacion_retorno_canada_bruto_2026-12-10.json": {
+      "flag_jwt_redactado": 25,
+      "flag_telegram_redacted": 55
+    },
+    "verificacion_retorno_canada_sonda2.py": {},
+    "verificacion_retorno_canada_sonda3.py": {},
+    "vigilancia_job10_groq_2026-12-10.md": {}
+  },
+  "hallazgos_contexto_enmascarado": [
+    {
+      "archivo": "persistencia_fase7_higiene_2026-12-10.json",
+      "patron": "flag_telegram_redacted",
+      "benigno_probable": false,
+      "contexto_enmascarado": "\\\\\\n tokens text[] := ARRAY[\\\\\\\\n '[REDACTED-MATCH]',\\\\\\\\n '[REDACTED-MATCH]',\\\\\\\\n '[TELEGR\" }, { \"archivo\": \"verificacio"
+    },
+    {
+      "archivo": "persistencia_fase7_higiene_2026-12-10.json",
+      "patron": "flag_telegram_redacted",
+      "benigno_probable": false,
+      "contexto_enmascarado": "ble\": false, \"contexto_enmascarado\": \":= ARRAY[\\\\\\\\n '[REDACTED-MATCH]',\\\\\\\\n '[REDACTED-MATCH]',\\\\\\\\n '[TELEGRAM-BOT-TOKEN-REDACT"
+    },
+    {
+      "archivo": "persistencia_fase7_higiene_2026-12-10.json",
+      "patron": "flag_telegram_redacted",
+      "benigno_probable": false,
+      "contexto_enmascarado": "LEGRAM-BOT-TOKEN-REDACTED]',\\\\\\\\n '[REDACTED-MATCH]',\\\\\\\\n '[REDACTED-MATCH]',\\\\\\\\n '[TELEGR\" }, { \"archivo\": \"verificacio"
+    },
+    {
+      "archivo": "persistencia_fase7_manifiesto_generar.py",
+      "patron": "flag_jwt_redactado",
+      "benigno_probable": false,
+      "contexto_enmascarado": "ocurrencias de `[TELEGRAM-BOT-TOKEN-REDACTED]` y **25** de `[REDACTED-MATCH]` (las 2 restantes del total de 27 `[JWT-REDACTADO]` en `fas"
+    },
+    {
+      "archivo": "persistencia_fase7_manifiesto_generar.py",
+      "patron": "flag_jwt_redactado",
+      "benigno_probable": false,
+      "contexto_enmascarado": "25** de `[JWT-REDACTADO]` (las 2 restantes del total de 27 `[REDACTED-MATCH]` en `fase7/` son menciones en texto en los dos informes `.m"
+    },
+    {
+      "archivo": "persistencia_fase7_manifiesto_generar.py",
+      "patron": "flag_telegram_redacted",
+      "benigno_probable": false,
+      "contexto_enmascarado": "rificó: **{tot['flag_telegram_redacted']}** ocurrencias de `[REDACTED-MATCH]` y **25** de `[JWT-REDACTADO]` (las 2 restantes del total d"
+    },
+    {
+      "archivo": "verificacion_consistencia_fase7.md",
+      "patron": "flag_jwt_redactado",
+      "benigno_probable": false,
+      "contexto_enmascarado": "do, INCOMPLETO en lo no declarado.** Las 25 ocurrencias de `[REDACTED-MATCH]` están exactamente como se declaró (25). **Pero el mismo ar"
+    },
+    {
+      "archivo": "verificacion_retorno_canada_2026-12-10.md",
+      "patron": "flag_jwt_redactado",
+      "benigno_probable": false,
+      "contexto_enmascarado": "en los brutos se redactó (25 ocurrencias reemplazadas por `[REDACTED-MATCH]`). - **Contexto pre-caída citado:** Canada caída desde 2026"
+    },
+    {
+      "archivo": "verificacion_retorno_canada_bruto_2026-12-10.json",
+      "patron": "flag_jwt_redactado",
+      "benigno_probable": false,
+      "contexto_enmascarado": "ORD; webhook_url TEXT; ok_n INT := 0;\\\\n anon_key TEXT := '[REDACTED-MATCH]';\\\\nBEGIN\\\\n webhook_url := 'https://fxmupxpwzzxnjcscpyuw."
+    },
+    {
+      "archivo": "verificacion_retorno_canada_bruto_2026-12-10.json",
+      "patron": "flag_jwt_redactado",
+      "benigno_probable": false,
+      "contexto_enmascarado": "ttp_get(urls[i], jsonb_build_object('Authorization','Bearer [REDACTED-MATCH]'));\\\\n END LOOP;\\\\n INSERT INTO gossip_log(origen,tipo,pa"
+    },
+    {
+      "archivo": "verificacion_retorno_canada_bruto_2026-12-10.json",
+      "patron": "flag_jwt_redactado",
+      "benigno_probable": false,
+      "contexto_enmascarado": "ract(epoch from now())::bigint::text;\\\\n anon_key TEXT := '[REDACTED-MATCH]';\\\\nBEGIN\\\\n SELECT phi, ciclo, nodos_activos INTO phi_val"
+    },
+    {
+      "archivo": "verificacion_retorno_canada_bruto_2026-12-10.json",
+      "patron": "flag_telegram_redacted",
+      "benigno_probable": false,
+      "contexto_enmascarado": "ext; nc int; na int;\\\\n tokens text[] := ARRAY[\\\\n '[REDACTED-MATCH]',\\\\n '[TELEGRAM-BOT-TOKEN-REDACTED]',\\\\n '[TELEGR"
+    },
+    {
+      "archivo": "verificacion_retorno_canada_bruto_2026-12-10.json",
+      "patron": "flag_telegram_redacted",
+      "benigno_probable": false,
+      "contexto_enmascarado": ":= ARRAY[\\\\n '[TELEGRAM-BOT-TOKEN-REDACTED]',\\\\n '[REDACTED-MATCH]',\\\\n '[TELEGRAM-BOT-TOKEN-REDACTED]',\\\\n '[TELEGR"
+    },
+    {
+      "archivo": "verificacion_retorno_canada_bruto_2026-12-10.json",
+      "patron": "flag_telegram_redacted",
+      "benigno_probable": false,
+      "contexto_enmascarado": "DACTED]',\\\\n '[TELEGRAM-BOT-TOKEN-REDACTED]',\\\\n '[REDACTED-MATCH]',\\\\n '[TELEGRAM-BOT-TOKEN-REDACTED]',\\\\n '[TELEGR"
+    }
+  ]
+}
