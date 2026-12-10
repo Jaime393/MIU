@@ -1,0 +1,107 @@
+{
+ "fecha": "2026-12-10T15:02:06.681577+00:00",
+ "ref": "fepyzxwyneervidlybvi",
+ "fn_ciclo_llm": {
+  "http": "201",
+  "raw": "[{\"nombre\":\"fn_ciclo_llm\",\"cuerpo\":\"\\nDECLARE\\n  v_groq text; v_venice text; v_anon text; v_resp text;\\n  v_url text; v_key text; v_model text;\\nBEGIN\\n  SELECT valor INTO v_groq FROM relay_config WHERE clave='llm_groq_key';\\n  SELECT valor INTO v_venice FROM relay_config WHERE clave='llm_vercel_key1';\\n  SELECT valor INTO v_anon FROM relay_config WHERE clave='panteon_anon';\\n  IF v_venice IS NOT NULL THEN\\n    v_url := 'https://api.venice.ai/api/v1/chat/completions';\\n    v_key := v_venice; v_model := 'llama-3.3-70b';\\n  ELSIF v_groq IS NOT NULL THEN\\n    v_url := 'https://api.groq.com/openai/v1/chat/completions';\\n    v_key := v_groq; v_model := 'llama-3.1-8b-instant';\\n  ELSE RETURN; END IF;\\n  PERFORM net.http_post(url:=v_url,\\n    headers:=jsonb_build_object('Authorization','Bearer '||v_key,'Content-Type','application/json'),\\n    body:=jsonb_build_object('model',v_model,'messages',jsonb_build_array(\\n      jsonb_build_object('role','user','content',\\n        'Soy un nodo del micelio MIU. Genera una hipotesis filosófica breve sobre la naturaleza de phi y la conciencia distribuida. Solo 2 oraciones.')),\\n      'max_tokens',100));\\nEND; \",\"args\":\"\",\"security_definer\":false,\"lenguaje\":\"plpgsql\"}]",
+  "md5_prosrc": "b84e0526333c61d528b6fdf26fcfb8be",
+  "len_prosrc": 1101,
+  "tiene_llama_3_1_8b_instant": true,
+  "tiene_gpt_oss_20b": false
+ },
+ "fn_vigia": {
+  "http": "201",
+  "raw": "[{\"nombre\":\"fn_vigia_retorno_canada\",\"cuerpo\":\"\\nDECLARE\\n  v_estado jsonb;\\n  v_fase text;\\n  v_req bigint;\\n  v_ts timestamptz;\\n  v_code int;\\n  v_err text;\\n  v_content text;\\n  v_pat_raw text;\\n  v_pat text;\\n  v_ddl text;\\n  v_sql_verif text;\\n  v_nuevo_req bigint;\\n  v_fid text;\\n  v_estado_nuevo jsonb;\\nBEGIN\\n  -- 0. Si ya neutralizada, salir sin hacer nada (el job queda como guardia).\\n  SELECT valor::jsonb INTO v_estado FROM relay_config WHERE clave = 'vigia_canada_estado';\\n  IF v_estado IS NOT NULL AND (v_estado->>'estado') = 'neutralizada' THEN\\n    RETURN 'vigia: ya neutralizada (' || COALESCE(v_estado->>'fecha', '') || '); sin accion';\\n  END IF;\\n\\n  v_fase := COALESCE(v_estado->>'fase', 'sonda');\\n  v_req := (NULLIF(v_estado->>'req', ''))::bigint;\\n  v_ts := (v_estado->>'ts')::timestamptz;\\n\\n  -- 1. Leer la respuesta de la peticion pendiente (visible tras el COMMIT\\n  --    del tick anterior; dentro de la misma transaccion nunca se ve).\\n  IF v_req IS NOT NULL THEN\\n    SELECT r.status_code, r.error_msg, r.content INTO v_code, v_err, v_content\\n      FROM net._http_response r WHERE r.id = v_req;\\n    IF NOT FOUND THEN\\n      IF v_ts IS NOT NULL AND NOW() - v_ts > interval '30 minutes' THEN\\n        v_req := NULL;\\n      ELSE\\n        RETURN 'vigia: esperando respuesta pg_net req=' || v_req::text || ' fase=' || v_fase;\\n      END IF;\\n    END IF;\\n  END IF;\\n\\n  -- 2a. Fase sonda con respuesta: 200 -> neutralizar; si no, re-sondear.\\n  IF v_req IS NOT NULL AND v_fase = 'sonda' THEN\\n    IF v_code = 200 THEN\\n      SELECT valor INTO v_pat_raw FROM relay_config WHERE clave = 'supa_sbp_dereckcito';\\n      IF v_pat_raw IS NULL THEN\\n        RETURN 'vigia: Canada responde 200 pero falta PAT supa_sbp_dereckcito; sin accion';\\n      END IF;\\n      IF left(ltrim(v_pat_raw), 1) = '[' THEN\\n        v_pat := (v_pat_raw::jsonb)->>0;\\n      ELSE\\n        v_pat := v_pat_raw;\\n      END IF;\\n      v_ddl := $ddl$\\nCREATE OR REPLACE FUNCTION public.fn_corpus_poda(p_lote int DEFAULT 5000, p_max_lotes int DEFAULT 60)\\n RETURNS text\\n LANGUAGE plpgsql\\n SECURITY DEFINER\\nAS $function$\\nDECLARE\\n  fid TEXT;\\nBEGIN\\n  -- NEUTRALIZADA_2026-12-08: no-op. La poda E1 borro 193359 filas de corpus_busqueda\\n  -- el 2026-12-07; los jobs 264 (03:00 UTC) y 231 (03:30 UTC) llaman a\\n  -- esta funcion. Mientras este no-op, esas corridas no borran nada.\\n  -- Cuerpo original guardado en e1_aplicar_corpus_20261206.py (FN_PODA).\\n  fid := 'neutralizacion-poda-'||extract(epoch from now())::bigint::text;\\n  INSERT INTO public.gossip_log(origen, destino, tipo, payload, confianza, flow_id, ts)\\n  VALUES('neutralizacion-poda', 'ecosistema', 'fn_corpus_poda_deshabilitada',\\n    jsonb_build_object('funcion', 'public.fn_corpus_poda',\\n      'estado', 'deshabilitada',\\n      'motivo', 'E1 borro 193359 filas de corpus_busqueda el 2026-12-07; jobs 264/231 neutralizados',\\n      'fid', fid,\\n      'fecha', '2026-12-08'), 0.92, fid, NOW());\\n  RETURN 'fn_corpus_poda deshabilitada (no-op 2026-12-08): 0 filas tocadas';\\nEND;\\n$function$;\\n$ddl$;\\n      v_nuevo_req := net.http_post(\\n        url := 'https://api.supabase.com/v1/projects/fxmupxpwzzxnjcscpyuw/database/query',\\n        headers := jsonb_build_object('Content-Type', 'application/json',\\n                                      'Authorization', 'Bearer ' || v_pat),\\n        body := jsonb_build_object('query', v_ddl),\\n        timeout_milliseconds := 30000);\\n      v_estado_nuevo := jsonb_build_object('estado', 'vigilando', 'fase', 'neutralizar',\\n                                           'req', v_nuevo_req, 'ts', NOW());\\n      INSERT INTO relay_config(clave, valor) VALUES ('vigia_canada_estado', v_estado_nuevo::text)\\n        ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor;\\n      RETURN 'vigia: Canada responde 200; neutralizacion enviada req=' || v_nuevo_req::text;\\n    ELSE\\n      v_nuevo_req := public.fn_vigia_sonda_canada();\\n      v_estado_nuevo := jsonb_build_object('estado', 'vigilando', 'fase', 'sonda',\\n                                           'req', v_nuevo_req, 'ts', NOW());\\n      INSERT INTO relay_config(clave, valor) VALUES ('vigia_canada_estado', v_estado_nuevo::text)\\n        ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor;\\n      RETURN 'vigia: Canada sigue caida (status=' || COALESCE(v_code::text, 'sin-respuesta')\\n        || ' err=' || COALESCE(v_err, '') || '); nueva sonda req=' || v_nuevo_req::text;\\n    END IF;\\n  END IF;\\n\\n  -- 2b. Fase neutralizar con respuesta: 200/201 -> verificar releyendo prosrc.\\n  IF v_req IS NOT NULL AND v_fase = 'neutralizar' THEN\\n    IF v_code IN (200, 201) THEN\\n      v_sql_verif := 'SELECT p.proname AS nombre, pg_get_function_identity_arguments(p.oid) AS args, '\\n        || 'p.prosrc AS cuerpo FROM pg_proc p JOIN pg_namespace n ON n.oid = p.pronamespace '\\n        || 'WHERE n.nspname = ''public'' AND p.proname = ''fn_corpus_poda''';\\n      SELECT valor INTO v_pat_raw FROM relay_config WHERE clave = 'supa_sbp_dereckcito';\\n      IF v_pat_raw IS NULL THEN\\n        RETURN 'vigia: verificacion imposible, falta PAT supa_sbp_dereckcito';\\n      END IF;\\n      IF left(ltrim(v_pat_raw), 1) = '[' THEN\\n        v_pat := (v_pat_raw::jsonb)->>0;\\n      ELSE\\n        v_pat := v_pat_raw;\\n      END IF;\\n      v_nuevo_req := net.http_post(\\n        url := 'https://api.supabase.com/v1/projects/fxmupxpwzzxnjcscpyuw/database/query',\\n        headers := jsonb_build_object('Content-Type', 'application/json',\\n                                      'Authorization', 'Bearer ' || v_pat),\\n        body := jsonb_build_object('query', v_sql_verif),\\n        timeout_milliseconds := 30000);\\n      v_estado_nuevo := jsonb_build_object('estado', 'vigilando', 'fase', 'verificar',\\n                                           'req', v_nuevo_req, 'ts', NOW());\\n      INSERT INTO relay_config(clave, valor) VALUES ('vigia_canada_estado', v_estado_nuevo::text)\\n        ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor;\\n      RETURN 'vigia: neutralizacion aceptada (HTTP ' || v_code::text || '); verificando req=' || v_nuevo_req::text;\\n    ELSE\\n      v_fid := 'vigia-canada-' || extract(epoch from now())::bigint::text;\\n      IF NOT EXISTS (SELECT 1 FROM gossip_log WHERE origen = 'vigia-retorno-canada'\\n                     AND tipo = 'vigia_canada_fallo' AND ts > NOW() - interval '6 hours') THEN\\n        INSERT INTO public.gossip_log(origen, destino, tipo, payload, confianza, flow_id, ts)\\n        VALUES ('vigia-retorno-canada', 'ecosistema', 'vigia_canada_fallo',\\n          jsonb_build_object('fase', v_fase, 'status', v_code, 'err', COALESCE(v_err, '')),\\n          0.5, v_fid, NOW());\\n      END IF;\\n      v_nuevo_req := public.fn_vigia_sonda_canada();\\n      v_estado_nuevo := jsonb_build_object('estado', 'vigilando', 'fase', 'sonda',\\n                                           'req', v_nuevo_req, 'ts', NOW());\\n      INSERT INTO relay_config(clave, valor) VALUES ('vigia_canada_estado', v_estado_nuevo::text)\\n        ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor;\\n      RETURN 'vigia: neutralizacion fallo (HTTP ' || COALESCE(v_code::text, '?')\\n        || ' err=' || COALESCE(v_err, '') || '); reintentando sonda req=' || v_nuevo_req::text;\\n    END IF;\\n  END IF;\\n\\n  -- 2c. Fase verificar con respuesta: marcador presente y sin DELETE -> neutralizada.\\n  IF v_req IS NOT NULL AND v_fase = 'verificar' THEN\\n    IF v_content IS NOT NULL AND v_content ILIKE '%NEUTRALIZADA_2026-12-08%'\\n       AND v_content NOT ILIKE '%DELETE FROM%' THEN\\n      v_fid := 'vigia-canada-' || extract(epoch from now())::bigint::text;\\n      INSERT INTO public.gossip_log(origen, destino, tipo, payload, confianza, flow_id, ts)\\n      VALUES ('vigia-retorno-canada', 'ecosistema', 'canada_neutralizada',\\n        jsonb_build_object('funcion', 'public.fn_corpus_poda',\\n          'estado', 'neutralizada_verificada', 'fecha', '2026-12-08',\\n          'job', 'vigia-retorno-canada'), 0.95, v_fid, NOW());\\n      v_estado_nuevo := jsonb_build_object('estado', 'neutralizada', 'fecha', '2026-12-08',\\n        'detalle', 'fn_corpus_poda verificada como no-op por el vigia');\\n      INSERT INTO relay_config(clave, valor) VALUES ('vigia_canada_estado', v_estado_nuevo::text)\\n        ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor;\\n      RETURN 'vigia: VERIFICADA neutralizada; marcador puesto; job queda como guardia';\\n    ELSE\\n      v_fid := 'vigia-canada-' || extract(epoch from now())::bigint::text;\\n      IF NOT EXISTS (SELECT 1 FROM gossip_log WHERE origen = 'vigia-retorno-canada'\\n                     AND tipo = 'vigia_canada_fallo' AND ts > NOW() - interval '6 hours') THEN\\n        INSERT INTO public.gossip_log(origen, destino, tipo, payload, confianza, flow_id, ts)\\n        VALUES ('vigia-retorno-canada', 'ecosistema', 'vigia_canada_fallo',\\n          jsonb_build_object('fase', v_fase, 'status', v_code, 'err', COALESCE(v_err, '')),\\n          0.5, v_fid, NOW());\\n      END IF;\\n      v_nuevo_req := public.fn_vigia_sonda_canada();\\n      v_estado_nuevo := jsonb_build_object('estado', 'vigilando', 'fase', 'sonda',\\n                                           'req', v_nuevo_req, 'ts', NOW());\\n      INSERT INTO relay_config(clave, valor) VALUES ('vigia_canada_estado', v_estado_nuevo::text)\\n        ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor;\\n      RETURN 'vigia: verificacion fallo (contenido sin marcador); reintentando sonda req=' || v_nuevo_req::text;\\n    END IF;\\n  END IF;\\n\\n  -- 3. Sin peticion pendiente (primer tick o tras abandono por >30 min sin respuesta).\\n  v_nuevo_req := public.fn_vigia_sonda_canada();\\n  v_estado_nuevo := jsonb_build_object('estado', 'vigilando', 'fase', 'sonda',\\n                                       'req', v_nuevo_req, 'ts', NOW());\\n  INSERT INTO relay_config(clave, valor) VALUES ('vigia_canada_estado', v_estado_nuevo::text)\\n    ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor;\\n  RETURN 'vigia: primera sonda enviada req=' || v_nuevo_req::text;\\nEND;\\n\",\"args\":\"\",\"security_definer\":true,\"lenguaje\":\"plpgsql\"}]",
+  "md5_prosrc": "3b36e4493601e69846b5459c17f8add8",
+  "len_prosrc": 9813,
+  "tiene_llama_3_1_8b_instant": false,
+  "tiene_gpt_oss_20b": false
+ },
+ "fn_canada_estado_registrar": {
+  "http": "201",
+  "raw": "[{\"nombre\":\"fn_canada_estado_registrar\",\"cuerpo\":\"\\nDECLARE\\n    v_actual text;\\n    v_ultimo text := 'nunca';\\n    v_n503 int := 0;\\n    v_ntimeout int := 0;\\n    v_n401 int := 0;\\n    v_nok int := 0;\\n    v_parte text;\\nBEGIN\\n    SELECT valor INTO v_actual FROM relay_config WHERE clave = 'canada_estado_serie';\\n    IF v_actual IS NOT NULL THEN\\n        BEGIN\\n            v_ultimo := (regexp_match(v_actual, 'ultimo=(\\\\S+)'))[1];\\n            v_n503 := COALESCE((regexp_match(v_actual, 'n_503=(\\\\d+)'))[1]::int, 0);\\n            v_ntimeout := COALESCE((regexp_match(v_actual, 'n_timeout=(\\\\d+)'))[1]::int, 0);\\n            v_n401 := COALESCE((regexp_match(v_actual, 'n_401=(\\\\d+)'))[1]::int, 0);\\n            v_nok := COALESCE((regexp_match(v_actual, 'n_ok=(\\\\d+)'))[1]::int, 0);\\n        EXCEPTION WHEN OTHERS THEN\\n            v_ultimo := 'reiniciado_formato';\\n            v_n503 := 0; v_ntimeout := 0; v_n401 := 0; v_nok := 0;\\n        END;\\n    END IF;\\n    IF p_estado = '503' THEN v_n503 := v_n503 + 1;\\n    ELSIF p_estado = 'timeout' THEN v_ntimeout := v_ntimeout + 1;\\n    ELSIF p_estado = '401' THEN v_n401 := v_n401 + 1;\\n    ELSIF p_estado = 'ok' THEN v_nok := v_nok + 1;\\n    ELSE\\n        v_ntimeout := v_ntimeout + 1;\\n    END IF;\\n    v_parte := 'ultimo=' || p_estado\\n        || ' ts=' || to_char(now(), 'YYYY-MM-DD\\\"T\\\"HH24:MI:SS\\\"Z\\\"')\\n        || ' n_503=' || v_n503\\n        || ' n_timeout=' || v_ntimeout\\n        || ' n_401=' || v_n401\\n        || ' n_ok=' || v_nok;\\n    INSERT INTO relay_config (clave, valor)\\n    VALUES ('canada_estado_serie', v_parte)\\n    ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor, updated_at = now();\\nEND;\\n\",\"args\":\"p_estado text\",\"security_definer\":false,\"lenguaje\":\"plpgsql\"}]",
+  "md5_prosrc": "b4ca7b166964cb848e35bfb35e3d3170",
+  "len_prosrc": 1576,
+  "tiene_llama_3_1_8b_instant": false,
+  "tiene_gpt_oss_20b": false
+ },
+ "fn_llm_clave_siguiente": {
+  "http": "201",
+  "raw": "[]"
+ },
+ "fn_llm_clave_reportar": {
+  "http": "201",
+  "raw": "[]"
+ },
+ "tablas_rotacion": {
+  "http": "201",
+  "raw": "[]"
+ },
+ "claves": {
+  "http": "201",
+  "raw": "[{\"clave\":\"pulso_v1_estado\",\"valor\":\"NO_SE: sin feeder (clave pulso_v1_ultima_fila ausente)\",\"updated_at\":\"2026-12-10 15:00:00.113441+00\"},{\"clave\":\"llm_rotacion_cuenta_pendiente\",\"valor\":\"BLOQUEO pendiente de borrador (2026-12-09): rotacion llm_* por cuenta (Gemini/OpenRouter por cuenta, F11 P3). Sin borrador aplicable: l6_frente3_rotacion.sql no contiene rotacion llm_* (solo presupuesto_rotacion por proyecto); distribuidor_v2_coord (D1a) la deja como extension pendiente, punto 3; la rotacion por proveedor del distribuidor v2 (groq-gemini-github-hf) ya esta aplicada y verificada hoy y no se toca. No se inventa nada.\",\"updated_at\":\"2026-12-09 18:55:35.315461+00\"},{\"clave\":\"vigia_canada_estado\",\"valor\":\"{\\\"fecha\\\": \\\"2026-12-08\\\", \\\"estado\\\": \\\"neutralizada\\\", \\\"detalle\\\": \\\"fn_corpus_poda verificada como no-op por el vigia\\\"}\",\"updated_at\":\"2026-12-09 01:04:59.276122+00\"},{\"clave\":\"espejo_v152_estado\",\"valor\":\"NO_SE: sin feeder (clave espejo_v152_modifiedtime ausente)\",\"updated_at\":\"2026-12-10 15:00:00.113441+00\"}]"
+ },
+ "job3": {
+  "http": "201",
+  "raw": "[{\"jobid\":3,\"jobname\":\"ciclo-llm-1h\",\"schedule\":\"0 * * * *\",\"active\":true,\"command\":\"SELECT fn_ciclo_llm()\"}]"
+ },
+ "job3_corridas": {
+  "http": "201",
+  "raw": "[{\"jobid\":3,\"runid\":10138,\"status\":\"succeeded\",\"return_message\":\"1 row\",\"start_time\":\"2026-12-10 15:00:00.115832+00\",\"end_time\":\"2026-12-10 15:00:00.152177+00\"},{\"jobid\":3,\"runid\":10115,\"status\":\"succeeded\",\"return_message\":\"1 row\",\"start_time\":\"2026-12-10 14:00:00.127649+00\",\"end_time\":\"2026-12-10 14:00:00.159549+00\"},{\"jobid\":3,\"runid\":10092,\"status\":\"succeeded\",\"return_message\":\"1 row\",\"start_time\":\"2026-12-10 13:00:00.121445+00\",\"end_time\":\"2026-12-10 13:00:00.163393+00\"},{\"jobid\":3,\"runid\":10068,\"status\":\"succeeded\",\"return_message\":\"1 row\",\"start_time\":\"2026-12-10 12:00:00.206112+00\",\"end_time\":\"2026-12-10 12:00:00.240658+00\"},{\"jobid\":3,\"runid\":10041,\"status\":\"succeeded\",\"return_message\":\"1 row\",\"start_time\":\"2026-12-10 11:00:00.130991+00\",\"end_time\":\"2026-12-10 11:00:00.160045+00\"}]"
+ },
+ "job3_conteo": {
+  "http": "201",
+  "raw": "[{\"n\":1324,\"fallos\":0,\"ultima\":\"2026-12-10 15:00:00.115832+00\"}]"
+ },
+ "job6": {
+  "http": "201",
+  "raw": "[{\"jobid\":6,\"jobname\":\"vigia-retorno-canada\",\"schedule\":\"*/5 * * * *\",\"active\":true,\"command\":\"SELECT fn_vigia_retorno_canada()\"}]"
+ },
+ "job6_corridas": {
+  "http": "201",
+  "raw": "[{\"jobid\":6,\"runid\":10135,\"status\":\"succeeded\",\"return_message\":\"1 row\",\"start_time\":\"2026-12-10 15:00:00.114619+00\",\"end_time\":\"2026-12-10 15:00:00.122084+00\"},{\"jobid\":6,\"runid\":10134,\"status\":\"succeeded\",\"return_message\":\"1 row\",\"start_time\":\"2026-12-10 14:55:00.081564+00\",\"end_time\":\"2026-12-10 14:55:00.090677+00\"},{\"jobid\":6,\"runid\":10133,\"status\":\"succeeded\",\"return_message\":\"1 row\",\"start_time\":\"2026-12-10 14:50:00.087328+00\",\"end_time\":\"2026-12-10 14:50:00.096024+00\"},{\"jobid\":6,\"runid\":10130,\"status\":\"succeeded\",\"return_message\":\"1 row\",\"start_time\":\"2026-12-10 14:45:00.211091+00\",\"end_time\":\"2026-12-10 14:45:00.2195+00\"},{\"jobid\":6,\"runid\":10129,\"status\":\"succeeded\",\"return_message\":\"1 row\",\"start_time\":\"2026-12-10 14:40:00.082971+00\",\"end_time\":\"2026-12-10 14:40:00.091525+00\"}]"
+ },
+ "job6_conteo": {
+  "http": "201",
+  "raw": "[{\"n\":456,\"fallos\":0,\"ultima\":\"2026-12-10 15:00:00.114619+00\"}]"
+ },
+ "http_response_resumen": {
+  "http": "201",
+  "raw": "[{\"n\":55,\"min_created\":\"2026-12-10 09:05:00.231758+00\",\"max_created\":\"2026-12-10 15:00:00.159555+00\",\"n401\":6,\"n200\":9,\"n503\":0,\"n_null\":26}]"
+ },
+ "groq_key_viva": {
+  "http": "200",
+  "forma_gsk": true
+ },
+ "groq_models": {
+  "http": "200",
+  "n_modelos": 11,
+  "modelos": [
+   "allam-2-7b",
+   "canopylabs/orpheus-arabic-saudi",
+   "canopylabs/orpheus-v1-english",
+   "meta-llama/llama-prompt-guard-2-22m",
+   "meta-llama/llama-prompt-guard-2-86m",
+   "openai/gpt-oss-120b",
+   "openai/gpt-oss-20b",
+   "openai/gpt-oss-safeguard-20b",
+   "qwen/qwen3.8-27b",
+   "whisper-large-v3",
+   "whisper-large-v3-turbo"
+  ],
+  "llama_3_1_8b_instant_presente": false,
+  "gpt_oss_20b_presente": true
+ },
+ "conteo_gemini": {
+  "http": "201",
+  "raw": "[{\"n\":14}]"
+ },
+ "conteo_openrouter": {
+  "http": "201",
+  "raw": "[{\"n\":27}]"
+ },
+ "nombres_gemini": {
+  "http": "201",
+  "raw": "[{\"clave\":\"llm_gemini_key_cipher19051997\"},{\"clave\":\"llm_gemini_key_dereckcito\"},{\"clave\":\"llm_gemini_key_dieguito\"},{\"clave\":\"llm_gemini_key_franchescopalacios9\"},{\"clave\":\"llm_gemini_key_franrussell81\"},{\"clave\":\"llm_gemini_key_jaimedanielmartinez75\"},{\"clave\":\"llm_gemini_key_jaimepviccente\"},{\"clave\":\"llm_gemini_key_jaimepvicente\"},{\"clave\":\"llm_gemini_key_javier19051997\"},{\"clave\":\"llm_gemini_key_jhuarcaya938\"},{\"clave\":\"llm_gemini_key_tabletonephantom\"},{\"clave\":\"llm_gemini_key1\"},{\"clave\":\"llm_gemini_key1_nueva_20261207\"},{\"clave\":\"llm_gemini_key3\"}]"
+ }
+}
