@@ -1,0 +1,425 @@
+[
+ {
+  "rel": "borradores_listos_para_palabra_2026-12-10.md",
+  "size": 43782,
+  "md5": "0a5b6bac693247d9aad3f9c359408fc6",
+  "blob": "0fb552b3d255d8119c082d696a6727f67f081715",
+  "remote_blob": "0fb552b3d255d8119c082d696a6727f67f081715",
+  "ok": true,
+  "commit": "0b90a55b5b371d1adb6045465ef50280a4651cd7"
+ },
+ {
+  "rel": "cierre_fase6_verificacion_2026-12-10.md",
+  "size": 16559,
+  "md5": "e2ab587220a9f5a02cb6c9ff463679b1",
+  "blob": "c9b1b0655a999bc29bb6b7c0ed5d8914498f39cb",
+  "remote_blob": "c9b1b0655a999bc29bb6b7c0ed5d8914498f39cb",
+  "ok": true,
+  "commit": "920b3d2b3aba382ff996a60d9aa4fd865bc79e9c"
+ },
+ {
+  "rel": "diagnostico_ciclo_llm_mudo_2026-12-10.md",
+  "size": 16423,
+  "md5": "2164a154818162a13871a696b1a73637",
+  "blob": "eec1bf31f5f234ddae2067b09c3bc13990c13edb",
+  "remote_blob": "eec1bf31f5f234ddae2067b09c3bc13990c13edb",
+  "ok": true,
+  "commit": "b6e73a328eddedd826c4b455ae2d55c9df4c2aae"
+ },
+ {
+  "rel": "fase7_coord_relay_nombres_2026-12-10.json",
+  "size": 94162,
+  "md5": "120930813111c5196bedb77806348f5c",
+  "blob": "7b8a988783de6342838db435247bb0cc0538c707",
+  "remote_blob": "7b8a988783de6342838db435247bb0cc0538c707",
+  "ok": true,
+  "commit": "9d6802c7a121d050c4dd82887b5eacd7504fdca2"
+ },
+ {
+  "rel": "fase7_dryrun.py",
+  "size": 5361,
+  "md5": "1545ab91654ce0fd3159b88775a9646e",
+  "blob": "cff23c959f2054f5fd4553b67bb01f83c8631249",
+  "remote_blob": "cff23c959f2054f5fd4553b67bb01f83c8631249",
+  "ok": true,
+  "commit": "d79d8fdfb4e8a8ea64d216eee5998df9097522be"
+ },
+ {
+  "rel": "fase7_dryrun_2026-12-10.json",
+  "size": 2239,
+  "md5": "1862c79d8c8747ac2c1c9f28881aa988",
+  "blob": "1e76855019fee71489b529a581b560fe21d864f4",
+  "remote_blob": "1e76855019fee71489b529a581b560fe21d864f4",
+  "ok": true,
+  "commit": "d351a82a6c3ea44f7e03339782aa7d4aedaffc8d"
+ },
+ {
+  "rel": "fase7_followup_2026-12-10.json",
+  "size": 5811,
+  "md5": "d61111304180eaba5d38b02f8eb8cb37",
+  "blob": "f837da95baea09953db408adb01f04ff7eb25c2b",
+  "remote_blob": "f837da95baea09953db408adb01f04ff7eb25c2b",
+  "ok": true,
+  "commit": "770d5b319b083c3d25fb59d86031ac99ae563749"
+ },
+ {
+  "rel": "fase7_frenteB4_llamada_diagnostica_venice_2026-12-10.json",
+  "size": 238,
+  "md5": "b9fe877774efba2e357f61afed57858a",
+  "blob": "2d2779c6f2caff0c6d402344e7d98cf4a6fdbeb9",
+  "remote_blob": "2d2779c6f2caff0c6d402344e7d98cf4a6fdbeb9",
+  "ok": true,
+  "commit": "cf0bc13b17bf8fde576367d005a3b4b7fe139690"
+ },
+ {
+  "rel": "fase7_frenteB4_sonda_coord_2026-12-10.json",
+  "size": 31378,
+  "md5": "39d65061ed350227470d0dc28f55ff6b",
+  "blob": "90ec8da93b98946d3b928ac27421f5388ca4083d",
+  "remote_blob": "90ec8da93b98946d3b928ac27421f5388ca4083d",
+  "ok": true,
+  "commit": "efc448e286d0b2502bfcce55e4afcd26edd65199"
+ },
+ {
+  "rel": "fase7_frenteB4_sonda_groq_2026-12-10.json",
+  "size": 504,
+  "md5": "7446ae54c97897de2b692fdb3c2019f1",
+  "blob": "e0f928a297fd7f88033e22839547c3289299c842",
+  "remote_blob": "e0f928a297fd7f88033e22839547c3289299c842",
+  "ok": true,
+  "commit": "4e1ebbe04dcab1b8493948b350c53110debc41a2"
+ },
+ {
+  "rel": "fase7_frenteB4_sonda_venice_2026-12-10.json",
+  "size": 5011,
+  "md5": "3f00dca1079a5608efffae2d6912ab1e",
+  "blob": "b9612a92e7d1c8f6d62eb3c6e8a9ad34671723af",
+  "remote_blob": "b9612a92e7d1c8f6d62eb3c6e8a9ad34671723af",
+  "ok": true,
+  "commit": "5283b72c53bd4c3e947576028c479c0e81cf842d"
+ },
+ {
+  "rel": "fase7_net_req.py",
+  "size": 2603,
+  "md5": "baf6c52cf023be544af027994451ef2f",
+  "blob": "53056364da3f5d3c7a7a75450246238613eae944",
+  "remote_blob": "53056364da3f5d3c7a7a75450246238613eae944",
+  "ok": true,
+  "commit": "0b1921112160a78bfb6f1451b57d26768327c5a8"
+ },
+ {
+  "rel": "fase7_net_req_2026-12-10.json",
+  "size": 772,
+  "md5": "be7295f0e2f2c4a8b83b09921fe4554e",
+  "blob": "2fb52249b95234cf4002a6bf119a8017ac44f51d",
+  "remote_blob": "2fb52249b95234cf4002a6bf119a8017ac44f51d",
+  "ok": true,
+  "commit": "09908c4cd74fb0794df71f1d3075e8bfe7fd1de6"
+ },
+ {
+  "rel": "fase7_prep_jobs9_11.py",
+  "size": 4102,
+  "md5": "40db368a1f250ff565461dd3cc2fcf02",
+  "blob": "7338a50adc458f07eaf13bdf90faebb51dae7b7c",
+  "remote_blob": "7338a50adc458f07eaf13bdf90faebb51dae7b7c",
+  "ok": true,
+  "commit": "58161aea2adbd5f6bb456816ae2700a7fea3bf61"
+ },
+ {
+  "rel": "fase7_prep_jobs9_11_2026-12-10.json",
+  "size": 3184,
+  "md5": "894e9755cf018a3f52a1012ee8356f34",
+  "blob": "f104b5b95f7a075f1a20e183a3acbeea0e2fe17a",
+  "remote_blob": "f104b5b95f7a075f1a20e183a3acbeea0e2fe17a",
+  "ok": true,
+  "commit": "d83a00ec16971ea8ef64b5216c3ccfafc78755ef"
+ },
+ {
+  "rel": "fase7_sonda2_conteos.py",
+  "size": 5312,
+  "md5": "d3c26af72b900cf8cde9a9473da6badf",
+  "blob": "c686eec92764f2e073753438adcca2ac33d52416",
+  "remote_blob": "c686eec92764f2e073753438adcca2ac33d52416",
+  "ok": true,
+  "commit": "7febc88b2ca07a6c01595f736052d1b968f14b1a"
+ },
+ {
+  "rel": "fase7_sonda2_conteos_bruto_2026-12-10.json",
+  "size": 1781,
+  "md5": "feedab5f22b9d89b9edaab106faf7897",
+  "blob": "b4f7c1ec40748117107eaff48b0544b54cfb3aa9",
+  "remote_blob": "b4f7c1ec40748117107eaff48b0544b54cfb3aa9",
+  "ok": true,
+  "commit": "84541c1443cf4eb1c4f754d678ab3026f9c866b6"
+ },
+ {
+  "rel": "fase7_sonda3.py",
+  "size": 6697,
+  "md5": "122a0afcf1b194a01a30248577b3d4a7",
+  "blob": "7f6234acb5c0c133a7d03657cf37b18fc63e03ac",
+  "remote_blob": "7f6234acb5c0c133a7d03657cf37b18fc63e03ac",
+  "ok": true,
+  "commit": "c8a44683d5af26a158e6023ff73c442fe0cc5a44"
+ },
+ {
+  "rel": "fase7_sonda3_bruto_2026-12-10.json",
+  "size": 4230,
+  "md5": "ef2de83320b535c85bfcee3fdd2c8db8",
+  "blob": "2981241094b7c7c543e19be97028fbb31f0bc289",
+  "remote_blob": "2981241094b7c7c543e19be97028fbb31f0bc289",
+  "ok": true,
+  "commit": "61721890de4017ab12b82ef416102292a7b65b0f"
+ },
+ {
+  "rel": "fase7_sonda4.py",
+  "size": 6251,
+  "md5": "838c87d3cf52a021befa85b460e248a5",
+  "blob": "31c71334519f38d65764176189bb8f9f27e050d4",
+  "remote_blob": "31c71334519f38d65764176189bb8f9f27e050d4",
+  "ok": true,
+  "commit": "16493f2cdc2be91814e797aeccf79f5b8eefbbe5"
+ },
+ {
+  "rel": "fase7_sonda4_bruto_2026-12-10.json",
+  "size": 3659,
+  "md5": "31934a224f1395666456ffc3a62b1d97",
+  "blob": "4fe84433678c4bc4c9d8fb7a7b590db550752c31",
+  "remote_blob": "4fe84433678c4bc4c9d8fb7a7b590db550752c31",
+  "ok": true,
+  "commit": "eaa1507d02c66d40cb226f74a5ba8635e765f387"
+ },
+ {
+  "rel": "fase7_sonda_replica.py",
+  "size": 8925,
+  "md5": "1608de09193db463b7dbb2f3575e8e88",
+  "blob": "1fb9e6abe8d964ebf732395e3f6f0b0e4af1082c",
+  "remote_blob": "1fb9e6abe8d964ebf732395e3f6f0b0e4af1082c",
+  "ok": true,
+  "commit": "1084c6557dfb70a9118728fd73f951629126eb31"
+ },
+ {
+  "rel": "fase7_sonda_replica_bruto_2026-12-10.json",
+  "size": 19422,
+  "md5": "7f1f546bd5f5044dc78c7f4c5c673d0c",
+  "blob": "49f045b1dea1407130ceeb7a6cb2bfadc2035f70",
+  "remote_blob": "49f045b1dea1407130ceeb7a6cb2bfadc2035f70",
+  "ok": true,
+  "commit": "f4162265d0754013a70cf807a27b52bf8a31668f"
+ },
+ {
+  "rel": "fase7_tokens_detalle.py",
+  "size": 2810,
+  "md5": "37bfcebab815117613158bceee252416",
+  "blob": "90c5b27d4f74eb8f6e520cea78cb2c1c271a17e0",
+  "remote_blob": "90c5b27d4f74eb8f6e520cea78cb2c1c271a17e0",
+  "ok": true,
+  "commit": "5efa1910d5fec4a0e8db21b7b8fd09f13dbd4539"
+ },
+ {
+  "rel": "fase7_tokens_detalle2.py",
+  "size": 2585,
+  "md5": "b00b3ee32c5f95a14b2033868dcecc0c",
+  "blob": "49aab23f193da28fbb7c95f98be51c3a50ce69a9",
+  "remote_blob": "49aab23f193da28fbb7c95f98be51c3a50ce69a9",
+  "ok": true,
+  "commit": "dd6265f94fd17e4baa39cf0628cfb175eda89464"
+ },
+ {
+  "rel": "fase7_tokens_detalle2_2026-12-10.json",
+  "size": 13687,
+  "md5": "ac30386487c84e5233da3094defc2608",
+  "blob": "1ca0095e0bcb736f64d401b44fdbf0f7c456f3c9",
+  "remote_blob": "1ca0095e0bcb736f64d401b44fdbf0f7c456f3c9",
+  "ok": true,
+  "commit": "d6b8df1d8f60d62d32c2e76740ca63f155b1d4d4"
+ },
+ {
+  "rel": "fase7_tokens_detalle_2026-12-10.json",
+  "size": 2956,
+  "md5": "3653d9e6950854be409d573ad84097f1",
+  "blob": "64e50bca2fdbf854bf764e7b2e706c3bc906e3e8",
+  "remote_blob": "64e50bca2fdbf854bf764e7b2e706c3bc906e3e8",
+  "ok": true,
+  "commit": "c0cb834ad170ee1bfe7b9495bbbb8378359d189b"
+ },
+ {
+  "rel": "fase7_verif_job10_4ta.py",
+  "size": 9787,
+  "md5": "9cd44c5050d6d5c8377829f3193c7922",
+  "blob": "a463fa922342dc1c3d3f0fef279e6bcb242ad458",
+  "remote_blob": "a463fa922342dc1c3d3f0fef279e6bcb242ad458",
+  "ok": true,
+  "commit": "c662bad41453368311c2ae1aead66a96c4900887"
+ },
+ {
+  "rel": "fase7_verificacion_borradores.py",
+  "size": 7791,
+  "md5": "5e9570e47c223f8dea45f015d8b40ac5",
+  "blob": "2584a208347c36c28fe172f0dc62834de193fb85",
+  "remote_blob": "2584a208347c36c28fe172f0dc62834de193fb85",
+  "ok": true,
+  "commit": "56d6768720b3b4d92ce16e438ac6c32e0a6068b1"
+ },
+ {
+  "rel": "fase7_verificacion_borradores_2026-12-10.json",
+  "size": 19477,
+  "md5": "1fae64ade1ea940467dbb3c9395d7827",
+  "blob": "cc3ec51a73cfd340d7aef8c63fbf094dbf734a85",
+  "remote_blob": "cc3ec51a73cfd340d7aef8c63fbf094dbf734a85",
+  "ok": true,
+  "commit": "066a1b5b59fa4a1abc50a6bba0044d9ed82c241b"
+ },
+ {
+  "rel": "reparacion_ciclo_llm_borrador.md",
+  "size": 26174,
+  "md5": "5b4bf8f0e274995772aff9f8b37fbd0a",
+  "blob": "5c8fee2e000e54d9d46a9fb14a538340ab44f7b5",
+  "remote_blob": "5c8fee2e000e54d9d46a9fb14a538340ab44f7b5",
+  "ok": true,
+  "commit": "52ad000a0d23936146471bca275967487bc7514e"
+ },
+ {
+  "rel": "replica_rutas_actualizado_2026-12-10.md",
+  "size": 44974,
+  "md5": "7da15c89767548d1ab3b1c4fb839c002",
+  "blob": "1995668d57e038c438514a784034c699c89e7ed4",
+  "remote_blob": "1995668d57e038c438514a784034c699c89e7ed4",
+  "ok": true,
+  "commit": "261bc4b5cb6b06d59717f5a8b49f601fa24b7108"
+ },
+ {
+  "rel": "verif_drive_fase6.py",
+  "size": 4177,
+  "md5": "6f5b1a6888026eb2b19f05f5caf4f38a",
+  "blob": "2c6edae427407a83686ca336b9a1fb0adeea8f12",
+  "remote_blob": "2c6edae427407a83686ca336b9a1fb0adeea8f12",
+  "ok": true,
+  "commit": "79dbac84a3362a72f654319b6c2cb37cb0c99a52"
+ },
+ {
+  "rel": "verif_drive_l7_fase6.json",
+  "size": 55081,
+  "md5": "f7665c2b4c1085e679dfb1744cfa4fe7",
+  "blob": "575188bd3d92edc932bf36ed18cd438b35e3c504",
+  "remote_blob": "575188bd3d92edc932bf36ed18cd438b35e3c504",
+  "ok": true,
+  "commit": "d35f5313ec6b8c636f9d41d1af3eba9ed4583d7b"
+ },
+ {
+  "rel": "verif_github_fase6.json",
+  "size": 12667,
+  "md5": "24b7cec6c530ec3206d885b1256c2e96",
+  "blob": "a624cdd89a1f4fbb544fb3b4424a2f6ea7c93481",
+  "remote_blob": "a624cdd89a1f4fbb544fb3b4424a2f6ea7c93481",
+  "ok": true,
+  "commit": "c09e00169868b6458aeb5c259b6d5d10b1cdf2a9"
+ },
+ {
+  "rel": "verif_github_fase6.py",
+  "size": 4832,
+  "md5": "2648f25a987993bdf93b26884060bb66",
+  "blob": "4ab99d710bf67ca2ecda3f4a12b923b6c393ce35",
+  "remote_blob": "4ab99d710bf67ca2ecda3f4a12b923b6c393ce35",
+  "ok": true,
+  "commit": "335932c6bbffb2ef9a310718190899e63f4e5260"
+ },
+ {
+  "rel": "verificacion_consistencia_fase7.md",
+  "size": 23861,
+  "md5": "6f288396f29a19d6413c61d09e04ee54",
+  "blob": "7bdf5c1e7751eb98d0dbdbc1dcf6f17b9904811c",
+  "remote_blob": "7bdf5c1e7751eb98d0dbdbc1dcf6f17b9904811c",
+  "ok": true,
+  "commit": "32534be3b435234f709fba0b8a018b6792be5c60"
+ },
+ {
+  "rel": "verificacion_retorno_canada.py",
+  "size": 15470,
+  "md5": "8602771ec098a3dc2ccf4fdad677349b",
+  "blob": "0c9900964c49bec38ab58c9735da649bfaa63f28",
+  "remote_blob": "0c9900964c49bec38ab58c9735da649bfaa63f28",
+  "ok": true,
+  "commit": "88d979a1fde454e73a2360eed7615af8bd9d9356"
+ },
+ {
+  "rel": "verificacion_retorno_canada_2026-12-10.md",
+  "size": 22243,
+  "md5": "2d55839c6a48acc9982616d91da4e2c5",
+  "blob": "dbd987445f6f444b98e2ab2e3aedc394927f7bac",
+  "remote_blob": "dbd987445f6f444b98e2ab2e3aedc394927f7bac",
+  "ok": true,
+  "commit": "b54e7679b4ce20a63dc7729b641e7c5dd8abe230"
+ },
+ {
+  "rel": "verificacion_retorno_canada_bruto2_2026-12-10.json",
+  "size": 29966,
+  "md5": "b1d58dbb6da938014cb4483ed886c2d8",
+  "blob": "e9ef6004d5cc4651aab2a3ff20c7c7447a6e58f7",
+  "remote_blob": "e9ef6004d5cc4651aab2a3ff20c7c7447a6e58f7",
+  "ok": true,
+  "commit": "8444dda1634e0e6ab3e806eec808b2126fb27e08"
+ },
+ {
+  "rel": "verificacion_retorno_canada_bruto3_2026-12-10.json",
+  "size": 10930,
+  "md5": "0f2125e0fd1e70206bf07f2ee7c9fd0a",
+  "blob": "d6f4e682e066eb325cdcff24b99b26cb024766fb",
+  "remote_blob": "d6f4e682e066eb325cdcff24b99b26cb024766fb",
+  "ok": true,
+  "commit": "39c75b85a4dd7aa995f5ed67cc6522b050a65f8d"
+ },
+ {
+  "rel": "verificacion_retorno_canada_bruto_2026-12-10.json",
+  "size": 233901,
+  "md5": "7a676ecf84413ae5e8a835dd815645ff",
+  "blob": "a87cac858a94e66ecee4fa8c4aa060e295e5fed5",
+  "remote_blob": "a87cac858a94e66ecee4fa8c4aa060e295e5fed5",
+  "ok": true,
+  "commit": "854919a397544c13f1533ec37e30ac96559d929d"
+ },
+ {
+  "rel": "verificacion_retorno_canada_sonda2.py",
+  "size": 7843,
+  "md5": "36e1ce2810152b089982c86e51f71e01",
+  "blob": "7f73c06c3dae632b6fa60ce830a9960401c05ddd",
+  "remote_blob": "7f73c06c3dae632b6fa60ce830a9960401c05ddd",
+  "ok": true,
+  "commit": "cd1a1ac6a2b76b80098a652b97a4fa351f1b464c"
+ },
+ {
+  "rel": "verificacion_retorno_canada_sonda3.py",
+  "size": 5273,
+  "md5": "2b75c97398e09f57a3c762460953eda4",
+  "blob": "3fb7f915ccc1f09a3647186e6a250cc245bae9bc",
+  "remote_blob": "3fb7f915ccc1f09a3647186e6a250cc245bae9bc",
+  "ok": true,
+  "commit": "6aa04dc4f15e0a69d26b3e5e0f8884dc9d1263d8"
+ },
+ {
+  "rel": "vigilancia_job10_groq_2026-12-10.md",
+  "size": 13707,
+  "md5": "2dfee57691bd72dca03cc3d7b6f08c3d",
+  "blob": "fe1cc605c40b827d24e465c1c5aaf4e9376fd390",
+  "remote_blob": "fe1cc605c40b827d24e465c1c5aaf4e9376fd390",
+  "ok": true,
+  "commit": "965dfe9bca99d191705d9fb27a055c1d33b166f9"
+ },
+ {
+  "rel": "lista_decisiones_fase7.md",
+  "extra": true,
+  "remote_blob": null,
+  "ok": false
+ },
+ {
+  "rel": "informe_ejecucion_fase7_2026-12-10.md",
+  "extra": true,
+  "remote_blob": null,
+  "ok": false
+ },
+ {
+  "rel": "persistencia_fase7_MANIFIESTO.md",
+  "extra": true,
+  "remote_blob": null,
+  "ok": false
+ }
+]
