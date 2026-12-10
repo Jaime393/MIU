@@ -1,0 +1,257 @@
+{
+  "fecha_utc": "2026-12-10T01:30:41Z",
+  "ref": "fepyzxwyneervidlybvi",
+  "desde_fase4": null,
+  "desde_orden": [
+    {
+      "clave": "puente_estado",
+      "updated_at": "2026-12-10T01:30:00.115185+00:00"
+    },
+    {
+      "clave": "espejo_v152_estado",
+      "updated_at": "2026-12-10T01:30:00.115185+00:00"
+    },
+    {
+      "clave": "pulso_v1_estado",
+      "updated_at": "2026-12-10T01:30:00.115185+00:00"
+    },
+    {
+      "clave": "termux_estado",
+      "updated_at": "2026-12-10T01:30:00.115185+00:00"
+    },
+    {
+      "clave": "workflow_estado",
+      "updated_at": "2026-12-10T01:30:00.115185+00:00"
+    },
+    {
+      "clave": "heartbeat_estado",
+      "updated_at": "2026-12-10T01:30:00.115185+00:00"
+    },
+    {
+      "clave": "heartbeat_ultimo_visto",
+      "updated_at": "2026-12-10T01:30:00.115185+00:00"
+    },
+    {
+      "clave": "barrido_fase4_decisiones_2026-12-09",
+      "updated_at": "2026-12-09T23:43:07.744422+00:00"
+    },
+    {
+      "clave": "barrido_fase4_2026-12-09",
+      "updated_at": "2026-12-09T23:13:17.72597+00:00"
+    },
+    {
+      "clave": "barrido_fase4_frente_ajeno_2026-12-09",
+      "updated_at": "2026-12-09T23:13:14.644199+00:00"
+    },
+    {
+      "clave": "barrido_fase4_rotacion_reparto_2026-12-09",
+      "updated_at": "2026-12-09T23:13:11.755023+00:00"
+    },
+    {
+      "clave": "barrido_fase4_tiempo_propiedades_nodos_2026-12-09",
+      "updated_at": "2026-12-09T23:13:09.20497+00:00"
+    },
+    {
+      "clave": "barrido_fase4_censo_github_vercel_drive_gas_2026-12-09",
+      "updated_at": "2026-12-09T23:13:06.562988+00:00"
+    },
+    {
+      "clave": "barrido_fase4_censo_llm_servicios_2026-12-09",
+      "updated_at": "2026-12-09T23:13:03.817844+00:00"
+    },
+    {
+      "clave": "barrido_fase4_censo_supabase_cloudflare_2026-12-09",
+      "updated_at": "2026-12-09T23:13:00.905157+00:00"
+    },
+    {
+      "clave": "barrido_fase4_atlas_2026-12-09",
+      "updated_at": "2026-12-09T23:12:58.341066+00:00"
+    }
+  ],
+  "jwt_encontrado": true,
+  "jwt_fuente": "/home/hatch/workspace/reconstruccion/relay_config_coord_drive_20261207.json",
+  "relay_total_http": 0,
+  "relay_total": null,
+  "recientes_http": 0,
+  "recientes": null,
+  "desde_fase4_http": 0,
+  "desde_orden_http": 200,
+  "patrones": {
+    "motor": {
+      "http": 200,
+      "n": 0,
+      "nombres": []
+    },
+    "cloudflare": {
+      "http": 0,
+      "n": 0,
+      "nombres": []
+    },
+    "engine": {
+      "http": 200,
+      "n": 0,
+      "nombres": []
+    },
+    "frente_ajeno": {
+      "http": 200,
+      "n": 1,
+      "nombres": [
+        [
+          "barrido_fase4_frente_ajeno_2026-12-09",
+          "2026-12-09T23:13:14.644199+00:00"
+        ]
+      ]
+    },
+    "barrido_fase5": {
+      "http": 0,
+      "n": 0,
+      "nombres": []
+    },
+    "barrido_fase4": {
+      "http": 200,
+      "n": 9,
+      "nombres": [
+        [
+          "barrido_fase4_decisiones_2026-12-09",
+          "2026-12-09T23:43:07.744422+00:00"
+        ],
+        [
+          "barrido_fase4_2026-12-09",
+          "2026-12-09T23:13:17.72597+00:00"
+        ],
+        [
+          "barrido_fase4_frente_ajeno_2026-12-09",
+          "2026-12-09T23:13:14.644199+00:00"
+        ],
+        [
+          "barrido_fase4_rotacion_reparto_2026-12-09",
+          "2026-12-09T23:13:11.755023+00:00"
+        ],
+        [
+          "barrido_fase4_tiempo_propiedades_nodos_2026-12-09",
+          "2026-12-09T23:13:09.20497+00:00"
+        ],
+        [
+          "barrido_fase4_censo_github_vercel_drive_gas_2026-12-09",
+          "2026-12-09T23:13:06.562988+00:00"
+        ],
+        [
+          "barrido_fase4_censo_llm_servicios_2026-12-09",
+          "2026-12-09T23:13:03.817844+00:00"
+        ],
+        [
+          "barrido_fase4_censo_supabase_cloudflare_2026-12-09",
+          "2026-12-09T23:13:00.905157+00:00"
+        ],
+        [
+          "barrido_fase4_atlas_2026-12-09",
+          "2026-12-09T23:12:58.341066+00:00"
+        ]
+      ]
+    },
+    "cf_motor": {
+      "http": 0,
+      "n": 0,
+      "nombres": []
+    },
+    "motor_cloudflare": {
+      "http": 200,
+      "n": 0,
+      "nombres": []
+    },
+    "security": {
+      "http": 0,
+      "n": 0,
+      "nombres": []
+    },
+    "track": {
+      "http": 200,
+      "n": 0,
+      "nombres": []
+    },
+    "email": {
+      "http": 0,
+      "n": 0,
+      "nombres": []
+    },
+    "reapunt": {
+      "http": 200,
+      "n": 1,
+      "nombres": [
+        [
+          "frente_a_reapunte_scripts",
+          "2026-12-09T01:05:13.130123+00:00"
+        ]
+      ]
+    },
+    "worker": {
+      "http": 200,
+      "n": 3,
+      "nombres": [
+        [
+          "incidente_503f9506_workers_limit_20261114",
+          "2026-11-14T03:06:32.691099+00:00"
+        ],
+        [
+          "cf_workers_activos_sep30",
+          "2026-09-30T21:56:21.484287+00:00"
+        ],
+        [
+          "cf_workers_total_5ea",
+          "2026-09-30T21:56:21.484287+00:00"
+        ]
+      ]
+    },
+    "navegador": {
+      "http": 200,
+      "n": 1,
+      "nombres": [
+        [
+          "patron_cosecha_cfut_navegador",
+          "2026-11-14T03:19:01.503267+00:00"
+        ]
+      ]
+    }
+  },
+  "gossip_reciente_http": 0,
+  "gossip_reciente": null,
+  "gossip_desde_fase4_http": 0,
+  "gossip_desde_fase4": null,
+  "gossip_cloudflare_http": 200,
+  "gossip_cloudflare": [
+    {
+      "id": 9662,
+      "ts": "2026-12-10T01:20:40.924958+00:00",
+      "tipo": "navegador_resultado",
+      "origen": "navegador@cloudflare"
+    },
+    {
+      "id": 9622,
+      "ts": "2026-12-09T23:21:12.167786+00:00",
+      "tipo": "navegador_resultado",
+      "origen": "navegador@cloudflare"
+    },
+    {
+      "id": 9618,
+      "ts": "2026-12-09T23:10:46.074471+00:00",
+      "tipo": "navegador_resultado",
+      "origen": "navegador@cloudflare"
+    },
+    {
+      "id": 9616,
+      "ts": "2026-12-09T23:01:11.146994+00:00",
+      "tipo": "navegador_resultado",
+      "origen": "navegador@cloudflare"
+    },
+    {
+      "id": 9611,
+      "ts": "2026-12-09T22:51:11.13564+00:00",
+      "tipo": "navegador_resultado",
+      "origen": "navegador@cloudflare"
+    }
+  ],
+  "gossip_tipo_cloudflare_http": 200,
+  "gossip_tipo_cloudflare": [],
+  "gossip_tipo_motor_http": 200,
+  "gossip_tipo_motor": []
+}
