@@ -1,0 +1,18 @@
+{
+ "canada_hb_por_hora": {
+  "http": "201",
+  "raw": "[{\"hora\":\"2026-12-10 09:00:00+00\",\"n\":9},{\"hora\":\"2026-12-10 10:00:00+00\",\"n\":18},{\"hora\":\"2026-12-10 11:00:00+00\",\"n\":18},{\"hora\":\"2026-12-10 12:00:00+00\",\"n\":18},{\"hora\":\"2026-12-10 13:00:00+00\",\"n\":18},{\"hora\":\"2026-12-10 14:00:00+00\",\"n\":18},{\"hora\":\"2026-12-10 15:00:00+00\",\"n\":18},{\"hora\":\"2026-12-10 16:00:00+00\",\"n\":18},{\"hora\":\"2026-12-10 17:00:00+00\",\"n\":18}]"
+ },
+ "canada_corpus_fuente_post": {
+  "http": "201",
+  "raw": "[{\"fuente\":\"relay_config\",\"n\":2032},{\"fuente\":\"panteon_sync\",\"n\":72},{\"fuente\":\"hipotesis_activa\",\"n\":13}]"
+ },
+ "canada_corpus_fuente_12h": {
+  "http": "201",
+  "raw": "[{\"fuente\":\"relay_config\",\"n\":2032},{\"fuente\":\"panteon_sync\",\"n\":8},{\"fuente\":\"hipotesis_activa\",\"n\":3}]"
+ },
+ "canada_corpus_fuente_total": {
+  "http": "201",
+  "raw": "[{\"fuente\":\"relay_config\",\"n\":44249},{\"fuente\":\"panteon_sync\",\"n\":7006},{\"fuente\":\"hipotesis_activa\",\"n\":5374}]"
+ }
+}
