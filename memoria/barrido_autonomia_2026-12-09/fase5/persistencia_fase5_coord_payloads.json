@@ -1,0 +1,121 @@
+{
+  "documento": "Payloads Coord fase 5 — PREPARACION, no aplicado",
+  "fecha_preparacion_utc": "2026-12-10T01:45:00Z",
+  "proyecto": "coord",
+  "ref": "fepyzxwyneervidlybvi",
+  "tabla": "relay_config",
+  "reglas": [
+    "Solo PUNTEROS (rutas de archivo, nombres de documento, conteos, fechas). Ningun valor es ni parece una clave/token/JWT: verificado uno por uno (sin fragmento eyJ; sin racha alfanumerica >=40 caracteres sin espacios en el valor).",
+    "Leer antes de escribir: cada fila se consulta antes de publicar. Si existe con el mismo valor (mismo sha256) no se toca. Si existe con valor distinto, se publica bajo sufijo _cierre_20261210 (y _cierre2_20261210 si ese tambien existe distinto). Nunca reemplazar, nunca revocar.",
+    "Publicar solo con la palabra de Jardinero (skill miu_api_direct seccion 3: POST solo con orden explicita suya; la orden de esta tanda es el encargo de persistencia de fase 5).",
+    "Cero pago, cero Pro, cero soporte, cero rotacion de claves. Solo aditivo."
+  ],
+  "resumen": {
+    "filas_totales": 14,
+    "listas_para_publicar": 14,
+    "relay_config_total_medito_2026-12-10T01:42:58Z": 1126,
+    "relay_esperado_tras_publicar": "1.126 + 14 = 1.140 (si nada mas escribe entre la verificacion y la aplicacion; el script re-lee el total antes de publicar)",
+    "barrido_fase5_existentes_2026-12-10T01:43:04Z": 0,
+    "nota_fase4": "barrido_fase4_decisiones_2026-12-09 ausente en fase 4 tanda 3 y PRESENTE desde 2026-12-09T23:43:07Z (otro escritor; explica relay 1.125 -> 1.126)."
+  },
+  "filas": [
+    {
+      "clave": "barrido_fase5_verificacion_primeras_corridas_2026-12-10",
+      "valor": "Fase 5 barrido MIU, 2026-12-10: Primeras corridas de los jobs programados (job 284 dom 2026-12-13 05:00 UTC, job 9 06:00 UTC, primera fila heartbeat_vigia_prueba 2026-12-10 12:00 UTC): verificacion de que las primeras corridas existen y que miden. Local: hidden_files/fase5/verificacion_primeras_corridas.md (11,892 B). Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase5/.",
+      "valor_len": 422,
+      "valor_sha256_12": "52f5c59b07bd",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase5_verificacion_termux_2026-12-10",
+      "valor": "Fase 5 barrido MIU, 2026-12-10: Verificacion de Termux como nodo (vivo/muerto, red, variables): informe + bruto JSON + sonda. Local: hidden_files/fase5/verificacion_termux.md (5,202 B), verificacion_termux_bruto_2026-12-10.json (4,349 B), verificacion_termux_sonda.py (5,294 B). Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase5/.",
+      "valor_len": 381,
+      "valor_sha256_12": "32c9aac4725a",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase5_verificacion_groq_2026-12-10",
+      "valor": "Fase 5 barrido MIU, 2026-12-10: Verificacion del free tier de Groq (clave, limites, vigencia): informe. Local: hidden_files/fase5/verificacion_groq_free_tier.md (12,677 B). Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase5/.",
+      "valor_len": 275,
+      "valor_sha256_12": "1c35c777b5d2",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase5_desbloqueo_replica_2026-12-10",
+      "valor": "Fase 5 barrido MIU, 2026-12-10: Desbloqueo de la replica de relay_config: rutas para replicar sin alargar el crecimiento (copia completa crece igual); replica a 3 proyectos compra supervivencia, no tiempo. Local: hidden_files/fase5/desbloqueo_replica_rutas.md (31,215 B). Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase5/.",
+      "valor_len": 374,
+      "valor_sha256_12": "71c1e3dc3162",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase5_vigilante_2026-12-10",
+      "valor": "Fase 5 barrido MIU, 2026-12-10: Piezas del vigilante v36: informe de piezas + sondas de piezas y de politicas (scripts, brutos JSON, log de segunda corrida, stderr vacio 0 B en ambas sondas = sin errores). Local: hidden_files/fase5/vigilante_v36_piezas.md (13,649 B), sonda_piezas_v36.py (15,667 B), sonda_piezas_v36_bruto.json (60,788 B), sonda_piezas_v36_run2.log (355 B), sonda_politicas_v36.py (7,661 B), sonda_politicas_v36_bruto.json (74,716 B), sonda_err.txt (0 B), sonda_err2.txt (0 B). Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase5/.",
+      "valor_len": 597,
+      "valor_sha256_12": "e9d0937f5d4b",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase5_borradores_rotacion_2026-12-10",
+      "valor": "Fase 5 barrido MIU, 2026-12-10: Borradores de rotacion LLM por cuenta (md + SQL) y del feeder del pulso V152 (borrador general + borrador del feeder). Local: hidden_files/fase5/rotacion_llm_por_cuenta_borrador.md (20,838 B), rotacion_llm_por_cuenta_borrador.sql (10,298 B), borradores_rotacion_feeder.md (6,390 B), feeder_v152_pulso_borrador.md (22,694 B). Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase5/.",
+      "valor_len": 459,
+      "valor_sha256_12": "1ff09817109c",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase5_enganche_job6_2026-12-10",
+      "valor": "Fase 5 barrido MIU, 2026-12-10: Enganche de la serie Canada al job 6: SQL + borrador + diff JSON del enganche + funcion ORIGINAL del vigia de retorno a Canada (nombre exacto en el manifiesto, sin tocar). Local: hidden_files/fase5/enganche_serie_canada_job6.sql (12,474 B), enganche_serie_canada_job6_borrador.md (20,663 B), fase5_diff_enganche.json (21,364 B), funcion ORIGINAL del vigia de retorno a Canada (10,551 B). Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase5/.",
+      "valor_len": 522,
+      "valor_sha256_12": "3791d031368b",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase5_fallback_groq_2026-12-10",
+      "valor": "Fase 5 barrido MIU, 2026-12-10: Borrador del fallback Groq para el ciclo LLM (md + SQL). Local: hidden_files/fase5/borrador_fallback_ciclo_llm.md (10,031 B), borrador_fallback_ciclo_llm.sql (3,576 B). Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase5/.",
+      "valor_len": 303,
+      "valor_sha256_12": "cbce91719b24",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase5_paquete_yaml_2026-12-10",
+      "valor": "Fase 5 barrido MIU, 2026-12-10: Paquete YAML para navegador (informe + 6 archivos finales en yaml_finales/): los YAML quedan solo en local/Drive como paquete, NO bajo .github/workflows por conector (403 conocido); su despliegue es por navegador. En Drive L7 5 de 6 ya existian byte-identicos desde 2026-12-09 19:22Z (redundantes, no re-subidos); replica_relay_config.yml local (2.560 B) difiere del de L7 (2.481 B) y se subio con sufijo replica_relay_config_fase5_20261210.yml. Local: hidden_files/fase5/paquete_yaml_navegador.md (15,537 B), depositar_workflow_final.yml (12,036 B), medicion_semanal_actions_final.yml (25,500 B), medir_limites_mensual_final.yml (20,617 B), replica_relay_config.py (8,377 B), replica_relay_config.yml (2,560 B), vigia-espejo-canada.yml (13,247 B). Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase5/.",
+      "valor_len": 883,
+      "valor_sha256_12": "fc9ed3a25710",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase5_frente_ajeno_2026-12-10",
+      "valor": "Fase 5 barrido MIU, 2026-12-10: Frente ajeno (motor Cloudflare re-apuntado a Coord por otro chat): informe del motor + sondas (primera y reintento) + scripts de sonda. Local: hidden_files/fase5/frente_ajeno_motor_cloudflare.md (7,130 B), frente_ajeno_sonda_2026-12-10.json (6,217 B), frente_ajeno_sonda_2026-12-10_reintento.json (22,365 B), frente_ajeno_sonda_fase5.py (5,826 B), frente_ajeno_sonda_fase5_reintento.py (4,441 B). Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase5/.",
+      "valor_len": 531,
+      "valor_sha256_12": "57adf2968776",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase5_lectura_vigia_2026-12-10",
+      "valor": "Fase 5 barrido MIU, 2026-12-10: Lectura del vigia y verificacion del job 10 (3 pasos): scripts + brutos JSON. Local: hidden_files/fase5/fase5_lectura_vigia.py (6,365 B), fase5_lectura_vigia_2026-12-10.json (26,296 B), fase5_verif_job10.py (4,448 B), fase5_verif_job10_2026-12-10.json (9,759 B), fase5_verif_job10_paso2.py (3,200 B), fase5_verif_job10_paso2_2026-12-10.json (1,617 B), fase5_verif_job10_paso3.py (3,170 B), fase5_verif_job10_paso3_2026-12-10.json (7,663 B). Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase5/.",
+      "valor_len": 575,
+      "valor_sha256_12": "b0471e074533",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase5_coord_nombres_2026-12-10",
+      "valor": "Fase 5 barrido MIU, 2026-12-10: Origen de los nombres en Coord (instantanea de nombres para difuminar/diferenciar autores): JSON. Local: hidden_files/fase5/coord_nombres_origen_2026-12-10.json (456 B). Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase5/.",
+      "valor_len": 304,
+      "valor_sha256_12": "33baf563345d",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase5_persistencia_2026-12-10",
+      "valor": "Fase 5 barrido MIU, persistencia 2026-12-10: manifiesto + scripts de despliegue. Archivos: persistencia_fase5_coord_payloads.json, persistencia_fase5_coord_aplicar.py, bruto de aplicacion JSON (nombre exacto en el manifiesto), persistencia_fase5_drive_subir.py, persistencia_fase5_github_subir.py, persistencia_fase5_MANIFIESTO.md. Local: hidden_files/fase5/. Drive L7 (raiz) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase5/.",
+      "valor_len": 442,
+      "valor_sha256_12": "2efdfcdb3da7",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase5_2026-12-10",
+      "valor": "Fase 5 barrido MIU, cierre 2026-12-10: persistencia de los archivos de fase 5 (verificaciones de primeras corridas, Termux y Groq; desbloqueo de la replica; piezas del vigilante v36; borradores de rotacion, feeder, enganche job 6 y fallback Groq; paquete YAML; frente ajeno; lectura del vigia y job 10; nombres de Coord). Local: hidden_files/fase5/. Drive L7 raiz MIU_PERSISTENCIA_L7 + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase5/. Punteros: barrido_fase5_*_2026-12-10. Excluidos del lote: lista_decisiones_fase5.md y el informe de cierre (los publica el coordinador).",
+      "valor_len": 587,
+      "valor_sha256_12": "bacd08214286",
+      "estado": "listo"
+    }
+  ]
+}
