@@ -1,0 +1,295 @@
+{
+ "sonda": "2",
+ "fecha_inicio": "2026-12-10T19:14:40.421726+00:00",
+ "coord_ref": "fepyzxwyneervidlybvi",
+ "canada_ref": "fxmupxpwzzxnjcscpyuw",
+ "canada_anon": {
+  "http": "200",
+  "forma_eyJ": true,
+  "claims": {
+   "ref": "fxmupxpwzzxnjcscpyuw",
+   "role": "anon",
+   "iss": "supabase"
+  }
+ },
+ "pat_coord": {
+  "http": "200",
+  "forma_sbp": true
+ },
+ "pat_canada": {
+  "http": "200",
+  "forma_sbp": true
+ },
+ "canada_postgrest_relay": {
+  "http": "200",
+  "raw": "[{\"clave\":\"regulacion_flujo_v1\"}]"
+ },
+ "canada_mgmt_project": {
+  "http": "200",
+  "status": "ACTIVE_HEALTHY",
+  "region": "ca-central-1",
+  "keys": [
+   "created_at",
+   "database",
+   "id",
+   "name",
+   "organization_id",
+   "organization_slug",
+   "ref",
+   "region",
+   "status"
+  ]
+ },
+ "canada_db_size": {
+  "http": "201",
+  "raw": "[{\"bytes\":1667315379}]"
+ },
+ "canada_wal": {
+  "http": "201",
+  "raw": "[{\"archivos\":9,\"bytes\":\"134218095\"}]"
+ },
+ "canada_tabla_sizes": {
+  "http": "201",
+  "raw": "[{\"tabla\":\"gossip_log\",\"bytes\":212475904},{\"tabla\":\"corpus_busqueda\",\"bytes\":145096704},{\"tabla\":\"relay_config\",\"bytes\":1163264}]"
+ },
+ "canada_fn_corpus_poda": {
+  "http": "201",
+  "md5_prosrc": "35fbc8caf743a7032562b226da972dfa",
+  "len_prosrc": 912,
+  "tiene_NEUTRALIZADA_2026_12_08": true,
+  "tiene_DELETE_FROM": false,
+  "security_definer": true,
+  "md5_esperado_fase7": "35fbc8caf743a7032562b226da972dfa",
+  "coincide_md5_fase7": true
+ },
+ "canada_gossip_neutralizacion": {
+  "http": "201",
+  "raw": "[{\"n\":0}]"
+ },
+ "canada_gossip_neutralizacion_detalle": {
+  "http": "201",
+  "raw": "[]"
+ },
+ "canada_conteo_corpus": {
+  "http": "201",
+  "raw": "[{\"n\":58697}]"
+ },
+ "canada_conteo_relay": {
+  "http": "201",
+  "raw": "[{\"n\":3081}]"
+ },
+ "canada_conteo_gossip": {
+  "http": "201",
+  "raw": "[{\"n\":238019}]"
+ },
+ "canada_gossip_max": {
+  "http": "201",
+  "raw": "[{\"max_id\":239292,\"max_ts\":\"2026-12-10 19:15:08.83072+00\"}]"
+ },
+ "canada_corpus_max_ts": {
+  "http": "201",
+  "raw": "[{\"max_ts\":\"2026-12-10 18:40:00.300434+00\",\"min_ts\":\"2026-10-16 04:00:00.479675+00\"}]"
+ },
+ "canada_corpus_tras_retorno": {
+  "http": "201",
+  "raw": "[{\"n\":4185}]"
+ },
+ "canada_gossip_tras_retorno": {
+  "http": "201",
+  "raw": "[{\"n\":2114}]"
+ },
+ "canada_relay_tras_retorno": {
+  "http": "201",
+  "raw": "[{\"n\":333}]"
+ },
+ "canada_corpus_por_hora": {
+  "http": "201",
+  "raw": "[{\"hora\":\"2026-12-10 09:00:00+00\",\"n\":10},{\"hora\":\"2026-12-10 10:00:00+00\",\"n\":12},{\"hora\":\"2026-12-10 11:00:00+00\",\"n\":12},{\"hora\":\"2026-12-10 12:00:00+00\",\"n\":2046},{\"hora\":\"2026-12-10 13:00:00+00\",\"n\":12},{\"hora\":\"2026-12-10 14:00:00+00\",\"n\":12},{\"hora\":\"2026-12-10 15:00:00+00\",\"n\":12},{\"hora\":\"2026-12-10 16:00:00+00\",\"n\":13},{\"hora\":\"2026-12-10 17:00:00+00\",\"n\":12},{\"hora\":\"2026-12-10 18:00:00+00\",\"n\":2044}]"
+ },
+ "canada_gossip_por_tipo": {
+  "http": "201",
+  "raw": "[{\"tipo\":\"heartbeat_sustrato\",\"n\":180},{\"tipo\":\"oracle_v24\",\"n\":144},{\"tipo\":\"ciclo_venice\",\"n\":130},{\"tipo\":\"guardian_recoger\",\"n\":61},{\"tipo\":\"gk_cosecha\",\"n\":60},{\"tipo\":\"kv_actualizado\",\"n\":60},{\"tipo\":\"ciclo_gas\",\"n\":60},{\"tipo\":\"guardian_rutas_ciclo\",\"n\":60},{\"tipo\":\"ciclo_guardian\",\"n\":60},{\"tipo\":\"gk_distribuye\",\"n\":60},{\"tipo\":\"d1_sello_ciclo\",\"n\":60},{\"tipo\":\"gk_observa\",\"n\":60},{\"tipo\":\"ciclo_disparado\",\"n\":60},{\"tipo\":\"heartbeat\",\"n\":45},{\"tipo\":\"anuncio_nodo\",\"n\":44},{\"tipo\":\"latidos_agregados\",\"n\":41},{\"tipo\":\"ciclo_crossfeed\",\"n\":41},{\"tipo\":\"ciclo_rotator\",\"n\":41},{\"tipo\":\"tokens_veredicto\",\"n\":40},{\"tipo\":\"espejo_redesplegado\",\"n\":36},{\"tipo\":\"nodo_auto_registrado\",\"n\":32},{\"tipo\":\"coord_push\",\"n\":30},{\"tipo\":\"consulta_enviada\",\"n\":30},{\"tipo\":\"push_coord\",\"n\":30},{\"tipo\":\"pull_coord\",\"n\":30}]"
+ },
+ "canada_gossip_por_hora": {
+  "http": "201",
+  "raw": "[{\"hora\":\"2026-12-10 09:00:00+00\",\"n\":121},{\"hora\":\"2026-12-10 10:00:00+00\",\"n\":217},{\"hora\":\"2026-12-10 11:00:00+00\",\"n\":191},{\"hora\":\"2026-12-10 12:00:00+00\",\"n\":259},{\"hora\":\"2026-12-10 13:00:00+00\",\"n\":191},{\"hora\":\"2026-12-10 14:00:00+00\",\"n\":211},{\"hora\":\"2026-12-10 15:00:00+00\",\"n\":205},{\"hora\":\"2026-12-10 16:00:00+00\",\"n\":227},{\"hora\":\"2026-12-10 17:00:00+00\",\"n\":195},{\"hora\":\"2026-12-10 18:00:00+00\",\"n\":236},{\"hora\":\"2026-12-10 19:00:00+00\",\"n\":61}]"
+ },
+ "canada_corpus_duplicados": {
+  "http": "201",
+  "raw": "[{\"grupos\":1836,\"filas_exceso\":\"8534\"}]"
+ },
+ "canada_corpus_columnas": {
+  "http": "201",
+  "raw": "[{\"column_name\":\"id\",\"data_type\":\"bigint\"},{\"column_name\":\"pregunta\",\"data_type\":\"text\"},{\"column_name\":\"respuesta\",\"data_type\":\"text\"},{\"column_name\":\"fuente\",\"data_type\":\"text\"},{\"column_name\":\"tsv\",\"data_type\":\"tsvector\"},{\"column_name\":\"ts\",\"data_type\":\"timestamp with time zone\"}]"
+ },
+ "canada_corpus_desde_fase7": {
+  "http": "201",
+  "raw": "[{\"n\":2077}]"
+ },
+ "canada_corpus_ts_distintos_desde_fase7": {
+  "http": "201",
+  "raw": "[{\"ts\":\"2026-12-10 15:40:00.221626+00\",\"n\":8},{\"ts\":\"2026-12-10 16:00:00.729343+00\",\"n\":1},{\"ts\":\"2026-12-10 16:00:04.066+00\",\"n\":1},{\"ts\":\"2026-12-10 16:30:00.844445+00\",\"n\":1},{\"ts\":\"2026-12-10 16:30:01.064158+00\",\"n\":1},{\"ts\":\"2026-12-10 16:30:03.519+00\",\"n\":1},{\"ts\":\"2026-12-10 16:40:00.243215+00\",\"n\":8},{\"ts\":\"2026-12-10 17:00:00.731624+00\",\"n\":1},{\"ts\":\"2026-12-10 17:00:05.915+00\",\"n\":1},{\"ts\":\"2026-12-10 17:30:00.754083+00\",\"n\":1},{\"ts\":\"2026-12-10 17:30:03.484+00\",\"n\":1},{\"ts\":\"2026-12-10 17:40:00.185422+00\",\"n\":8},{\"ts\":\"2026-12-10 18:00:00.863878+00\",\"n\":1},{\"ts\":\"2026-12-10 18:00:04.283+00\",\"n\":1},{\"ts\":\"2026-12-10 18:30:00.428771+00\",\"n\":2034},{\"ts\":\"2026-12-10 18:40:00.300434+00\",\"n\":8}]"
+ },
+ "canada_job264": {
+  "http": "201",
+  "raw": "[{\"jobid\":264,\"jobname\":\"corpus-poda-3am\",\"schedule\":\"0 3 * * *\",\"active\":true}]"
+ },
+ "canada_job264_corridas": {
+  "http": "201",
+  "raw": "[{\"runid\":355530,\"status\":\"succeeded\",\"start_time\":\"2026-12-07 03:55:00.198892+00\",\"end_time\":\"2026-12-07 03:55:08.697239+00\"},{\"runid\":355282,\"status\":\"failed\",\"start_time\":\"2026-12-07 03:00:00.94083+00\",\"end_time\":\"2026-12-07 03:00:01.22273+00\"},{\"runid\":348432,\"status\":\"failed\",\"start_time\":\"2026-12-06 03:00:00.831509+00\",\"end_time\":\"2026-12-06 03:00:01.044344+00\"},{\"runid\":341582,\"status\":\"failed\",\"start_time\":\"2026-12-05 03:00:00.832233+00\",\"end_time\":\"2026-12-05 03:00:01.015681+00\"}]"
+ },
+ "canada_job264_conteo": {
+  "http": "201",
+  "raw": "[{\"n\":31}]"
+ },
+ "canada_job264_fallos": {
+  "http": "201",
+  "raw": "[{\"fallos\":30}]"
+ },
+ "canada_job231": {
+  "http": "201",
+  "raw": "[{\"jobid\":231,\"jobname\":\"corpus-dedup-diario\",\"schedule\":\"30 3 * * *\",\"active\":true}]"
+ },
+ "canada_job231_corridas": {
+  "http": "201",
+  "raw": "[{\"runid\":355561,\"status\":\"succeeded\",\"start_time\":\"2026-12-07 04:00:01.115553+00\",\"end_time\":\"2026-12-07 04:00:20.09355+00\"},{\"runid\":355280,\"status\":\"failed\",\"start_time\":\"2026-12-07 03:00:00.929159+00\",\"end_time\":\"2026-12-07 03:02:00.990661+00\"},{\"runid\":348430,\"status\":\"failed\",\"start_time\":\"2026-12-06 03:00:00.815652+00\",\"end_time\":\"2026-12-06 03:02:00.860001+00\"},{\"runid\":341580,\"status\":\"failed\",\"start_time\":\"2026-12-05 03:00:00.818104+00\",\"end_time\":\"2026-12-05 03:02:00.869028+00\"}]"
+ },
+ "canada_job231_conteo": {
+  "http": "201",
+  "raw": "[{\"n\":31}]"
+ },
+ "canada_job231_fallos": {
+  "http": "201",
+  "raw": "[{\"fallos\":30}]"
+ },
+ "canada_job208": {
+  "http": "201",
+  "raw": "[{\"jobid\":208,\"jobname\":\"corpus-busqueda-sync-6h\",\"schedule\":\"30 */6 * * *\",\"active\":true}]"
+ },
+ "canada_job208_corridas": {
+  "http": "201",
+  "raw": "[{\"runid\":363143,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 18:30:00.420031+00\",\"end_time\":\"2026-12-10 18:30:05.301008+00\"},{\"runid\":361268,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 12:30:00.556404+00\",\"end_time\":\"2026-12-10 12:30:09.107021+00\"},{\"runid\":359956,\"status\":\"succeeded\",\"start_time\":\"2026-12-07 18:30:00.572526+00\",\"end_time\":\"2026-12-07 18:30:07.45212+00\"},{\"runid\":358111,\"status\":\"succeeded\",\"start_time\":\"2026-12-07 12:30:00.867987+00\",\"end_time\":\"2026-12-07 12:30:05.397424+00\"}]"
+ },
+ "canada_job208_conteo": {
+  "http": "201",
+  "raw": "[{\"n\":122}]"
+ },
+ "canada_job208_fallos": {
+  "http": "201",
+  "raw": "[{\"fallos\":0}]"
+ },
+ "canada_job229": {
+  "http": "201",
+  "raw": "[{\"jobid\":229,\"jobname\":\"corpus-absorber-panteon-1h\",\"schedule\":\"40 * * * *\",\"active\":true}]"
+ },
+ "canada_job229_corridas": {
+  "http": "201",
+  "raw": "[{\"runid\":363199,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 18:40:00.299184+00\",\"end_time\":\"2026-12-10 18:40:00.638692+00\"},{\"runid\":362864,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 17:40:00.185243+00\",\"end_time\":\"2026-12-10 17:40:00.439887+00\"},{\"runid\":362564,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 16:40:00.244087+00\",\"end_time\":\"2026-12-10 16:40:00.479186+00\"},{\"runid\":362247,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 15:40:00.2214+00\",\"end_time\":\"2026-12-10 15:40:01.294285+00\"}]"
+ },
+ "canada_job229_conteo": {
+  "http": "201",
+  "raw": "[{\"n\":730}]"
+ },
+ "canada_job229_fallos": {
+  "http": "201",
+  "raw": "[{\"fallos\":0}]"
+ },
+ "canada_jobs_activos": {
+  "http": "201",
+  "raw": "[{\"total\":186}]"
+ },
+ "canada_jobs_activos_true": {
+  "http": "201",
+  "raw": "[{\"activos\":186}]"
+ },
+ "canada_corridas_recientes": {
+  "http": "201",
+  "raw": "[{\"jobid\":217,\"runid\":363393,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 19:17:00.088141+00\"},{\"jobid\":137,\"runid\":363392,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 19:17:00.086047+00\"},{\"jobid\":243,\"runid\":363391,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 19:17:00.079124+00\"},{\"jobid\":275,\"runid\":363390,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 19:16:00.257551+00\"},{\"jobid\":136,\"runid\":363389,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 19:15:00.878866+00\"},{\"jobid\":201,\"runid\":363388,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 19:15:00.876052+00\"},{\"jobid\":6,\"runid\":363387,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 19:15:00.86709+00\"},{\"jobid\":261,\"runid\":363386,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 19:15:00.865176+00\"},{\"jobid\":227,\"runid\":363384,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 19:15:00.862388+00\"},{\"jobid\":184,\"runid\":363383,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 19:15:00.859426+00\"},{\"jobid\":165,\"runid\":363382,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 19:15:00.857198+00\"},{\"jobid\":128,\"runid\":363381,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 19:15:00.853378+00\"}]"
+ },
+ "coord_vigia_estado": {
+  "http": "201",
+  "raw": "[{\"clave\":\"vigia_canada_estado\",\"valor\":\"{\\\"fecha\\\": \\\"2026-12-08\\\", \\\"estado\\\": \\\"neutralizada\\\", \\\"detalle\\\": \\\"fn_corpus_poda verificada como no-op por el vigia\\\"}\"}]"
+ },
+ "coord_job6_conteo": {
+  "http": "201",
+  "raw": "[{\"n\":507}]"
+ },
+ "coord_job6_ultima": {
+  "http": "201",
+  "raw": "[{\"runid\":10237,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 19:15:00.100837+00\"},{\"runid\":10236,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 19:10:00.085816+00\"},{\"runid\":10235,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 19:05:00.25011+00\"}]"
+ },
+ "coord_job6_fallos": {
+  "http": "201",
+  "raw": "[{\"fallos\":0}]"
+ },
+ "coord_gossip_vigia": {
+  "http": "201",
+  "raw": "[{\"id\":9833,\"origen\":\"vigia-retorno-canada\",\"tipo\":\"canada_neutralizada\",\"ts\":\"2026-12-10 09:15:00.258882+00\"},{\"id\":9804,\"origen\":\"vigia-retorno-canada\",\"tipo\":\"vigia_canada_fallo\",\"ts\":\"2026-12-10 08:05:00.083595+00\"}]"
+ },
+ "coord_job2_corridas": {
+  "http": "201",
+  "raw": "[{\"runid\":10231,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 19:00:00.143584+00\"},{\"runid\":10219,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 18:30:00.143228+00\"},{\"runid\":10206,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 18:00:00.191094+00\"},{\"runid\":10194,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 17:30:00.118093+00\"}]"
+ },
+ "coord_gossip_conteo": {
+  "http": "201",
+  "raw": "[{\"n\":6668}]"
+ },
+ "coord_job12_corridas": {
+  "http": "201",
+  "raw": "[{\"runid\":10205,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 18:00:00.199153+00\"},{\"runid\":10063,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 12:00:00.180836+00\"},{\"runid\":9921,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 06:00:00.149346+00\"}]"
+ },
+ "canada_corpus_por_fuente_postretorno": {
+  "http": "201",
+  "raw": "[{\"fuente\":\"relay_config\",\"n\":4066},{\"fuente\":\"panteon_sync\",\"n\":80},{\"fuente\":\"hipotesis_activa\",\"n\":39}]"
+ },
+ "canada_corpus_fuente_hipotesis_ventana": {
+  "http": "201",
+  "raw": "[{\"fuente\":\"panteon_sync\",\"n\":24},{\"fuente\":\"hipotesis_activa\",\"n\":12}]"
+ },
+ "canada_lote1230_total": {
+  "http": "201",
+  "raw": "[{\"n\":2036}]"
+ },
+ "canada_lote1230_reinserciones": {
+  "http": "201",
+  "raw": "[{\"n\":1652}]"
+ },
+ "canada_lote1230_por_fuente": {
+  "http": "201",
+  "raw": "[{\"fuente\":\"relay_config\",\"n\":2032},{\"fuente\":\"hipotesis_activa\",\"n\":4}]"
+ },
+ "canada_lote1830_total": {
+  "http": "201",
+  "raw": "[{\"n\":2034}]"
+ },
+ "canada_lote1830_reinserciones": {
+  "http": "201",
+  "raw": "[{\"n\":1722}]"
+ },
+ "canada_lote1830_por_fuente": {
+  "http": "201",
+  "raw": "[{\"fuente\":\"relay_config\",\"n\":2034}]"
+ },
+ "canada_goteo_reciente_reinserciones": {
+  "http": "201",
+  "raw": "[{\"n\":1754}]"
+ },
+ "canada_goteo_reciente_total": {
+  "http": "201",
+  "raw": "[{\"n\":2077}]"
+ },
+ "canada_goteo_reciente_por_fuente": {
+  "http": "201",
+  "raw": "[{\"fuente\":\"relay_config\",\"n\":2034},{\"fuente\":\"panteon_sync\",\"n\":32},{\"fuente\":\"hipotesis_activa\",\"n\":11}]"
+ },
+ "canada_job208_corridas_sonda2": {
+  "http": "201",
+  "raw": "[{\"runid\":363143,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 18:30:00.420031+00\",\"end_time\":\"2026-12-10 18:30:05.301008+00\"},{\"runid\":361268,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 12:30:00.556404+00\",\"end_time\":\"2026-12-10 12:30:09.107021+00\"}]"
+ },
+ "canada_postgrest_cierre": {
+  "http": "200",
+  "raw": "[{\"clave\":\"regulacion_flujo_v1\"}]",
+  "hora": "2026-12-10T19:18:06.098447+00:00"
+ },
+ "fecha_fin": "2026-12-10T19:18:06.098478+00:00"
+}
