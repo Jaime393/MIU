@@ -1,0 +1,54 @@
+{
+ "fecha": "2026-12-10T12:07:02.970692+00:00",
+ "ref": "fepyzxwyneervidlybvi",
+ "paso": "12:05 UTC diagnostico relay+190 y vigia_canada_estado",
+ "pat_hallado": true,
+ "relay_total_ahora": {
+  "http": "201",
+  "raw": "[{\"total\":916}]"
+ },
+ "relay_updated_null": {
+  "http": "201",
+  "raw": "[{\"n_null\":0}]"
+ },
+ "relay_por_dia": {
+  "http": "201",
+  "raw": "[{\"dia\":\"2026-12-10 00:00:00+00\",\"n\":63},{\"dia\":\"2026-12-09 00:00:00+00\",\"n\":84},{\"dia\":\"2026-12-08 00:00:00+00\",\"n\":256},{\"dia\":\"2026-12-07 00:00:00+00\",\"n\":20},{\"dia\":\"2026-12-05 00:00:00+00\",\"n\":1},{\"dia\":\"2026-12-02 00:00:00+00\",\"n\":56}]"
+ },
+ "relay_hoy": {
+  "http": "201",
+  "raw": "[{\"n_hoy\":63}]"
+ },
+ "relay_ayer": {
+  "http": "201",
+  "raw": "[{\"n_ayer\":84}]"
+ },
+ "golden_total": {
+  "http": "201",
+  "raw": "[{\"n_golden\":47}]"
+ },
+ "golden_por_updated": {
+  "http": "201",
+  "raw": "[{\"hora\":\"2026-12-10 12:00:00+00\",\"n\":38},{\"hora\":\"2026-12-01 06:00:00+00\",\"n\":3},{\"hora\":\"2026-12-01 05:00:00+00\",\"n\":6}]"
+ },
+ "golden_ejemplos_viejos": {
+  "http": "201",
+  "raw": "[{\"clave\":\"golden_groq_canonical\",\"updated_at\":\"2026-12-01 05:49:46.717374+00\"},{\"clave\":\"golden_keys_estado_oct24\",\"updated_at\":\"2026-12-01 05:49:46.717374+00\"},{\"clave\":\"golden_groq_activa\",\"updated_at\":\"2026-12-01 05:49:46.717374+00\"},{\"clave\":\"golden_gemini_activa\",\"updated_at\":\"2026-12-01 05:49:46.717374+00\"},{\"clave\":\"golden_gemini_canonical\",\"updated_at\":\"2026-12-01 05:49:46.717374+00\"},{\"clave\":\"golden_groq_estado\",\"updated_at\":\"2026-12-01 05:49:46.717374+00\"},{\"clave\":\"golden_hf_hf_token_jaime363_write\",\"updated_at\":\"2026-12-01 06:18:45.382947+00\"},{\"clave\":\"golden_hf_hf_token_jaime363_read\",\"updated_at\":\"2026-12-01 06:18:45.382947+00\"},{\"clave\":\"golden_hf_hf_token_jaime363_fine\",\"updated_at\":\"2026-12-01 06:18:45.382947+00\"}]"
+ },
+ "claves_canada_vigia": {
+  "http": "201",
+  "raw": "[{\"clave\":\"barrido_fase3_vigia_284_2026-12-09\",\"updated_at\":\"2026-12-09 19:07:41.449779+00\"},{\"clave\":\"barrido_fase3_vigia_284_2026-12-09_cierre_20261209\",\"updated_at\":\"2026-12-09 19:15:54.326386+00\"},{\"clave\":\"barrido_fase5_lectura_vigia_2026-12-10\",\"updated_at\":\"2026-12-10 02:03:03.535193+00\"},{\"clave\":\"canada_anon\",\"updated_at\":\"2026-10-16 11:50:13.19529+00\"},{\"clave\":\"canada_panel_preparacion_2026-12-08\",\"updated_at\":\"2026-12-09 04:24:02.431648+00\"},{\"clave\":\"canada_pro_descartada_2026-12-09\",\"updated_at\":\"2026-12-09 19:16:01.996858+00\"},{\"clave\":\"canada_url\",\"updated_at\":\"2026-10-15 19:16:12.370271+00\"},{\"clave\":\"canada_vigia_doc\",\"updated_at\":\"2026-12-09 03:56:41.395793+00\"},{\"clave\":\"neutralizar_poda_canada_script\",\"updated_at\":\"2026-12-09 01:00:43.535218+00\"},{\"clave\":\"oracle_ask_v24_canada_url\",\"updated_at\":\"2026-12-02 17:58:59.41094+00\"},{\"clave\":\"vigia_canada_estado\",\"updated_at\":\"2026-12-09 01:04:59.276122+00\"}]"
+ },
+ "vigia_canada_estado_relectura": {
+  "http": "201",
+  "raw": "[{\"clave\":\"vigia_canada_estado\",\"valor\":\"{\\\"fecha\\\": \\\"2026-12-08\\\", \\\"estado\\\": \\\"neutralizada\\\", \\\"detalle\\\": \\\"fn_corpus_poda verificada como no-op por el vigia\\\"}\",\"updated_at\":\"2026-12-09 01:04:59.276122+00\"}]"
+ },
+ "net_http_reciente": {
+  "http": "201",
+  "raw": "[{\"id\":10044,\"status_code\":401,\"err\":\"\",\"created\":\"2026-12-10 12:00:00.245136+00\"},{\"id\":10043,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 12:00:00.245136+00\"},{\"id\":10042,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 12:00:00.245136+00\"},{\"id\":10041,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 12:00:00.245136+00\"},{\"id\":10040,\"status_code\":201,\"err\":\"\",\"created\":\"2026-12-10 12:00:00.245136+00\"},{\"id\":10039,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 11:45:00.325268+00\"},{\"id\":10038,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 11:30:00.163694+00\"},{\"id\":10037,\"status_code\":201,\"err\":\"\",\"created\":\"2026-12-10 11:30:00.163694+00\"},{\"id\":10036,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 11:15:00.298017+00\"},{\"id\":10035,\"status_code\":201,\"err\":\"\",\"created\":\"2026-12-10 11:00:00.164985+00\"}]"
+ },
+ "net_http_max_id": {
+  "http": "201",
+  "raw": "[{\"max_id\":10044,\"n\":91}]"
+ }
+}
