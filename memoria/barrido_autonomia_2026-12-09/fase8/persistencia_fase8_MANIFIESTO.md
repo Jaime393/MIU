@@ -118,6 +118,7 @@ Total del lote: **348784 B en 42 archivos**.
 - Todas las claves `barrido_fase8_*` estaban ausentes antes (0 filas, verificado en dry-run); ningún sufijo `_cierre_20261210` fue necesario.
 - Verificación independiente final: **11/11 OK** (sha256 de cada valor idéntico al payload; bruto `persistencia_fase8_coord_verif_2026-12-10.json`; relay total en esa verificación: 1259).
 - DISCREPANCIA OBSERVADA (no de este lote): el total de `relay_config` era **1.358** al cierre de fase 7 (2026-12-10 16:02Z) y **1.210** antes de esta tanda (medido dos veces, dos formas de consulta). Los punteros `barrido_fase7_*` siguen intactos (10/10 con su `updated_at` original; `barrido_fase7_*` = 12 filas, `barrido_*` = 64 filas). 148 filas desaparecieron de otras zonas de la tabla entre las 16:02Z y las ~19:25Z; causa NO SÉ. Además, durante la ventana de aplicación de esta tanda el total subió de 1.210 a 1.259 (+49 = 11 propios + 38 de otro escritor concurrente). Se registra, no se investiga aquí.
+- ACTUALIZACIÓN 20:32Z (tras el cierre): re-verificación independiente de los 11 punteros: **11/11 OK** (bruto `persistencia_fase8_coord_verif_2026-12-10.json` reescrito, 2026-12-10T20:32:11Z), pero el total de `relay_config` cayó a **1.031** (−228 desde 1.259 en <1 h). Los 11 punteros de fase 8 sobreviven; la pérdida es de otras zonas de la tabla. Trayectoria del día: 1.358 (16:02Z) → 1.210 (~19:25Z) → 1.259 (~19:40Z) → 1.031 (20:32Z). Causa NO SÉ; se deja constancia para el coordinador.
 
 | Clave | len | sha256[:12] | Read-back | updated_at (UTC) |
 |---|---|---|---|---|
