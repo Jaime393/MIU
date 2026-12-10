@@ -1,0 +1,47 @@
+{
+ "fecha": "2026-12-10T18:55:47.828829+00:00",
+ "ref": "fepyzxwyneervidlybvi",
+ "mecanismo_fase7": {
+  "marker_existe": true,
+  "marker_contenido": "4a corrida job 10 verificada: 2026-12-10 18:45 UTC. Veredicto: **CORRIÓ, ÉXITO**. Bruto: /home/hatch/workspace/goals/miu-ecosystem-investigation/hidden_files/fase7/fase7_verif_job10_4ta_2026-12-10.json\n",
+  "marker_mtime_utc": "2026-12-10T18:45:22.877492+00:00",
+  "bruto7_existe": true,
+  "bruto7_mtime_utc": "2026-12-10T18:45:22.865827+00:00"
+ },
+ "job_run_details_10": {
+  "http": "201",
+  "raw": "[{\"jobid\":10,\"runid\":10221,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 18:30:00.127559+00\",\"end_time\":\"2026-12-10 18:30:00.254973+00\",\"dur_s\":\"0.127414\",\"return_message\":\"1 row\"},{\"jobid\":10,\"runid\":10080,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 12:30:00.148379+00\",\"end_time\":\"2026-12-10 12:30:00.260867+00\",\"dur_s\":\"0.112488\",\"return_message\":\"1 row\"},{\"jobid\":10,\"runid\":9937,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 06:30:00.135149+00\",\"end_time\":\"2026-12-10 06:30:00.271682+00\",\"dur_s\":\"0.136533\",\"return_message\":\"1 row\"},{\"jobid\":10,\"runid\":9796,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 00:30:00.130566+00\",\"end_time\":\"2026-12-10 00:30:00.268138+00\",\"dur_s\":\"0.137572\",\"return_message\":\"1 row\"}]"
+ },
+ "hf_tanda_1230": {
+  "http": "400",
+  "raw": "{\"message\":\"Failed to run sql query: ERROR:  42703: column \\\"created_at\\\" does not exist\\nLINE 1: SELECT proveedor, ref_destino, request_id, estado, status_code, created_at, verificado_ts FROM distribuidor_envios WHERE request_id BETWEEN 10048 AND 10056 ORDER BY request_id\\n                                                                        ^\\n\"}"
+ },
+ "tanda_encolada_1830": {
+  "http": "400",
+  "raw": "{\"message\":\"Failed to run sql query: ERROR:  42703: column \\\"created_at\\\" does not exist\\nLINE 1: SELECT proveedor, ref_destino, request_id, estado, status_code, created_at, verificado_ts FROM distribuidor_envios WHERE created_at >= '2026-12-10T18:30:00Z' AND created_at < '2026-12-10T18:31:00Z' ORDER BY request_id\\n                                                                        ^\\n\"}"
+ },
+ "distribuidor_envios_totales": {
+  "http": "201",
+  "raw": "[{\"total\":72,\"fallo\":0,\"sin_respuesta\":0,\"pendiente\":9,\"ok\":63}]"
+ },
+ "distribuidor_envios_resumen": {
+  "http": "400",
+  "raw": "{\"message\":\"Failed to run sql query: ERROR:  42703: column \\\"created_at\\\" does not exist\\nLINE 1: SELECT estado, proveedor, count(*) AS n, max(created_at) AS max_created FROM distribuidor_envios GROUP BY estado, proveedor ORDER BY proveedor, estado\\n                                                     ^\\n\"}"
+ },
+ "marcadores_distribuidor": {
+  "http": "201",
+  "raw": "[{\"clave\":\"_dist_coord_v2_cursor\",\"valor\":\"gemini|2026-12-10 18:30 UTC\",\"updated_at\":\"2026-12-09 18:39:34.710972+00\"},{\"clave\":\"_dist_coord_v2_last\",\"valor\":\"12-10 18:30|prov=groq|encolados=9|saltados=0|keys=99|ref=all|chequeo=ok: 0 faltantes|verif_prev ok=9 fallo=0 sin_resp_1h=0 aun_pendientes=0 | hf/axgivfmedgnyfktknmfl:ok(200);hf/cgogbodocwptbfftxjpc:ok(200);hf/dypqkmseafwhjzigkxrm:ok(200);hf/gsfqmrvjpeszasxyyelw:ok(200);hf/hwvznynuyxkxzvkzcuhn:ok(200);hf/nrlzomttwyrenjmbqlkj:ok(200);hf/oxnisuqycclgjkkkarma:ok(200);hf/prygdcqyvjdejjsdlafs:ok(200);hf/qayrfuuvwnbikesqyhwo:ok(200);\",\"updated_at\":\"2026-12-09 18:39:34.710972+00\"},{\"clave\":\"_supa_ext_faltantes\",\"valor\":\"ninguna|2026-12-10 18:30 UTC\",\"updated_at\":\"2026-12-09 18:39:34.710972+00\"}]"
+ },
+ "distribuidor_rotacion_reciente": {
+  "http": "201",
+  "raw": "[{\"proveedor\":\"groq\",\"ref_destino\":\"hwvznynuyxkxzvkzcuhn\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 18:30:00.127624+00\"},{\"proveedor\":\"groq\",\"ref_destino\":\"axgivfmedgnyfktknmfl\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 18:30:00.127624+00\"},{\"proveedor\":\"groq\",\"ref_destino\":\"dypqkmseafwhjzigkxrm\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 18:30:00.127624+00\"},{\"proveedor\":\"groq\",\"ref_destino\":\"qayrfuuvwnbikesqyhwo\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 18:30:00.127624+00\"},{\"proveedor\":\"groq\",\"ref_destino\":\"cgogbodocwptbfftxjpc\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 18:30:00.127624+00\"},{\"proveedor\":\"groq\",\"ref_destino\":\"nrlzomttwyrenjmbqlkj\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 18:30:00.127624+00\"},{\"proveedor\":\"groq\",\"ref_destino\":\"oxnisuqycclgjkkkarma\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 18:30:00.127624+00\"},{\"proveedor\":\"groq\",\"ref_destino\":\"prygdcqyvjdejjsdlafs\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 18:30:00.127624+00\"},{\"proveedor\":\"groq\",\"ref_destino\":\"gsfqmrvjpeszasxyyelw\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 18:30:00.127624+00\"},{\"proveedor\":\"hf\",\"ref_destino\":\"axgivfmedgnyfktknmfl\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 12:30:00.146509+00\"},{\"proveedor\":\"hf\",\"ref_destino\":\"qayrfuuvwnbikesqyhwo\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 12:30:00.146509+00\"},{\"proveedor\":\"hf\",\"ref_destino\":\"cgogbodocwptbfftxjpc\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 12:30:00.146509+00\"}]"
+ },
+ "net_http_response_1830": {
+  "http": "201",
+  "raw": "[{\"id\":10109,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 18:45:00.181273+00\"},{\"id\":10108,\"status_code\":201,\"err\":\"\",\"created\":\"2026-12-10 18:30:00.192468+00\"},{\"id\":10107,\"status_code\":200,\"err\":\"\",\"created\":\"2026-12-10 18:30:00.192468+00\"},{\"id\":10106,\"status_code\":200,\"err\":\"\",\"created\":\"2026-12-10 18:30:00.192468+00\"},{\"id\":10105,\"status_code\":201,\"err\":\"\",\"created\":\"2026-12-10 18:30:00.192468+00\"},{\"id\":10104,\"status_code\":201,\"err\":\"\",\"created\":\"2026-12-10 18:30:00.192468+00\"},{\"id\":10103,\"status_code\":201,\"err\":\"\",\"created\":\"2026-12-10 18:30:00.192468+00\"},{\"id\":10102,\"status_code\":201,\"err\":\"\",\"created\":\"2026-12-10 18:30:00.192468+00\"},{\"id\":10101,\"status_code\":200,\"err\":\"\",\"created\":\"2026-12-10 18:30:00.192468+00\"},{\"id\":10100,\"status_code\":201,\"err\":\"\",\"created\":\"2026-12-10 18:30:00.192468+00\"},{\"id\":10099,\"status_code\":201,\"err\":\"\",\"created\":\"2026-12-10 18:30:00.192468+00\"},{\"id\":10098,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 18:30:00.192468+00\"}]"
+ },
+ "relay_conteo": {
+  "http": "201",
+  "raw": "[{\"n\":1096}]"
+ }
+}
