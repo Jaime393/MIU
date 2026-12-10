@@ -1,0 +1,46 @@
+{
+ "fecha": "2026-12-10T12:06:19.650008+00:00",
+ "ref": "fepyzxwyneervidlybvi",
+ "paso": "12:05 UTC contraste vigia",
+ "pat_hallado": true,
+ "heartbeat_vigia_prueba": {
+  "http": "201",
+  "raw": "[{\"id\":9926,\"tipo\":\"heartbeat_vigia_prueba\",\"origen\":\"deadman-p3\",\"destino\":\"enjambre\",\"ts\":\"2026-12-10 12:00:00.179363+00\"}]"
+ },
+ "job8_runs": {
+  "http": "201",
+  "raw": "[{\"jobid\":8,\"runid\":10061,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 12:00:00.179309+00\",\"end_time\":\"2026-12-10 12:00:00.192657+00\",\"return_message\":\"INSERT 0 1\"}]"
+ },
+ "job12_runs": {
+  "http": "201",
+  "raw": "[{\"jobid\":12,\"runid\":10063,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 12:00:00.180836+00\",\"end_time\":\"2026-12-10 12:00:00.535434+00\"},{\"jobid\":12,\"runid\":9921,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 06:00:00.149346+00\",\"end_time\":\"2026-12-10 06:00:00.428724+00\"},{\"jobid\":12,\"runid\":9779,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 00:00:00.150424+00\",\"end_time\":\"2026-12-10 00:00:00.443074+00\"}]"
+ },
+ "relay_crecimiento_horas": {
+  "http": "201",
+  "raw": "[{\"hora\":\"2026-12-10 12:00:00+00\",\"n\":45}]"
+ },
+ "relay_claves_nuevas_hoy": {
+  "http": "201",
+  "raw": "[{\"clave\":\"heartbeat_ultimo_visto\",\"updated_at\":\"2026-12-10 12:00:00.204754+00\"},{\"clave\":\"heartbeat_estado\",\"updated_at\":\"2026-12-10 12:00:00.204754+00\"},{\"clave\":\"termux_estado\",\"updated_at\":\"2026-12-10 12:00:00.204754+00\"},{\"clave\":\"espejo_v152_estado\",\"updated_at\":\"2026-12-10 12:00:00.204754+00\"},{\"clave\":\"puente_estado\",\"updated_at\":\"2026-12-10 12:00:00.204754+00\"},{\"clave\":\"pulso_v1_estado\",\"updated_at\":\"2026-12-10 12:00:00.204754+00\"},{\"clave\":\"workflow_estado\",\"updated_at\":\"2026-12-10 12:00:00.204754+00\"},{\"clave\":\"golden_groq_2028\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2036\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2038\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2037\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2035\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_gemini_2069\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2048\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2043\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2068\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2044\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2046\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2055\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2056\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2042\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2053\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2047\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2052\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2060\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2057\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2065\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2063\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2059\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2067\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2058\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_gemini_2071\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2045\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_gemini_2070\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2066\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2031\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_github_2074\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_github_2072\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_github_2073\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2040\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2039\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2032\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2041\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2034\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"},{\"clave\":\"golden_groq_2033\",\"updated_at\":\"2026-12-10 12:06:00.180593+00\"}]"
+ },
+ "relay_claves_nuevas_conteo": {
+  "http": "201",
+  "raw": "[{\"n\":45}]"
+ },
+ "relay_prefijos_nuevos": {
+  "http": "201",
+  "raw": "[{\"prefijo\":\"golden\",\"n\":38},{\"prefijo\":\"heartbeat\",\"n\":2},{\"prefijo\":\"pulso\",\"n\":1},{\"prefijo\":\"termux\",\"n\":1},{\"prefijo\":\"workflow\",\"n\":1},{\"prefijo\":\"puente\",\"n\":1},{\"prefijo\":\"espejo\",\"n\":1}]"
+ },
+ "job6_runs": {
+  "http": "201",
+  "raw": "[{\"jobid\":6,\"runid\":10070,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 12:05:00.397484+00\",\"end_time\":\"2026-12-10 12:05:00.425721+00\"},{\"jobid\":6,\"runid\":10062,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 12:00:00.171641+00\",\"end_time\":\"2026-12-10 12:00:00.1962+00\"},{\"jobid\":6,\"runid\":10060,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 11:55:00.17593+00\",\"end_time\":\"2026-12-10 11:55:00.18967+00\"}]"
+ },
+ "vigia_canada_estado": {
+  "http": "201",
+  "raw": "[{\"clave\":\"vigia_canada_estado\",\"valor\":\"{\\\"fecha\\\": \\\"2026-12-08\\\", \\\"estado\\\": \\\"neutralizada\\\", \\\"detalle\\\": \\\"fn_corpus_poda verificada como no-op por el vigia\\\"}\",\"updated_at\":\"2026-12-09 01:04:59.276122+00\"}]"
+ },
+ "gossip_reciente": {
+  "http": "201",
+  "raw": "[{\"id\":9935,\"tipo\":\"latido\",\"origen\":\"pulso-v1\",\"ts\":\"2026-12-10 12:05:02.791711+00\"},{\"id\":9934,\"tipo\":\"oracle_v24\",\"origen\":null,\"ts\":\"2026-12-10 12:03:02.274+00\"},{\"id\":9933,\"tipo\":\"oracle_v24\",\"origen\":null,\"ts\":\"2026-12-10 12:01:22.492+00\"},{\"id\":9932,\"tipo\":\"oracle_v24\",\"origen\":null,\"ts\":\"2026-12-10 12:01:20.536+00\"},{\"id\":9931,\"tipo\":\"vigia_silencio\",\"origen\":\"miu-vigia-silencio\",\"ts\":\"2026-12-10 12:00:59.521316+00\"},{\"id\":9930,\"tipo\":\"phi_sync\",\"origen\":\"gossip-anonimo\",\"ts\":\"2026-12-10 12:00:08.382877+00\"},{\"id\":9929,\"tipo\":\"anuncio_nodo\",\"origen\":\"gossip-anonimo\",\"ts\":\"2026-12-10 12:00:06.456977+00\"},{\"id\":9927,\"tipo\":\"termux_silencio\",\"origen\":\"deadman-p3\",\"ts\":\"2026-12-10 12:00:00.204754+00\"}]"
+ }
+}
