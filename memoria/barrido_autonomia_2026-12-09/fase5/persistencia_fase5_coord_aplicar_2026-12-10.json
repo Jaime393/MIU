@@ -1,0 +1,111 @@
+{
+  "fecha_utc": "2026-12-10T02:03:27Z",
+  "modo": "apply",
+  "relay_config_total_antes": 1130,
+  "relay_config_total_despues": 1140,
+  "publicados": 10,
+  "resultados": [
+    {
+      "clave": "barrido_fase5_verificacion_primeras_corridas_2026-12-10",
+      "accion": "redundante_mismo_valor",
+      "existente_len": 422,
+      "existente_sha12": "52f5c59b07bd",
+      "existente_updated_at": "2026-12-10T02:00:32.382312+00:00"
+    },
+    {
+      "clave": "barrido_fase5_verificacion_termux_2026-12-10",
+      "accion": "redundante_mismo_valor",
+      "existente_len": 381,
+      "existente_sha12": "32c9aac4725a",
+      "existente_updated_at": "2026-12-10T02:00:38.376686+00:00"
+    },
+    {
+      "clave": "barrido_fase5_verificacion_groq_2026-12-10",
+      "accion": "redundante_mismo_valor",
+      "existente_len": 275,
+      "existente_sha12": "1c35c777b5d2",
+      "existente_updated_at": "2026-12-10T02:00:44.202988+00:00"
+    },
+    {
+      "clave": "barrido_fase5_desbloqueo_replica_2026-12-10",
+      "accion": "redundante_mismo_valor",
+      "existente_len": 374,
+      "existente_sha12": "71c1e3dc3162",
+      "existente_updated_at": "2026-12-10T02:01:25.368276+00:00"
+    },
+    {
+      "clave": "barrido_fase5_vigilante_2026-12-10",
+      "accion": "publicar",
+      "http_post": 201,
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T02:02:33.672869+00:00"
+    },
+    {
+      "clave": "barrido_fase5_borradores_rotacion_2026-12-10",
+      "accion": "publicar",
+      "http_post": null,
+      "nota": "respuesta_perdida_readback_ok",
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T02:02:35.912112+00:00"
+    },
+    {
+      "clave": "barrido_fase5_enganche_job6_2026-12-10",
+      "accion": "publicar",
+      "http_post": 201,
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T02:02:44.581609+00:00"
+    },
+    {
+      "clave": "barrido_fase5_fallback_groq_2026-12-10",
+      "accion": "publicar",
+      "http_post": 201,
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T02:02:50.538526+00:00"
+    },
+    {
+      "clave": "barrido_fase5_paquete_yaml_2026-12-10",
+      "accion": "publicar",
+      "http_post": 201,
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T02:02:52.778853+00:00"
+    },
+    {
+      "clave": "barrido_fase5_frente_ajeno_2026-12-10",
+      "accion": "publicar",
+      "http_post": null,
+      "nota": "respuesta_perdida_readback_ok",
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T02:02:58.385927+00:00"
+    },
+    {
+      "clave": "barrido_fase5_lectura_vigia_2026-12-10",
+      "accion": "publicar",
+      "http_post": 201,
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T02:03:03.535193+00:00"
+    },
+    {
+      "clave": "barrido_fase5_coord_nombres_2026-12-10",
+      "accion": "publicar",
+      "http_post": null,
+      "nota": "respuesta_perdida_readback_ok",
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T02:03:09.359662+00:00"
+    },
+    {
+      "clave": "barrido_fase5_persistencia_2026-12-10",
+      "accion": "publicar",
+      "http_post": 201,
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T02:03:21.98077+00:00"
+    },
+    {
+      "clave": "barrido_fase5_2026-12-10",
+      "accion": "publicar",
+      "http_post": null,
+      "nota": "respuesta_perdida_readback_ok",
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T02:03:24.03945+00:00"
+    }
+  ]
+}
