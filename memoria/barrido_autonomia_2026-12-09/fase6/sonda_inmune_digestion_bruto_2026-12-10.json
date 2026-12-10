@@ -1,0 +1,132 @@
+{
+  "fecha": "2026-12-10T08:19:29.334572+00:00",
+  "ref": "fepyzxwyneervidlybvi",
+  "conteos_coord": {
+    "http": "201",
+    "raw": "[{\"relay\":1144,\"gossip\":6269,\"corpus_coord\":3233,\"marcadores_sync\":668,\"deadman_alerta\":0,\"gossip_corpus_sync\":4,\"net_resp\":124,\"net_min\":\"2026-12-10 02:20:00.108017+00\",\"net_max\":\"2026-12-10 08:15:00.14382+00\"}]"
+  },
+  "deadman_claves_estado": {
+    "http": "201",
+    "raw": "[{\"clave\":\"_corpus_ts\",\"valor\":\"2026-12-10 00:00:00.178068+00\",\"updated_at\":\"2026-10-17 00:00:00.126465+00\"},{\"clave\":\"cf_api_token_termux_estado\",\"valor\":\"PLACEHOLDER_wrangler_sin_write_KV\",\"updated_at\":\"2026-12-08 21:17:23.955754+00\"},{\"clave\":\"cf_global_keys_estado\",\"valor\":\"{\\\"nota\\\":\\\"cfk_ en /storage/emulated/0/Download \u2014 NO sembrados aun \u2014 son Global API Keys que usan X-Auth-Email+X-Auth-Key \u2014 mas poderosos que cfut_ pero mas peligrosos \u2014 sembrar por cuenta con su correo\",\"updated_at\":\"2026-09-30 22:06:23.603828+00\"},{\"clave\":\"corpus_api_estado\",\"valor\":\"PARCHADO 2026-11-03T14:50Z v210-parche: antes 500/1101 en rutas KV. Causa ra\u00edz: cuenta CF 5ea7cd88 (jaimepvicente) agot\u00f3 l\u00edmite diario GRATUITO de KV (error 10048: list/reads del d\u00eda). Parche: try/cat\",\"updated_at\":\"2026-11-03 14:50:03.517318+00\"},{\"clave\":\"espejo_v152_estado\",\"valor\":\"NO_SE: sin feeder (clave espejo_v152_modifiedtime ausente)\",\"updated_at\":\"2026-12-10 08:15:00.115013+00\"},{\"clave\":\"gas_endpoints_estado\",\"valor\":\"DRIFT 2026-11-03T14:47Z: 4 de 7 endpoints GAS que estaban vivos el 11-02 ahora 404 (AKfycbG6NV, AKfycbwbAMKr, AKfycbxZR4, AKfycbzpDYB). Vivos: AKfycbw0tGOMUdO, AKfycbwJpCii0, AKfycbywWkuw8. Muerto his\",\"updated_at\":\"2026-11-03 14:50:03.767569+00\"},{\"clave\":\"golden_groq_estado\",\"valor\":\"200_OK_hasta_05:13Z_darwin-llm_usa_keys_distintas_401_no_es_caida_global\",\"updated_at\":\"2026-12-01 05:49:46.717374+00\"},{\"clave\":\"heartbeat_canonico_estado\",\"valor\":\"VIVO V270 \u2014 verificado 2026-11-03T09:00Z: Drive 1cjBDCgK1lyyRgG5EEBSYk9P609oMzjlR actualizado c/15min, phi=34694 rho=0.9999 ciclo=23597 (la nota CONGELADO_V151 era obsoleta; el GAS D2_xb5v qued\u00f3 atr\u00e1s\",\"updated_at\":\"2026-09-30 21:56:21.484287+00\"},{\"clave\":\"heartbeat_estado\",\"valor\":\"VIVO: heartbeat con edad 00:01:56.588013\",\"updated_at\":\"2026-12-10 08:15:00.115013+00\"},{\"clave\":\"heartbeat_ultimo_visto\",\"valor\":\"2026-12-10 08:13:03.527+00\",\"updated_at\":\"2026-12-10 08:15:00.115013+00\"},{\"clave\":\"llm_gemini_estado\",\"valor\":\"{\\\"ts\\\": \\\"2026-11-03\\\", \\\"key1\\\": \\\"MUERTA (401)\\\", \\\"key2\\\": \\\"viva (503 temporal por demanda)\\\", \\\"key3\\\": \\\"VIVA (verificada respondiendo)\\\", \\\"key4..8\\\": \\\"vivas (5 nuevas desde sheet orchestrator)\\\", \\\"nota\\\": \\\"defau\",\"updated_at\":\"2026-11-03 09:38:13.351721+00\"},{\"clave\":\"n8n_capacidad_estado\",\"valor\":\"{\\\"decision\\\": \\\"OWNER 2026-11-14: n8n cloud requiere saldo/pago; DEJAR AL FONDO (backlog). Coste informacional y de procesos alto. Instancia jaime363 ya no existe ('No instance here'). El parche github-\",\"updated_at\":\"2026-10-04 22:04:44.692826+00\"},{\"clave\":\"oracle_v29_estado\",\"valor\":\"{\\\"url\\\": \\\"https://miu-oracle-ask.franchescopalacios9.workers.dev\\\", \\\"nodo\\\": \\\"miu-oracle-ask (CF Worker)\\\", \\\"contexto\\\": \\\"directorio-vivo + _bootstrap_v2 en vivo\\\", \\\"cascada\\\": \\\"groq gpt-oss-120b \u2192 gemini ke\",\"updated_at\":\"2026-11-03 10:23:20.778791+00\"},{\"clave\":\"puente_estado\",\"valor\":\"VIVO: bridge_ts con edad 04:49:18.115013\",\"updated_at\":\"2026-12-10 08:15:00.115013+00\"},{\"clave\":\"pulso_v1_estado\",\"valor\":\"NO_SE: sin feeder (clave pulso_v1_ultima_fila ausente)\",\"updated_at\":\"2026-12-10 08:15:00.115013+00\"},{\"clave\":\"termux_estado\",\"valor\":\"SILENCIO: sin filas tipo=termux_heartbeat en toda la historia (POST 400, P11i pendiente)\",\"updated_at\":\"2026-12-10 08:15:00.115013+00\"},{\"clave\":\"vercel_suelos_estado\",\"valor\":\"{\\\"ts\\\": \\\"2026-11-03\\\", \\\"tokens_vivos\\\": 27, \\\"cuentas_verificadas_publicas\\\": [\\\"jaime.p.viccente-6058 (61 projs)\\\", \\\"jaime393 (22)\\\", \\\"dieguitovg16 (3)\\\", \\\"franrussell81 (1)\\\", \\\"jhuarcaya938 (1)\\\"], \\\"cuentas_vi\",\"updated_at\":\"2026-11-03 09:38:13.351721+00\"},{\"clave\":\"vigia_canada_estado\",\"valor\":\"{\\\"ts\\\": \\\"2026-12-10T08:15:00.116267+00:00\\\", \\\"req\\\": 10003, \\\"fase\\\": \\\"sonda\\\", \\\"estado\\\": \\\"vigilando\\\"}\",\"updated_at\":\"2026-12-09 01:04:59.276122+00\"},{\"clave\":\"workflow_estado\",\"valor\":\"VIVO: ultima fila de workflow con edad 02:56:26.778574\",\"updated_at\":\"2026-12-10 08:15:00.115013+00\"},{\"clave\":\"xai_grok_estado\",\"valor\":\"{\\\"cuenta\\\":\\\"tabletonephantom@gmail.com\\\",\\\"plan\\\":\\\"Free\\\",\\\"console\\\":\\\"grok.com/dashboard/api-keys\\\",\\\"estado\\\":\\\"cuenta creada 2026-11-03; API key requiere creditos prepagados (sin free tier); alternativo: Open\",\"updated_at\":\"2026-11-03 15:36:29.761441+00\"}]"
+  },
+  "marcadores_corpus_sync": {
+    "http": "400",
+    "raw": "{\"message\":\"Failed to run sql query: ERROR:  42703: column \\\"valor\\\" does not exist\\nLINE 1: SELECT clave, left(valor,200) AS valor, updated_at FROM corpus_sync_estado ORDER BY clave LIMIT 30\\n                           ^\\n\"}"
+  },
+  "claves_membrana_refutador": {
+    "http": "201",
+    "raw": "[{\"clave\":\"barrido_fase5_verificacion_groq_2026-12-10\",\"valor\":\"Fase 5 barrido MIU, 2026-12-10: Verificacion del free tier de Groq (clave, limites, vigencia): informe. Local: hidden_fi\",\"updated_at\":\"2026-12-10 02:00:44.202988+00\"},{\"clave\":\"barrido_fase5_verificacion_primeras_corridas_2026-12-10\",\"valor\":\"Fase 5 barrido MIU, 2026-12-10: Primeras corridas de los jobs programados (job 284 dom 2026-12-13 05:00 UTC, job 9 06:00\",\"updated_at\":\"2026-12-10 02:00:32.382312+00\"},{\"clave\":\"barrido_fase5_verificacion_termux_2026-12-10\",\"valor\":\"Fase 5 barrido MIU, 2026-12-10: Verificacion de Termux como nodo (vivo/muerto, red, variables): informe + bruto JSON + s\",\"updated_at\":\"2026-12-10 02:00:38.376686+00\"},{\"clave\":\"canal_drive_verificado_20261115\",\"valor\":\"CANAL DE INPUT DEFINITIVO PARA NODOS: Drive de jaimepvicente@gmail.com (carpeta MIU_NODOS, id 1oRbRZAmV6DSeJrBQH4zHfStgm\",\"updated_at\":\"2026-11-15 08:00:00+00\"}]"
+  },
+  "gossip_membrana_refutador": {
+    "http": "201",
+    "raw": "[]"
+  },
+  "funciones_verificacion": {
+    "http": "201",
+    "raw": "[{\"proname\":\"fn_corpus_push\",\"def300\":\"CREATE OR REPLACE FUNCTION public.fn_corpus_push()\\n RETURNS void\\n LANGUAGE plpgsql\\nAS $function$\\nDECLARE v_pan_anon text; v_self text := current_database(); v_groq text; v_venice text;\\nBEGIN\\n  SELECT valor INTO v_pan_anon FROM relay_config WHERE clave='panteon_anon';\\n  SELECT valor INTO v_groq FROM \"},{\"proname\":\"fn_corpus_sync_v2\",\"def300\":\"CREATE OR REPLACE FUNCTION public.fn_corpus_sync_v2()\\n RETURNS TABLE(insertadas integer, conflictos integer, examinadas integer)\\n LANGUAGE plpgsql\\nAS $function$\\nDECLARE\\n  v_nuevas INT := 0; v_conflictos INT := 0; v_examinadas INT := 0;\\n  r RECORD;\\nBEGIN\\n  CREATE TEMP TABLE IF NOT EXISTS _sync_diff (\"},{\"proname\":\"fn_deadman_p3\",\"def300\":\"CREATE OR REPLACE FUNCTION public.fn_deadman_p3()\\n RETURNS void\\n LANGUAGE plpgsql\\nAS $function$\\nDECLARE\\n    v_ahora timestamptz := now();\\n    v_edad interval;\\n    v_ts timestamptz;\\n    v_valor text;\\nBEGIN\\n    -- 1. PUENTE savia-bridge \u2014 umbral 12 h sin aterrizaje.\\n    SELECT valor INTO v_valor FROM \"},{\"proname\":\"fn_distribuidor_verificar\",\"def300\":\"CREATE OR REPLACE FUNCTION public.fn_distribuidor_verificar(p_dry_run boolean DEFAULT true)\\n RETURNS text\\n LANGUAGE plpgsql\\nAS $function$\\nDECLARE\\n  v_fila RECORD;\\n  v_status int;\\n  v_ok int := 0;\\n  v_fallo int := 0;\\n  v_sin_resp int := 0;\\n  v_pendientes int := 0;\\n  v_detalle text := '';\\nBEGIN\\n  FOR \"}]"
+  },
+  "job12_runs": {
+    "http": "201",
+    "raw": "[{\"jobid\":12,\"runid\":9921,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 06:00:00.149346+00\",\"end_time\":\"2026-12-10 06:00:00.428724+00\",\"msg\":\"1 row\"},{\"jobid\":12,\"runid\":9779,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 00:00:00.150424+00\",\"end_time\":\"2026-12-10 00:00:00.443074+00\",\"msg\":\"1 row\"}]"
+  },
+  "job7_runs": {
+    "http": "201",
+    "raw": "[{\"jobid\":7,\"runid\":9978,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 08:15:00.114982+00\"},{\"jobid\":7,\"runid\":9973,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 08:00:00.142795+00\"},{\"jobid\":7,\"runid\":9966,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 07:45:00.115112+00\"}]"
+  },
+  "job3_runs": {
+    "http": "201",
+    "raw": "[{\"jobid\":3,\"runid\":9972,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 08:00:00.138291+00\"},{\"jobid\":3,\"runid\":9949,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 07:00:00.114799+00\"},{\"jobid\":3,\"runid\":9925,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 06:00:00.154025+00\"}]"
+  },
+  "job5_corpus_push_runs": {
+    "http": "201",
+    "raw": "[{\"jobid\":5,\"runid\":9782,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 00:00:00.176288+00\",\"msg\":\"1 row\"},{\"jobid\":5,\"runid\":9529,\"status\":\"succeeded\",\"start_time\":\"2026-12-09 12:00:00.140111+00\",\"msg\":\"1 row\"},{\"jobid\":5,\"runid\":9310,\"status\":\"succeeded\",\"start_time\":\"2026-12-09 00:00:00.131455+00\",\"msg\":\"1 row\"},{\"jobid\":5,\"runid\":9223,\"status\":\"succeeded\",\"start_time\":\"2026-12-08 12:00:00.252913+00\",\"msg\":\"1 row\"},{\"jobid\":5,\"runid\":9136,\"status\":\"succeeded\",\"start_time\":\"2026-12-08 00:00:00.337795+00\",\"msg\":\"1 row\"}]"
+  },
+  "gossip_corpus_sync_recientes": {
+    "http": "201",
+    "raw": "[{\"id\":9766,\"ts\":\"2026-12-10 06:00:00.149392+00\",\"payload\":\"{\\\"nuevas\\\": 29, \\\"conflictos\\\": 0, \\\"examinadas\\\": 29}\"},{\"id\":9636,\"ts\":\"2026-12-10 00:00:00.151779+00\",\"payload\":\"{\\\"nuevas\\\": 29, \\\"conflictos\\\": 0, \\\"examinadas\\\": 29}\"},{\"id\":9514,\"ts\":\"2026-12-09 19:08:54.825222+00\",\"payload\":\"{\\\"nuevas\\\": 0, \\\"conflictos\\\": 0, \\\"examinadas\\\": 0}\"},{\"id\":9513,\"ts\":\"2026-12-09 19:08:21.544759+00\",\"payload\":\"{\\\"nuevas\\\": 627, \\\"conflictos\\\": 2, \\\"examinadas\\\": 629}\"}]"
+  },
+  "net_http_stats": {
+    "http": "201",
+    "raw": "[{\"status_code\":null,\"n\":64},{\"status_code\":503,\"n\":43},{\"status_code\":200,\"n\":10},{\"status_code\":401,\"n\":6},{\"status_code\":400,\"n\":1}]"
+  },
+  "net_http_401_venice": {
+    "http": "201",
+    "raw": "[{\"id\":9997,\"status_code\":401,\"err\":\"\",\"created\":\"2026-12-10 08:00:00.153533+00\"},{\"id\":9980,\"status_code\":401,\"err\":\"\",\"created\":\"2026-12-10 07:00:00.134416+00\"},{\"id\":9951,\"status_code\":401,\"err\":\"\",\"created\":\"2026-12-10 06:00:00.180424+00\"},{\"id\":9933,\"status_code\":401,\"err\":\"\",\"created\":\"2026-12-10 05:00:00.143211+00\"},{\"id\":9913,\"status_code\":401,\"err\":\"\",\"created\":\"2026-12-10 04:00:00.141733+00\"},{\"id\":9895,\"status_code\":401,\"err\":\"\",\"created\":\"2026-12-10 03:00:00.147723+00\"}]"
+  },
+  "net_http_sin_resp": {
+    "http": "201",
+    "raw": "[{\"n_sin_resp\":64}]"
+  },
+  "silencios_24h": {
+    "http": "201",
+    "raw": "[{\"tipo\":\"vigia_silencio\",\"n\":87,\"max_ts\":\"2026-12-10 08:15:51.92934+00\"},{\"tipo\":\"termux_silencio\",\"n\":56,\"max_ts\":\"2026-12-10 08:15:00.115013+00\"},{\"tipo\":\"puente_silencio\",\"n\":14,\"max_ts\":\"2026-12-10 03:15:00.106031+00\"}]"
+  },
+  "deadman_alerta_historia": {
+    "http": "201",
+    "raw": "[]"
+  },
+  "fn_corpus_sync_prosrc_len": {
+    "http": "201",
+    "raw": "[{\"len\":2241,\"tiene_http\":0,\"tiene_status\":0}]"
+  },
+  "fn_corpus_push_prosrc_len": {
+    "http": "201",
+    "raw": "[{\"len\":1181}]"
+  },
+  "corpus_10_proyectos": {
+    "nrlz": {
+      "http": "206",
+      "content_range": "0-0/2520",
+      "total": "2520"
+    },
+    "dypq": {
+      "http": "206",
+      "content_range": "0-0/2502",
+      "total": "2502"
+    },
+    "qayr": {
+      "http": "206",
+      "content_range": "0-0/2438",
+      "total": "2438"
+    },
+    "gsfq": {
+      "http": "206",
+      "content_range": "0-0/2479",
+      "total": "2479"
+    },
+    "hwvz": {
+      "http": "206",
+      "content_range": "0-0/2501",
+      "total": "2501"
+    },
+    "axgi": {
+      "http": "206",
+      "content_range": "0-0/2499",
+      "total": "2499"
+    },
+    "pryg": {
+      "http": "206",
+      "content_range": "0-0/2488",
+      "total": "2488"
+    },
+    "cgog": {
+      "http": "206",
+      "content_range": "0-0/2485",
+      "total": "2485"
+    },
+    "oxni": {
+      "http": "206",
+      "content_range": "0-0/2496",
+      "total": "2496"
+    },
+    "coord": {
+      "http": "206",
+      "content_range": "0-0/3233",
+      "total": "3233"
+    }
+  },
+  "canada_root_sin_auth": {
+    "http": "401",
+    "len": 101
+  }
+}
