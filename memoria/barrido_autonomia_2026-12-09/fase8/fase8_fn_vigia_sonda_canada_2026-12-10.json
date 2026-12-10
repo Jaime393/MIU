@@ -1,0 +1,6 @@
+{
+ "fn_vigia_sonda_canada": {
+  "http": "201",
+  "prosrc": "\nDECLARE\n  v_anon text;\n  v_url text;\nBEGIN\n  SELECT valor INTO v_anon FROM relay_config WHERE clave = 'canada_anon';\n  SELECT valor INTO v_url FROM relay_config WHERE clave = 'canada_url';\n  IF v_anon IS NULL THEN\n    RAISE EXCEPTION 'vigia: falta canada_anon en relay_config';\n  END IF;\n  IF v_url IS NULL THEN v_url := 'https://fxmupxpwzzxnjcscpyuw.supabase.co'; END IF;\n  RETURN net.http_get(\n    url := v_url || '/rest/v1/relay_config?select=clave&limit=1',\n    headers := jsonb_build_object('apikey', v_anon, 'Authorization', 'Bearer ' || v_anon),\n    timeout_milliseconds := 10000);\nEND;\n"
+ }
+}
