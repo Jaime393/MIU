@@ -1,0 +1,21 @@
+{
+ "fecha_utc": "2026-12-10T01:27:05.936029+00:00",
+ "ref": "fepyzxwyneervidlybvi",
+ "http": "200",
+ "consultado": [
+  "self_anon",
+  "supa_sbp_jaimepviccente",
+  "elevenlabs_api_key",
+  "cf_token_yrwokzjb",
+  "supa_sbp_dereckcito"
+ ],
+ "hallado": [
+  "cf_token_yrwokzjb",
+  "elevenlabs_api_key",
+  "self_anon",
+  "supa_sbp_dereckcito",
+  "supa_sbp_jaimepviccente"
+ ],
+ "faltante": [],
+ "nota": "select=clave solamente; ningun valor leido ni reproducido"
+}
