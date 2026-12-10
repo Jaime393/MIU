@@ -1,0 +1,79 @@
+{
+  "fecha_utc": "2026-12-10T16:01:33Z",
+  "modo": "apply",
+  "relay_config_total_antes": 1353,
+  "relay_config_total_despues": 1358,
+  "publicados": 5,
+  "resultados": [
+    {
+      "clave": "barrido_fase7_replica_2026-12-10",
+      "accion": "redundante_mismo_valor",
+      "existente_len": 411,
+      "existente_sha12": "b9eef40ca6cf",
+      "existente_updated_at": "2026-12-10T15:59:03.24341+00:00"
+    },
+    {
+      "clave": "barrido_fase7_venice_2026-12-10",
+      "accion": "redundante_mismo_valor",
+      "existente_len": 375,
+      "existente_sha12": "7f43ff553562",
+      "existente_updated_at": "2026-12-10T15:59:05.756324+00:00"
+    },
+    {
+      "clave": "barrido_fase7_borradores_2026-12-10",
+      "accion": "redundante_mismo_valor",
+      "existente_len": 366,
+      "existente_sha12": "b386daca0e92",
+      "existente_updated_at": "2026-12-10T15:59:10.780255+00:00"
+    },
+    {
+      "clave": "barrido_fase7_canada_2026-12-10",
+      "accion": "redundante_mismo_valor",
+      "existente_len": 374,
+      "existente_sha12": "86072b708ea0",
+      "existente_updated_at": "2026-12-10T15:59:13.126532+00:00"
+    },
+    {
+      "clave": "barrido_fase7_vigilancia_2026-12-10",
+      "accion": "redundante_mismo_valor",
+      "existente_len": 389,
+      "existente_sha12": "c38888b89f87",
+      "existente_updated_at": "2026-12-10T15:59:25.615176+00:00"
+    },
+    {
+      "clave": "barrido_fase7_cierre_fase6_2026-12-10",
+      "accion": "publicar",
+      "http_post": 201,
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T16:01:07.478907+00:00"
+    },
+    {
+      "clave": "barrido_fase7_consistencia_2026-12-10",
+      "accion": "publicar",
+      "http_post": 201,
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T16:01:15.458796+00:00"
+    },
+    {
+      "clave": "barrido_fase7_l7_2026-12-10",
+      "accion": "publicar",
+      "http_post": 201,
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T16:01:17.463825+00:00"
+    },
+    {
+      "clave": "barrido_fase7_persistencia_2026-12-10",
+      "accion": "publicar",
+      "http_post": 201,
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T16:01:25.15822+00:00"
+    },
+    {
+      "clave": "barrido_fase7_2026-12-10",
+      "accion": "publicar",
+      "http_post": 201,
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T16:01:27.297343+00:00"
+    }
+  ]
+}
