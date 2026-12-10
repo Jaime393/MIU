@@ -1,0 +1,96 @@
+{
+  "fecha_utc": "2026-12-10T19:26:53Z",
+  "relay_config_total": 1259,
+  "claves_ok": 11,
+  "claves_totales": 11,
+  "resultados": [
+    {
+      "clave": "barrido_fase8_job12_2026-12-10",
+      "estado": "OK",
+      "valor_len": 303,
+      "valor_sha256_12": "a80cd05df1a8",
+      "esperado_sha256_12": "a80cd05df1a8",
+      "updated_at": "2026-12-10T19:24:58.520711+00:00"
+    },
+    {
+      "clave": "barrido_fase8_job10_2026-12-10",
+      "estado": "OK",
+      "valor_len": 264,
+      "valor_sha256_12": "4e5610ae0edc",
+      "esperado_sha256_12": "4e5610ae0edc",
+      "updated_at": "2026-12-10T19:25:00.263799+00:00"
+    },
+    {
+      "clave": "barrido_fase8_sonda_canada_2026-12-10",
+      "estado": "OK",
+      "valor_len": 297,
+      "valor_sha256_12": "35352b32c04b",
+      "esperado_sha256_12": "35352b32c04b",
+      "updated_at": "2026-12-10T19:25:07.022618+00:00"
+    },
+    {
+      "clave": "barrido_fase8_rediag_canada_2026-12-10",
+      "estado": "OK",
+      "valor_len": 280,
+      "valor_sha256_12": "8f1a26061d94",
+      "esperado_sha256_12": "8f1a26061d94",
+      "updated_at": "2026-12-10T19:25:14.125255+00:00"
+    },
+    {
+      "clave": "barrido_fase8_ciclo_llm_2026-12-10",
+      "estado": "OK",
+      "valor_len": 313,
+      "valor_sha256_12": "0890c95259e4",
+      "esperado_sha256_12": "0890c95259e4",
+      "updated_at": "2026-12-10T19:25:21.313599+00:00"
+    },
+    {
+      "clave": "barrido_fase8_vigilancia_2026-12-10",
+      "estado": "OK",
+      "valor_len": 217,
+      "valor_sha256_12": "1fd78e67607d",
+      "esperado_sha256_12": "1fd78e67607d",
+      "updated_at": "2026-12-10T19:25:29.413368+00:00"
+    },
+    {
+      "clave": "barrido_fase8_prep_a12_2026-12-10",
+      "estado": "OK",
+      "valor_len": 218,
+      "valor_sha256_12": "d13c94712361",
+      "esperado_sha256_12": "d13c94712361",
+      "updated_at": "2026-12-10T19:25:37.131133+00:00"
+    },
+    {
+      "clave": "barrido_fase8_prep_jobs_2026-12-10",
+      "estado": "OK",
+      "valor_len": 221,
+      "valor_sha256_12": "51f510655e4e",
+      "esperado_sha256_12": "51f510655e4e",
+      "updated_at": "2026-12-10T19:25:44.068563+00:00"
+    },
+    {
+      "clave": "barrido_fase8_relay_2026-12-10",
+      "estado": "OK",
+      "valor_len": 226,
+      "valor_sha256_12": "b4875e9ad185",
+      "esperado_sha256_12": "b4875e9ad185",
+      "updated_at": "2026-12-10T19:26:02.433582+00:00"
+    },
+    {
+      "clave": "barrido_fase8_verif_jobs_2026-12-10",
+      "estado": "OK",
+      "valor_len": 220,
+      "valor_sha256_12": "6edcd4b23ebe",
+      "esperado_sha256_12": "6edcd4b23ebe",
+      "updated_at": "2026-12-10T19:26:14.750402+00:00"
+    },
+    {
+      "clave": "barrido_fase8_2026-12-10",
+      "estado": "OK",
+      "valor_len": 484,
+      "valor_sha256_12": "3999da681bf4",
+      "esperado_sha256_12": "3999da681bf4",
+      "updated_at": "2026-12-10T19:26:21.752223+00:00"
+    }
+  ]
+}
