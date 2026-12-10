@@ -1,0 +1,98 @@
+{
+  "documento": "Payloads Coord fase 8 — PREPARACION, no aplicado",
+  "fecha_preparacion_utc": "2026-12-10T19:30:00Z",
+  "proyecto": "coord",
+  "ref": "fepyzxwyneervidlybvi",
+  "tabla": "relay_config",
+  "reglas": [
+    "Solo PUNTEROS (rutas de archivo, nombres cortos, conteos, fechas). Ningun valor es ni parece una clave/token/JWT: verificado uno por uno (sin fragmento eyJ; sin racha alfanumerica >=40 caracteres sin espacios en el valor).",
+    "Leer antes de escribir: cada fila se consulta antes de publicar. Si existe con el mismo valor (mismo sha256) no se toca. Si existe con valor distinto, se publica bajo sufijo _cierre_20261210 (y _cierre2_20261210 si ese tambien existe distinto). Nunca reemplazar, nunca revocar.",
+    "Publicar solo con la palabra de Jardinero (skill miu_api_direct seccion 3: POST solo con orden explicita suya; la orden de esta tanda es el encargo de persistencia de fase 8, 2026-12-10 12:47 -05).",
+    "Cero pago, cero Pro, cero soporte, cero rotacion de claves. Solo aditivo."
+  ],
+  "resumen": {
+    "filas_totales": 11,
+    "listas_para_publicar": 11,
+    "lote_contenido_archivos": 42,
+    "lote_contenido_bytes": 348784
+  },
+  "filas": [
+    {
+      "clave": "barrido_fase8_job12_2026-12-10",
+      "valor": "Fase 8 barrido MIU, 2026-12-10: Job 12: baseline, basal y funcion (3 scripts + 3 brutos) + reverificacion JSON + verif 1800 (script y bruto). 9 archivos, 36.283 B en total. Local: hidden_files/fase8/. Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase8/.",
+      "valor_len": 303,
+      "valor_sha256_12": "a80cd05df1a8",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase8_job10_2026-12-10",
+      "valor": "Fase 8 barrido MIU, 2026-12-10: Job 10: verif 4a corrida (script y bruto) + correccion (script y bruto JSON de 27.478 B). 4 archivos. Local: hidden_files/fase8/. Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase8/.",
+      "valor_len": 264,
+      "valor_sha256_12": "4e5610ae0edc",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase8_sonda_canada_2026-12-10",
+      "valor": "Fase 8 barrido MIU, 2026-12-10: Sonda Canada vigia (script y bruto de 18.617 B) + fn vigia JSON + 3 complementos JSON + lote 1830 (script, bruto y verif). 9 archivos. Local: hidden_files/fase8/. Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase8/.",
+      "valor_len": 297,
+      "valor_sha256_12": "35352b32c04b",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase8_rediag_canada_2026-12-10",
+      "valor": "Fase 8 barrido MIU, 2026-12-10: Re-diagnostico Canada: script sonda + 2 brutos sonda + informe viva (19.507 B) + relay probe JSON (44 B). 5 archivos. Local: hidden_files/fase8/. Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase8/.",
+      "valor_len": 280,
+      "valor_sha256_12": "8f1a26061d94",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase8_ciclo_llm_2026-12-10",
+      "valor": "Fase 8 barrido MIU, 2026-12-10: Reparacion ciclo LLM vias SQL (29.524 B) + 7 SQL: fallback, rollback, via1 Venice, via2 Groq, via2 pgnet, via2b estados, via3 preferencia. 8 archivos. Local: hidden_files/fase8/. Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase8/.",
+      "valor_len": 313,
+      "valor_sha256_12": "0890c95259e4",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase8_vigilancia_2026-12-10",
+      "valor": "Fase 8 barrido MIU, 2026-12-10: Vigilancia job 10 y job 12 Groq (22.259 B): 1 informe. Local: hidden_files/fase8/. Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase8/.",
+      "valor_len": 217,
+      "valor_sha256_12": "1fd78e67607d",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase8_prep_a12_2026-12-10",
+      "valor": "Fase 8 barrido MIU, 2026-12-10: Preparacion A12 C5 duplicados D2 (38.484 B): 1 informe. Local: hidden_files/fase8/. Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase8/.",
+      "valor_len": 218,
+      "valor_sha256_12": "d13c94712361",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase8_prep_jobs_2026-12-10",
+      "valor": "Fase 8 barrido MIU, 2026-12-10: Preparacion jobs 9 y 11 (script y bruto JSON). 2 archivos. Local: hidden_files/fase8/. Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase8/.",
+      "valor_len": 221,
+      "valor_sha256_12": "51f510655e4e",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase8_relay_2026-12-10",
+      "valor": "Fase 8 barrido MIU, 2026-12-10: Relay diff Coord (script y bruto JSON de 11.542 B). 2 archivos. Local: hidden_files/fase8/. Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase8/.",
+      "valor_len": 226,
+      "valor_sha256_12": "b4875e9ad185",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase8_verif_jobs_2026-12-10",
+      "valor": "Fase 8 barrido MIU, 2026-12-10: Verificacion jobs 264 y 231 (script, 8.333 B). 1 archivo. Local: hidden_files/fase8/. Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase8/.",
+      "valor_len": 220,
+      "valor_sha256_12": "6edcd4b23ebe",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase8_2026-12-10",
+      "valor": "Fase 8 barrido MIU, 2026-12-10: Cierre: persistencia de los 42 archivos de fase 8 (348.784 B: job 12, job 10, sonda Canada, re-diagnostico Canada, ciclo LLM, vigilancia, prep A12, prep jobs, relay diff, verif jobs). Local: hidden_files/fase8/. Drive L7 raiz MIU_PERSISTENCIA_L7 + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase8/. Punteros: barrido_fase8_*_2026-12-10. Excluidos del lote: lista_decisiones_fase8.md y el informe de ejecucion (los publica el coordinador).",
+      "valor_len": 484,
+      "valor_sha256_12": "3999da681bf4",
+      "estado": "listo"
+    }
+  ]
+}
