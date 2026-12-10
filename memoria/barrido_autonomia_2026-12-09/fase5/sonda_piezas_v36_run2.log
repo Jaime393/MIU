@@ -1,0 +1,20 @@
+{
+  "inicio": "2026-12-10T01:16:51Z",
+  "fin": "2026-12-10T01:21:02Z",
+  "relay_total": 1126,
+  "candidatos": {
+    "distintos": 58,
+    "por_clase": {
+      "cfut_": 42,
+      "otro_len_52": 13,
+      "cf_to_corto": 2,
+      "otro_len_53": 1
+    }
+  },
+  "resumen_cf": {
+    "vivos": 38,
+    "muertos_401": 18,
+    "formato_400": 2,
+    "otros": 0
+  }
+}
