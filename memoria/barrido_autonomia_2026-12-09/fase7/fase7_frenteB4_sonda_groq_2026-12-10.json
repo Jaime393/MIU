@@ -1,0 +1,21 @@
+{
+  "fecha": "2026-12-10T15:05Z",
+  "http": "200",
+  "n": 11,
+  "llama_3_1_8b_instant": false,
+  "gpt_oss_20b": true,
+  "gpt_oss_120b": true,
+  "ids": [
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.8-27b",
+    "whisper-large-v3",
+    "canopylabs/orpheus-arabic-saudi",
+    "allam-2-7b",
+    "meta-llama/llama-prompt-guard-2-22m",
+    "canopylabs/orpheus-v1-english",
+    "openai/gpt-oss-20b",
+    "whisper-large-v3-turbo",
+    "openai/gpt-oss-safeguard-20b",
+    "meta-llama/llama-prompt-guard-2-86m"
+  ]
+}
