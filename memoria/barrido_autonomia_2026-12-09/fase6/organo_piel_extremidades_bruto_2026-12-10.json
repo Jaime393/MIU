@@ -1,0 +1,848 @@
+{
+  "fecha_utc": "2026-12-10T07:54:46.016790+00:00",
+  "ref": "fepyzxwyneervidlybvi",
+  "sondas": {
+    "termux_heartbeat_total": {
+      "http": "200",
+      "n": 0
+    },
+    "origen_termux_total": {
+      "http": "200",
+      "n": 0
+    },
+    "tipo_termux_total": {
+      "http": "206",
+      "n": 54
+    },
+    "termux_silencio_total": {
+      "http": "206",
+      "n": 54
+    },
+    "termux_silencio_ultimas12": {
+      "http": "200",
+      "rows": [
+        {
+          "id": 9796,
+          "ts": "2026-12-10T07:45:00.115145+00:00",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9792,
+          "ts": "2026-12-10T07:30:00.101659+00:00",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9787,
+          "ts": "2026-12-10T07:15:00.113038+00:00",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9783,
+          "ts": "2026-12-10T07:00:00.123899+00:00",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9778,
+          "ts": "2026-12-10T06:45:00.219731+00:00",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9774,
+          "ts": "2026-12-10T06:30:00.149774+00:00",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9770,
+          "ts": "2026-12-10T06:15:00.116846+00:00",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9765,
+          "ts": "2026-12-10T06:00:00.146495+00:00",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9761,
+          "ts": "2026-12-10T05:45:00.113011+00:00",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9756,
+          "ts": "2026-12-10T05:30:00.103206+00:00",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9745,
+          "ts": "2026-12-10T05:15:00.159736+00:00",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9741,
+          "ts": "2026-12-10T05:00:00.128392+00:00",
+          "origen": "deadman-p3"
+        }
+      ]
+    },
+    "termux_silencio_gaps_min": [
+      15.000224766666665,
+      14.999810349999999,
+      14.999818983333334,
+      14.998402800000001,
+      15.00116595,
+      15.000548799999999,
+      14.99950585,
+      15.000558066666667,
+      15.000163416666668,
+      14.999057833333334,
+      15.0005224
+    ],
+    "gossip_total": {
+      "http": "206",
+      "n": 6256
+    },
+    "gossip_ultimas5": {
+      "http": "200",
+      "rows": [
+        {
+          "id": 9798,
+          "ts": "2026-12-10T07:45:53.394816+00:00",
+          "tipo": "vigia_silencio",
+          "origen": "miu-vigia-silencio"
+        },
+        {
+          "id": 9797,
+          "ts": "2026-12-10T07:45:47.804+00:00",
+          "tipo": "oracle_v24",
+          "origen": null
+        },
+        {
+          "id": 9796,
+          "ts": "2026-12-10T07:45:00.115145+00:00",
+          "tipo": "termux_silencio",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9795,
+          "ts": "2026-12-10T07:42:24.452+00:00",
+          "tipo": "heartbeat",
+          "origen": null
+        },
+        {
+          "id": 9794,
+          "ts": "2026-12-10T07:31:57.64+00:00",
+          "tipo": "oracle_v24",
+          "origen": null
+        }
+      ]
+    },
+    "ultimas24h": {
+      "http": "200",
+      "n_leidas": 461,
+      "tipos": {
+        "vigia_silencio": 87,
+        "oracle_v24": 115,
+        "termux_silencio": 54,
+        "heartbeat": 94,
+        "bcrp": 12,
+        "corpus_sync_v2": 4,
+        "latido": 10,
+        "ejecutor-tareas": 2,
+        "pulso": 9,
+        "savia_bridge": 2,
+        "oracle_cableado": 2,
+        "puente_silencio": 14,
+        "observabilidad_estado": 1,
+        "observabilidad": 2,
+        "github-bridge": 3,
+        "navegador_resultado": 43,
+        "tg_webhook_audit": 1,
+        "bot_audit": 1,
+        "beacons-v221": 1,
+        "resondeo_excluidos": 1,
+        "medicion_semanal": 2,
+        "metricas_eficiencia": 1
+      },
+      "origenes": {
+        "miu-vigia-silencio": 87,
+        "null": 221,
+        "deadman-p3": 68,
+        "corpus_sync_v2": 4,
+        "pulso-v1": 10,
+        "gossip-anonimo": 19,
+        "github-action": 3,
+        "github-action-cablear": 2,
+        "navegador@cloudflare": 7,
+        "gh-tg-webhook-register": 1,
+        "navegador@github-actions": 36,
+        "fn_resondeo_excluidos": 1,
+        "pg_cron-medicion-semanal": 2
+      },
+      "ts_min": "2026-12-09T07:53:38.616+00:00",
+      "ts_max": "2026-12-10T07:45:53.394816+00:00"
+    },
+    "vigia_silencio_24h": {
+      "http": "206",
+      "n": 87,
+      "ultimas": [
+        {
+          "id": 9798,
+          "ts": "2026-12-10T07:45:53.394816+00:00",
+          "origen": "miu-vigia-silencio"
+        },
+        {
+          "id": 9793,
+          "ts": "2026-12-10T07:30:51.44867+00:00",
+          "origen": "miu-vigia-silencio"
+        },
+        {
+          "id": 9788,
+          "ts": "2026-12-10T07:15:51.757294+00:00",
+          "origen": "miu-vigia-silencio"
+        }
+      ]
+    },
+    "gossip-anonimo_24h": {
+      "http": "200",
+      "n": 0,
+      "ultimas": []
+    },
+    "puente_silencio_24h": {
+      "http": "206",
+      "n": 14,
+      "ultimas": [
+        {
+          "id": 9708,
+          "ts": "2026-12-10T03:15:00.106031+00:00",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9703,
+          "ts": "2026-12-10T03:00:00.1398+00:00",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9695,
+          "ts": "2026-12-10T02:45:00.114624+00:00",
+          "origen": "deadman-p3"
+        }
+      ]
+    },
+    "heartbeat_24h": {
+      "http": "206",
+      "n": 94,
+      "ultimas": [
+        {
+          "id": 9795,
+          "ts": "2026-12-10T07:42:24.452+00:00",
+          "origen": null
+        },
+        {
+          "id": 9790,
+          "ts": "2026-12-10T07:27:14.034+00:00",
+          "origen": null
+        },
+        {
+          "id": 9786,
+          "ts": "2026-12-10T07:13:32.304+00:00",
+          "origen": null
+        }
+      ]
+    },
+    "origen_navegador@cloudflare": {
+      "http": "206",
+      "n_total": 7,
+      "ultimas": [
+        {
+          "id": 9676,
+          "ts": "2026-12-10T01:51:20.327583+00:00",
+          "tipo": "navegador_resultado",
+          "origen": "navegador@cloudflare"
+        },
+        {
+          "id": 9670,
+          "ts": "2026-12-10T01:41:03.21411+00:00",
+          "tipo": "navegador_resultado",
+          "origen": "navegador@cloudflare"
+        },
+        {
+          "id": 9662,
+          "ts": "2026-12-10T01:20:40.924958+00:00",
+          "tipo": "navegador_resultado",
+          "origen": "navegador@cloudflare"
+        },
+        {
+          "id": 9622,
+          "ts": "2026-12-09T23:21:12.167786+00:00",
+          "tipo": "navegador_resultado",
+          "origen": "navegador@cloudflare"
+        },
+        {
+          "id": 9618,
+          "ts": "2026-12-09T23:10:46.074471+00:00",
+          "tipo": "navegador_resultado",
+          "origen": "navegador@cloudflare"
+        },
+        {
+          "id": 9616,
+          "ts": "2026-12-09T23:01:11.146994+00:00",
+          "tipo": "navegador_resultado",
+          "origen": "navegador@cloudflare"
+        },
+        {
+          "id": 9611,
+          "ts": "2026-12-09T22:51:11.13564+00:00",
+          "tipo": "navegador_resultado",
+          "origen": "navegador@cloudflare"
+        }
+      ]
+    },
+    "origen_navegador@github-actions": {
+      "http": "206",
+      "n_total": 45,
+      "ultimas": [
+        {
+          "id": 9598,
+          "ts": "2026-12-09T22:08:30.154968+00:00",
+          "tipo": "navegador_resultado",
+          "origen": "navegador@github-actions"
+        },
+        {
+          "id": 9594,
+          "ts": "2026-12-09T21:57:30.719105+00:00",
+          "tipo": "navegador_resultado",
+          "origen": "navegador@github-actions"
+        },
+        {
+          "id": 9591,
+          "ts": "2026-12-09T21:49:06.410296+00:00",
+          "tipo": "navegador_resultado",
+          "origen": "navegador@github-actions"
+        },
+        {
+          "id": 9590,
+          "ts": "2026-12-09T21:49:03.826519+00:00",
+          "tipo": "navegador_resultado",
+          "origen": "navegador@github-actions"
+        },
+        {
+          "id": 9587,
+          "ts": "2026-12-09T21:43:55.997601+00:00",
+          "tipo": "navegador_resultado",
+          "origen": "navegador@github-actions"
+        },
+        {
+          "id": 9584,
+          "ts": "2026-12-09T21:35:40.204269+00:00",
+          "tipo": "navegador_resultado",
+          "origen": "navegador@github-actions"
+        },
+        {
+          "id": 9583,
+          "ts": "2026-12-09T21:33:06.110887+00:00",
+          "tipo": "navegador_resultado",
+          "origen": "navegador@github-actions"
+        },
+        {
+          "id": 9582,
+          "ts": "2026-12-09T21:32:10.06674+00:00",
+          "tipo": "navegador_resultado",
+          "origen": "navegador@github-actions"
+        },
+        {
+          "id": 9569,
+          "ts": "2026-12-09T20:55:47.99865+00:00",
+          "tipo": "navegador_resultado",
+          "origen": "navegador@github-actions"
+        },
+        {
+          "id": 9568,
+          "ts": "2026-12-09T20:49:55.957212+00:00",
+          "tipo": "navegador_resultado",
+          "origen": "navegador@github-actions"
+        }
+      ]
+    },
+    "deadman_estado_claves": {
+      "http": "200",
+      "rows": [
+        {
+          "clave": "espejo_v152_estado",
+          "valor": "NO_SE: sin feeder (clave espejo_v152_modifiedtime ausente)",
+          "updated_at": "2026-12-10T07:45:00.115145+00:00"
+        },
+        {
+          "clave": "heartbeat_estado",
+          "valor": "VIVO: heartbeat con edad 00:02:35.663145",
+          "updated_at": "2026-12-10T07:45:00.115145+00:00"
+        },
+        {
+          "clave": "heartbeat_ultimo_visto",
+          "valor": "2026-12-10 07:42:24.452+00",
+          "updated_at": "2026-12-10T07:45:00.115145+00:00"
+        },
+        {
+          "clave": "puente_estado",
+          "valor": "VIVO: bridge_ts con edad 04:19:18.115145",
+          "updated_at": "2026-12-10T07:45:00.115145+00:00"
+        },
+        {
+          "clave": "pulso_v1_estado",
+          "valor": "NO_SE: sin feeder (clave pulso_v1_ultima_fila ausente)",
+          "updated_at": "2026-12-10T07:45:00.115145+00:00"
+        },
+        {
+          "clave": "termux_estado",
+          "valor": "SILENCIO: sin filas tipo=termux_heartbeat en toda la historia (POST 400, P11i pendiente)",
+          "updated_at": "2026-12-10T07:45:00.115145+00:00"
+        },
+        {
+          "clave": "workflow_estado",
+          "valor": "VIVO: ultima fila de workflow con edad 02:26:26.778706",
+          "updated_at": "2026-12-10T07:45:00.115145+00:00"
+        }
+      ]
+    },
+    "relay_total": {
+      "http": "206",
+      "n": 1144
+    },
+    "relay_desde_fase5": {
+      "http": "200",
+      "rows": [
+        {
+          "clave": "heartbeat_ultimo_visto",
+          "updated_at": "2026-12-10T07:45:00.115145+00:00"
+        },
+        {
+          "clave": "heartbeat_estado",
+          "updated_at": "2026-12-10T07:45:00.115145+00:00"
+        },
+        {
+          "clave": "termux_estado",
+          "updated_at": "2026-12-10T07:45:00.115145+00:00"
+        },
+        {
+          "clave": "puente_estado",
+          "updated_at": "2026-12-10T07:45:00.115145+00:00"
+        },
+        {
+          "clave": "pulso_v1_estado",
+          "updated_at": "2026-12-10T07:45:00.115145+00:00"
+        },
+        {
+          "clave": "workflow_estado",
+          "updated_at": "2026-12-10T07:45:00.115145+00:00"
+        },
+        {
+          "clave": "espejo_v152_estado",
+          "updated_at": "2026-12-10T07:45:00.115145+00:00"
+        },
+        {
+          "clave": "steel_api_key_jaimepvicente_20261209",
+          "updated_at": "2026-12-10T05:06:55.048242+00:00"
+        },
+        {
+          "clave": "brightdata_browserapi_jaimepvicente_20261209",
+          "updated_at": "2026-12-10T03:40:13.704048+00:00"
+        },
+        {
+          "clave": "barrido_fase5_2026-12-10_cierre_20261210",
+          "updated_at": "2026-12-10T02:12:43.719317+00:00"
+        },
+        {
+          "clave": "barrido_fase5_decisiones_2026-12-10",
+          "updated_at": "2026-12-10T02:12:25.274117+00:00"
+        },
+        {
+          "clave": "barrido_fase5_2026-12-10",
+          "updated_at": "2026-12-10T02:03:24.03945+00:00"
+        },
+        {
+          "clave": "barrido_fase5_persistencia_2026-12-10",
+          "updated_at": "2026-12-10T02:03:21.98077+00:00"
+        },
+        {
+          "clave": "barrido_fase5_coord_nombres_2026-12-10",
+          "updated_at": "2026-12-10T02:03:09.359662+00:00"
+        },
+        {
+          "clave": "barrido_fase5_lectura_vigia_2026-12-10",
+          "updated_at": "2026-12-10T02:03:03.535193+00:00"
+        },
+        {
+          "clave": "barrido_fase5_frente_ajeno_2026-12-10",
+          "updated_at": "2026-12-10T02:02:58.385927+00:00"
+        },
+        {
+          "clave": "barrido_fase5_paquete_yaml_2026-12-10",
+          "updated_at": "2026-12-10T02:02:52.778853+00:00"
+        },
+        {
+          "clave": "barrido_fase5_fallback_groq_2026-12-10",
+          "updated_at": "2026-12-10T02:02:50.538526+00:00"
+        },
+        {
+          "clave": "barrido_fase5_enganche_job6_2026-12-10",
+          "updated_at": "2026-12-10T02:02:44.581609+00:00"
+        },
+        {
+          "clave": "barrido_fase5_borradores_rotacion_2026-12-10",
+          "updated_at": "2026-12-10T02:02:35.912112+00:00"
+        },
+        {
+          "clave": "barrido_fase5_vigilante_2026-12-10",
+          "updated_at": "2026-12-10T02:02:33.672869+00:00"
+        },
+        {
+          "clave": "barrido_fase5_desbloqueo_replica_2026-12-10",
+          "updated_at": "2026-12-10T02:01:25.368276+00:00"
+        },
+        {
+          "clave": "barrido_fase5_verificacion_groq_2026-12-10",
+          "updated_at": "2026-12-10T02:00:44.202988+00:00"
+        },
+        {
+          "clave": "barrido_fase5_verificacion_termux_2026-12-10",
+          "updated_at": "2026-12-10T02:00:38.376686+00:00"
+        },
+        {
+          "clave": "barrido_fase5_verificacion_primeras_corridas_2026-12-10",
+          "updated_at": "2026-12-10T02:00:32.382312+00:00"
+        }
+      ]
+    },
+    "patrones": {
+      "motor": {
+        "http": "200",
+        "n": 0,
+        "nombres": []
+      },
+      "cloudflare": {
+        "http": "200",
+        "n": 1,
+        "nombres": [
+          [
+            "barrido_fase4_censo_supabase_cloudflare_2026-12-09",
+            "2026-12-09T23:13:00.905157+00:00"
+          ]
+        ]
+      },
+      "engine": {
+        "http": "200",
+        "n": 0,
+        "nombres": []
+      },
+      "frente_ajeno": {
+        "http": "200",
+        "n": 2,
+        "nombres": [
+          [
+            "barrido_fase5_frente_ajeno_2026-12-10",
+            "2026-12-10T02:02:58.385927+00:00"
+          ],
+          [
+            "barrido_fase4_frente_ajeno_2026-12-09",
+            "2026-12-09T23:13:14.644199+00:00"
+          ]
+        ]
+      },
+      "barrido_fase5": {
+        "http": "200",
+        "n": 16,
+        "nombres": [
+          [
+            "barrido_fase5_2026-12-10_cierre_20261210",
+            "2026-12-10T02:12:43.719317+00:00"
+          ],
+          [
+            "barrido_fase5_decisiones_2026-12-10",
+            "2026-12-10T02:12:25.274117+00:00"
+          ],
+          [
+            "barrido_fase5_2026-12-10",
+            "2026-12-10T02:03:24.03945+00:00"
+          ],
+          [
+            "barrido_fase5_persistencia_2026-12-10",
+            "2026-12-10T02:03:21.98077+00:00"
+          ],
+          [
+            "barrido_fase5_coord_nombres_2026-12-10",
+            "2026-12-10T02:03:09.359662+00:00"
+          ],
+          [
+            "barrido_fase5_lectura_vigia_2026-12-10",
+            "2026-12-10T02:03:03.535193+00:00"
+          ],
+          [
+            "barrido_fase5_frente_ajeno_2026-12-10",
+            "2026-12-10T02:02:58.385927+00:00"
+          ],
+          [
+            "barrido_fase5_paquete_yaml_2026-12-10",
+            "2026-12-10T02:02:52.778853+00:00"
+          ],
+          [
+            "barrido_fase5_fallback_groq_2026-12-10",
+            "2026-12-10T02:02:50.538526+00:00"
+          ],
+          [
+            "barrido_fase5_enganche_job6_2026-12-10",
+            "2026-12-10T02:02:44.581609+00:00"
+          ],
+          [
+            "barrido_fase5_borradores_rotacion_2026-12-10",
+            "2026-12-10T02:02:35.912112+00:00"
+          ],
+          [
+            "barrido_fase5_vigilante_2026-12-10",
+            "2026-12-10T02:02:33.672869+00:00"
+          ],
+          [
+            "barrido_fase5_desbloqueo_replica_2026-12-10",
+            "2026-12-10T02:01:25.368276+00:00"
+          ],
+          [
+            "barrido_fase5_verificacion_groq_2026-12-10",
+            "2026-12-10T02:00:44.202988+00:00"
+          ],
+          [
+            "barrido_fase5_verificacion_termux_2026-12-10",
+            "2026-12-10T02:00:38.376686+00:00"
+          ],
+          [
+            "barrido_fase5_verificacion_primeras_corridas_2026-12-10",
+            "2026-12-10T02:00:32.382312+00:00"
+          ]
+        ]
+      },
+      "barrido_fase6": {
+        "http": "200",
+        "n": 0,
+        "nombres": []
+      },
+      "cf_motor": {
+        "http": "200",
+        "n": 0,
+        "nombres": []
+      },
+      "motor_cloudflare": {
+        "http": "200",
+        "n": 0,
+        "nombres": []
+      },
+      "security": {
+        "http": "200",
+        "n": 0,
+        "nombres": []
+      },
+      "track": {
+        "http": "200",
+        "n": 0,
+        "nombres": []
+      },
+      "email": {
+        "http": "200",
+        "n": 0,
+        "nombres": []
+      },
+      "reapunt": {
+        "http": "200",
+        "n": 1,
+        "nombres": [
+          [
+            "frente_a_reapunte_scripts",
+            "2026-12-09T01:05:13.130123+00:00"
+          ]
+        ]
+      },
+      "worker": {
+        "http": "200",
+        "n": 3,
+        "nombres": [
+          [
+            "incidente_503f9506_workers_limit_20261114",
+            "2026-11-14T03:06:32.691099+00:00"
+          ],
+          [
+            "cf_workers_activos_sep30",
+            "2026-09-30T21:56:21.484287+00:00"
+          ],
+          [
+            "cf_workers_total_5ea",
+            "2026-09-30T21:56:21.484287+00:00"
+          ]
+        ]
+      },
+      "navegador": {
+        "http": "200",
+        "n": 1,
+        "nombres": [
+          [
+            "patron_cosecha_cfut_navegador",
+            "2026-11-14T03:19:01.503267+00:00"
+          ]
+        ]
+      }
+    },
+    "workers_http": {
+      "miu-vigilante jaimepvicente /salud": {
+        "url": "https://miu-vigilante.jaimepvicente.workers.dev/salud",
+        "http": "200",
+        "tiempo_s": "0.933559",
+        "cuerpo": "{\"ok\":true,\"nodo\":\"miu-vigilante\",\"version\":\"3.4\",\"ultima_vuelta\":null}"
+      },
+      "miu-vigilante miu-beacon-6915f743 /salud": {
+        "url": "https://miu-vigilante.miu-beacon-6915f743.workers.dev/salud",
+        "http": "200",
+        "tiempo_s": "2.436317",
+        "cuerpo": "{\"ok\":true,\"nodo\":\"miu-vigilante\",\"version\":\"3.4\",\"ultima_vuelta\":null}"
+      },
+      "miu-gossip jaimepvicente /salud (subdominio INFIERO)": {
+        "url": "https://miu-gossip.jaimepvicente.workers.dev/salud",
+        "http": "200",
+        "tiempo_s": "0.702195",
+        "cuerpo": "{\"ok\":true,\"nodo\":\"miu-gossip\"}"
+      },
+      "miu-gossip jaimepvicente /": {
+        "url": "https://miu-gossip.jaimepvicente.workers.dev/",
+        "http": "200",
+        "tiempo_s": "0.531291",
+        "cuerpo": "{\"ok\":true,\"nodo\":\"miu-gossip\",\"endpoints\":[\"POST /\",\"POST /gossip\",\"GET /salud\"]}"
+      },
+      "miu-gossip miu-beacon-6915f743 /salud": {
+        "url": "https://miu-gossip.miu-beacon-6915f743.workers.dev/salud",
+        "http": "404",
+        "tiempo_s": "0.609496",
+        "cuerpo": "error code: 1042\n"
+      },
+      "miu-vigia-silencio jaimepvicente /": {
+        "url": "https://miu-vigia-silencio.jaimepvicente.workers.dev/",
+        "http": "404",
+        "tiempo_s": "0.534677",
+        "cuerpo": "error code: 1042\n"
+      },
+      "miu-vigia-silencio jaimepvicente /salud": {
+        "url": "https://miu-vigia-silencio.jaimepvicente.workers.dev/salud",
+        "http": "404",
+        "tiempo_s": "0.745377",
+        "cuerpo": "error code: 1042\n"
+      },
+      "miu-vigia-silencio miu-beacon-6915f743 /": {
+        "url": "https://miu-vigia-silencio.miu-beacon-6915f743.workers.dev/",
+        "http": "404",
+        "tiempo_s": "0.690560",
+        "cuerpo": "error code: 1042\n"
+      },
+      "miu-alcance-1 jaimepvicente /": {
+        "url": "https://miu-alcance-1.jaimepvicente.workers.dev/",
+        "http": "404",
+        "tiempo_s": "0.664628",
+        "cuerpo": "error code: 1042\n"
+      },
+      "miu-alcance-3 jaimepvicente /": {
+        "url": "https://miu-alcance-3.jaimepvicente.workers.dev/",
+        "http": "404",
+        "tiempo_s": "0.764310",
+        "cuerpo": "error code: 1042\n"
+      }
+    },
+    "turnstile_groq_console": {
+      "http": "307",
+      "contiene_turnstile": false,
+      "contiene_challenge": false,
+      "contiene_cf_challenge": false,
+      "longitud": 15
+    },
+    "turnstile_api_js": {
+      "http": "302",
+      "longitud": 0
+    },
+    "github_termux_heartbeat": {
+      "http": "000",
+      "bytes": 0,
+      "sha1_blob": null
+    }
+  },
+  "seguimiento_08:00-08:20Z": {
+    "gossip-anonimo_origen_ultimas5": [
+      {
+        "id": 9802,
+        "ts": "2026-12-10T08:00:36.916414+00:00",
+        "tipo": "metricas_eficiencia"
+      },
+      {
+        "id": 9751,
+        "ts": "2026-12-10T05:18:35.627132+00:00",
+        "tipo": "ejecutor-tareas"
+      },
+      {
+        "id": 9749,
+        "ts": "2026-12-10T05:18:33.336439+00:00",
+        "tipo": "pulso"
+      },
+      {
+        "id": 9748,
+        "ts": "2026-12-10T05:18:32.969176+00:00",
+        "tipo": "pulso"
+      },
+      {
+        "id": 9747,
+        "ts": "2026-12-10T05:18:32.620875+00:00",
+        "tipo": "pulso"
+      }
+    ],
+    "nota_correccion": "la sonda principal filtro tipo=eq.gossip-anonimo (0 filas) por error: gossip-anonimo es ORIGEN, no tipo. Por origen son 19 filas/24h.",
+    "github_termux_contents_api": {
+      "size": 5028,
+      "sha_blob": "5756ccd029ee08820b9ab7c46b77a51ff7b974c7",
+      "ultimo_commit": "505ce50920a2",
+      "ultimo_commit_ts": "2026-12-09T19:30:29Z",
+      "raw_fetch_artefacto": "un fetch raw dio 5024 B (blob distinto); el archivo decodificado por Contents API tiene 0 CRLF y 5028 B: el blob 5756ccd0 es el autoritativo. Causa exacta de los 4 B perdidos en el raw: NO SE."
+    },
+    "turnstile": {
+      "groq_console": {
+        "http": 307,
+        "location": "/home",
+        "server": "cloudflare"
+      },
+      "turnstile_api_js_-L": {
+        "http": 200,
+        "url_final": "https://challenges.cloudflare.com/turnstile/v0/b/9bc446e81c12/api.js",
+        "bytes": 87070
+      }
+    },
+    "vigia_silencio_payload_ultimas6": [
+      {
+        "id": 9808,
+        "ts": "2026-12-10T08:15:51.92934+00:00",
+        "estado": "error GitHub API HTTP 403"
+      },
+      {
+        "id": 9803,
+        "ts": "2026-12-10T08:00:51.730787+00:00",
+        "estado": "error GitHub API HTTP 403"
+      },
+      {
+        "id": 9798,
+        "ts": "2026-12-10T07:45:53.394816+00:00",
+        "estado": "ok"
+      },
+      {
+        "id": 9793,
+        "ts": "2026-12-10T07:30:51.44867+00:00",
+        "estado": "error GitHub API HTTP 403"
+      },
+      {
+        "id": 9788,
+        "ts": "2026-12-10T07:15:51.757294+00:00",
+        "estado": "error GitHub API HTTP 403"
+      },
+      {
+        "id": 9784,
+        "ts": "2026-12-10T07:00:53.549261+00:00",
+        "estado": "ok"
+      }
+    ]
+  }
+}
