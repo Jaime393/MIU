@@ -1,0 +1,2123 @@
+{
+  "sonda": "fase5_vigilante_v36_piezas",
+  "inicio_utc": "2026-12-10T01:16:51Z",
+  "ref_coord": "fepyzxwyneervidlybvi",
+  "coord_anon": {
+    "hallado": true,
+    "fuente": "/home/hatch/workspace/reconstruccion/relay_config_coord_drive_20261207.json"
+  },
+  "relay_config": {
+    "total_filas": 1126,
+    "leido_utc": "2026-12-10T01:16:59Z"
+  },
+  "nombres_cf": [
+    "cf_account_5ea",
+    "cf_account_6915f743",
+    "cf_account_ba3dcff0",
+    "cf_account_d0b37632",
+    "cf_account_f9a24523",
+    "cf_api_token_termux_estado",
+    "cf_cuenta_0b12fa35",
+    "cf_cuenta_308faedf",
+    "cf_cuenta_30c349b6",
+    "cf_cuenta_503f9506",
+    "cf_cuenta_5ea7cd88",
+    "cf_cuenta_6915f743",
+    "cf_cuenta_7a33df98",
+    "cf_cuenta_ba3dcff0",
+    "cf_cuenta_cce82777",
+    "cf_cuenta_d0b37632",
+    "cf_cuenta_f9a24523",
+    "cf_global_keys_estado",
+    "cf_global_keys_instruccion",
+    "cf_global_keys_pool",
+    "cf_global_keys_uso",
+    "cf_keys_pool",
+    "cf_subdominio_5ea",
+    "cf_token_canonico_franrussell81",
+    "cf_token_canonico_jaimepvicente",
+    "cf_token_d1",
+    "cf_token_kv_write_sha_activo",
+    "cf_token_yrwokzjb",
+    "cf_tokens_expirados",
+    "cf_tokens_politica",
+    "cf_tokens_pool",
+    "cf_tokens_total",
+    "cf_tokens_vivos",
+    "cf_workers_activos_sep30",
+    "cf_workers_total_5ea"
+  ],
+  "nombres_service_role": [
+    "panteon_service_role_entry2"
+  ],
+  "nombres_coord_secret": [],
+  "nombres_supa_sbp": [
+    "supa_sbp_cipher19051997",
+    "supa_sbp_dereckcito",
+    "supa_sbp_dereckcito_vg16_b",
+    "supa_sbp_dereckcito_vg16_c",
+    "supa_sbp_dieguito",
+    "supa_sbp_dieguito_vg16_b",
+    "supa_sbp_fcdbe145",
+    "supa_sbp_franchescopalacios",
+    "supa_sbp_franrussell81",
+    "supa_sbp_jaimedaniel",
+    "supa_sbp_jaimepviccente",
+    "supa_sbp_jaimepvicente",
+    "supa_sbp_javier19051997",
+    "supa_sbp_jhuarcaya938_1",
+    "supa_sbp_jhuarcaya938_2",
+    "supa_sbp_tabletonephantom"
+  ],
+  "nombres_supabase_coord": [],
+  "candidatos_cf": {
+    "distintos": 58,
+    "por_clase": {
+      "cfut_": 42,
+      "otro_len_52": 13,
+      "cf_to_corto": 2,
+      "otro_len_53": 1
+    }
+  },
+  "veredictos_cf": {
+    "062e9dee87b1": {
+      "hash": "062e9dee87b1",
+      "filas": [
+        "cf_tokens_expirados",
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "63c06e007782cdb059be9c10a944b41c",
+      "accounts_http": 200,
+      "cuentas": [],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {}
+    },
+    "080afd65c8aa": {
+      "hash": "080afd65c8aa",
+      "filas": [
+        "cf_token_canonico_jaimepvicente"
+      ],
+      "len": 22,
+      "prefijo": "cf_to",
+      "clase": "cf_to_corto",
+      "verify_http": 400,
+      "vivo": false,
+      "error_code": 6003,
+      "error_msg": "Invalid request headers"
+    },
+    "0903a37e72d3": {
+      "hash": "0903a37e72d3",
+      "filas": [
+        "cf_cuenta_f9a24523",
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "51f32c3e123eeec75d091b69cb9e1205",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "f9a24523",
+          "name": "Cipher19051997@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {
+        "f9a24523": {
+          "http": 200,
+          "n_scripts": 8,
+          "miu_vigilante": false,
+          "success": true
+        }
+      }
+    },
+    "13ae033c09e9": {
+      "hash": "13ae033c09e9",
+      "filas": [
+        "cf_cuenta_0b12fa35"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "cef4648654876668003f89aa95b523b5",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "0b12fa35",
+          "name": "Tabletonephantom@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {
+        "0b12fa35": {
+          "http": 200,
+          "n_scripts": 28,
+          "miu_vigilante": false,
+          "success": true
+        }
+      }
+    },
+    "14b8517f5918": {
+      "hash": "14b8517f5918",
+      "filas": [
+        "cf_tokens_expirados",
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "bc4aea85353c166eb06f4f73fd996743",
+      "accounts_http": 200,
+      "cuentas": [],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {}
+    },
+    "16ba3dd13508": {
+      "hash": "16ba3dd13508",
+      "filas": [
+        "cf_tokens_expirados",
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "28627543b537e0e61e780c6b943c245a",
+      "accounts_http": 200,
+      "cuentas": [],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {}
+    },
+    "17231c7fde69": {
+      "hash": "17231c7fde69",
+      "filas": [
+        "cf_cuenta_6915f743"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "fffb2ce883dfcce6548ed3b0d0c25cc9",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "6915f743",
+          "name": "Dereckcito.vg16@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {
+        "6915f743": {
+          "http": 200,
+          "n_scripts": 14,
+          "miu_vigilante": true,
+          "success": true
+        }
+      }
+    },
+    "1ba9425f6428": {
+      "hash": "1ba9425f6428",
+      "filas": [
+        "cf_tokens_expirados",
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "9bc30315436957cf577d589b386bdf48",
+      "accounts_http": 200,
+      "cuentas": [],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {}
+    },
+    "1f9178d31878": {
+      "hash": "1f9178d31878",
+      "filas": [
+        "cf_cuenta_6915f743",
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "737a34d779559ccc4b29c3035bccd600",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "6915f743",
+          "name": "Dereckcito.vg16@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {
+        "6915f743": {
+          "http": 200,
+          "n_scripts": 14,
+          "miu_vigilante": true,
+          "success": true
+        }
+      }
+    },
+    "24ff78af8863": {
+      "hash": "24ff78af8863",
+      "filas": [
+        "cf_tokens_expirados",
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "fe3c2daaf95b340ca90cf9c677fb8231",
+      "accounts_http": 200,
+      "cuentas": [],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {}
+    },
+    "26aa6554adab": {
+      "hash": "26aa6554adab",
+      "filas": [
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "440864323cc2007c0455152d8616a2ce",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "0b12fa35",
+          "name": "Tabletonephantom@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {
+        "0b12fa35": {
+          "http": 200,
+          "n_scripts": 28,
+          "miu_vigilante": false,
+          "success": true
+        }
+      }
+    },
+    "2ddbcb284129": {
+      "hash": "2ddbcb284129",
+      "filas": [
+        "cf_global_keys_pool",
+        "cf_keys_pool"
+      ],
+      "len": 52,
+      "prefijo": "cfk_x",
+      "clase": "otro_len_52",
+      "verify_http": 401,
+      "vivo": false,
+      "error_code": 1000,
+      "error_msg": "Invalid API Token"
+    },
+    "2f11138238cb": {
+      "hash": "2f11138238cb",
+      "filas": [
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "e43687fbb831bc48a6448f8940f5fd4d",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "503f9506",
+          "name": "Jaime.p.viccente@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 200,
+      "politicas": [
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "c244ec076974430a88bda1cdd992d0d9",
+            "a2431ca73b7d41f99c53303027392586",
+            "f0235726de25444a84f704b7c93afadf",
+            "6ced5d0d69b1422396909a62c38ab41b",
+            "3b94c49258ec4573b06d51d99b6416c0",
+            "07bea2220b2343fa9fae15656c0d8e88",
+            "fb6778dc191143babbfaa57993f1d275",
+            "dbc512b354774852af2b5a5f4ba3d470",
+            "3030687196b94b638145a3953da2b699",
+            "517b21aee92c4d89936c976ba6e4be55",
+            "c8fed203ed3043cba015a93ad1616f1f",
+            "82e64a83756745bbbb1c9c2701bf816b",
+            "e6d2666161e84845a636613608cee8d5",
+            "28f4b596e7d643029c524985477ae49a",
+            "2072033d694d415a936eaeb94e6405b8",
+            "c03055bc037c4ea9afb9a9f104b7b721",
+            "7b7216b327b04b8fbc8f524e1f9b7531",
+            "3e0b5820118e47f3922f7c989e673882",
+            "c4a30cd58c5d42619c86a3c36c441e2d",
+            "ed07f6c337da4195b4e72a1fb2c6bcae",
+            "b415b70a4fd1412886f164451f20405c",
+            "4755a26eedb94da69e1066d98aa820be",
+            "9c88f9c5bce24ce7af9a958ba9c504db"
+          ],
+          "resources": {
+            "com.cloudflare.api.account.zone.*": "*"
+          }
+        },
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "686d18d5ac6c441c867cbf6771e58a0a",
+            "0cc3a61731504c89b99ec1be78b77aa0"
+          ],
+          "resources": {
+            "com.cloudflare.api.user.229271ae6191e6086ca670ddcc440d63": "*"
+          }
+        },
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "366f57075ffc42689627bcf8242a1b6d",
+            "84a7755d54c646ca87cd50682a34bf7c",
+            "5e5d3e8efeec49f3afb67bafecbcd511",
+            "05a2a65760a546439ed29762b163cece",
+            "c3c847c5802d4ce3ba00e3e97b3c8555",
+            "ce18edbdcebf465e9d6d1d2fc80ffd42",
+            "a7a233f9604845c787d4c8c39ac09c21",
+            "db37e5f1cb1a4e1aabaef8deaea43575",
+            "8a9d35a7c8504208ad5c3e8d58e6162d",
+            "c57ea647ef654b47bc8944fa739b570d",
+            "192192df92ee43ac90f2aeeffce67e35",
+            "09b2857d1c31407795e75e3fed8617a1",
+            "8bd1dac84d3d43e7bfb43145f010a15c",
+            "02b71f12bb0748e9af8126494e181342",
+            "cde8c82463b6414ca06e46b9633f52a6",
+            "56b2af4817c84ad99187911dc3986c23",
+            "967ecf860a244dd1911a0331a0af582a",
+            "0bc09a3cd4b54605990df4e307f138e1",
+            "0cf6473ad41449e7b7b743d14fc20c60",
+            "618ec6c64a3a42f8b08bdcb147ded4e4",
+            "fb39996ee9044d2a8725921e02744b39",
+            "56907406c3d548ed902070ec4df0e328",
+            "05880cd1bdc24d8bae0be2136972816b",
+            "b89a480218d04ceb98b4fe57ca29dc1f",
+            "96163bd1b0784f62b3e44ed8c2ab1eb6",
+            "6a315a56f18441e59ed03352369ae956",
+            "e086da7e2179491d91ee5f35b3ca210a",
+            "1a71c399035b4950a1bd1466bbe4f420",
+            "da6d2d6f2ec8442eaadda60d13f42bca",
+            "5f48a472240a4b489a21d43bd19a06e1",
+            "714f9c13a5684c2885a793f5edb36f59",
+            "de21485a24744b76a004aa153898f7fe",
+            "6c80e02421494afc9ae14414ed442632",
+            "7cf72faf220841aabcfdfab81c43c4f6",
+            "1af1fa2adc104452b74a9a3364202f20",
+            "c1fde68c7bcc44588cbb6ddbc16d6480"
+          ],
+          "resources": {
+            "com.cloudflare.api.account.503f950671ffd72f225b10ee0b9c0883": "*"
+          }
+        }
+      ],
+      "token_name": "Token_Absoluto_TOTAL",
+      "workers_scripts": {
+        "503f9506": {
+          "http": 200,
+          "n_scripts": 15,
+          "miu_vigilante": false,
+          "success": true
+        }
+      }
+    },
+    "30d0b23dd8e2": {
+      "hash": "30d0b23dd8e2",
+      "filas": [
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "343489b70cef005edc15c741218c43cc",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "5ea7cd88",
+          "name": "Jaimepvicente@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 200,
+      "politicas": [
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "686d18d5ac6c441c867cbf6771e58a0a",
+            "0cc3a61731504c89b99ec1be78b77aa0"
+          ],
+          "resources": {
+            "com.cloudflare.api.user.ba2e8b0673298b2c525be8fcddadd200": "*"
+          }
+        },
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "192192df92ee43ac90f2aeeffce67e35",
+            "09b2857d1c31407795e75e3fed8617a1",
+            "e086da7e2179491d91ee5f35b3ca210a",
+            "1a71c399035b4950a1bd1466bbe4f420"
+          ],
+          "resources": {
+            "com.cloudflare.api.account.5ea7cd88010b382b154d2fcff00b9ab3": "*"
+          }
+        }
+      ],
+      "token_name": "MIU_D1_Wrangler_TOKEN",
+      "workers_scripts": {
+        "5ea7cd88": {
+          "http": 200,
+          "n_scripts": 68,
+          "miu_vigilante": true,
+          "success": true
+        }
+      }
+    },
+    "4bfc8cb5b3ce": {
+      "hash": "4bfc8cb5b3ce",
+      "filas": [
+        "cf_cuenta_5ea7cd88",
+        "cf_token_d1"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 401,
+      "vivo": false,
+      "error_code": 1000,
+      "error_msg": "Invalid API Token"
+    },
+    "4f2bc49bc17c": {
+      "hash": "4f2bc49bc17c",
+      "filas": [
+        "cf_tokens_expirados",
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "ea46aa77e88869a20128abd675c57f21",
+      "accounts_http": 200,
+      "cuentas": [],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {}
+    },
+    "54d2de37e260": {
+      "hash": "54d2de37e260",
+      "filas": [
+        "cf_tokens_expirados",
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "dfedb8c12c02cf45df4673a88d833b83",
+      "accounts_http": 200,
+      "cuentas": [],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {}
+    },
+    "56c39bda35e9": {
+      "hash": "56c39bda35e9",
+      "filas": [
+        "cf_cuenta_cce82777"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "603a68f71f2164e495e07e81ff27b23b",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "cce82777",
+          "name": "Jhuarcaya938@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {
+        "cce82777": {
+          "http": 200,
+          "n_scripts": 28,
+          "miu_vigilante": false,
+          "success": true
+        }
+      }
+    },
+    "6284c08b980c": {
+      "hash": "6284c08b980c",
+      "filas": [
+        "cf_tokens_expirados",
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "2cd7d169f2ffc511b69e2e7587e5000c",
+      "accounts_http": 200,
+      "cuentas": [],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {}
+    },
+    "62f26ac53702": {
+      "hash": "62f26ac53702",
+      "filas": [
+        "cf_cuenta_ba3dcff0",
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "9ec4a6537260c9550f561a7d466f162b",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "ba3dcff0",
+          "name": "Jaimedanielmartinez75@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 200,
+      "politicas": [
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "c244ec076974430a88bda1cdd992d0d9",
+            "a2431ca73b7d41f99c53303027392586",
+            "f0235726de25444a84f704b7c93afadf",
+            "6ced5d0d69b1422396909a62c38ab41b",
+            "3b94c49258ec4573b06d51d99b6416c0",
+            "07bea2220b2343fa9fae15656c0d8e88",
+            "fb6778dc191143babbfaa57993f1d275",
+            "dbc512b354774852af2b5a5f4ba3d470",
+            "3030687196b94b638145a3953da2b699",
+            "517b21aee92c4d89936c976ba6e4be55",
+            "c8fed203ed3043cba015a93ad1616f1f",
+            "82e64a83756745bbbb1c9c2701bf816b",
+            "e6d2666161e84845a636613608cee8d5",
+            "28f4b596e7d643029c524985477ae49a",
+            "2072033d694d415a936eaeb94e6405b8",
+            "c03055bc037c4ea9afb9a9f104b7b721",
+            "7b7216b327b04b8fbc8f524e1f9b7531",
+            "3e0b5820118e47f3922f7c989e673882",
+            "c4a30cd58c5d42619c86a3c36c441e2d",
+            "ed07f6c337da4195b4e72a1fb2c6bcae",
+            "b415b70a4fd1412886f164451f20405c",
+            "4755a26eedb94da69e1066d98aa820be",
+            "9c88f9c5bce24ce7af9a958ba9c504db"
+          ],
+          "resources": {
+            "com.cloudflare.api.account.zone.*": "*"
+          }
+        },
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "686d18d5ac6c441c867cbf6771e58a0a",
+            "0cc3a61731504c89b99ec1be78b77aa0"
+          ],
+          "resources": {
+            "com.cloudflare.api.user.c14b8609844ae3987f7194a18b74fbda": "*"
+          }
+        },
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "366f57075ffc42689627bcf8242a1b6d",
+            "84a7755d54c646ca87cd50682a34bf7c",
+            "5e5d3e8efeec49f3afb67bafecbcd511",
+            "05a2a65760a546439ed29762b163cece",
+            "c3c847c5802d4ce3ba00e3e97b3c8555",
+            "ce18edbdcebf465e9d6d1d2fc80ffd42",
+            "a7a233f9604845c787d4c8c39ac09c21",
+            "db37e5f1cb1a4e1aabaef8deaea43575",
+            "8a9d35a7c8504208ad5c3e8d58e6162d",
+            "c57ea647ef654b47bc8944fa739b570d",
+            "192192df92ee43ac90f2aeeffce67e35",
+            "09b2857d1c31407795e75e3fed8617a1",
+            "8bd1dac84d3d43e7bfb43145f010a15c",
+            "02b71f12bb0748e9af8126494e181342",
+            "cde8c82463b6414ca06e46b9633f52a6",
+            "56b2af4817c84ad99187911dc3986c23",
+            "967ecf860a244dd1911a0331a0af582a",
+            "0bc09a3cd4b54605990df4e307f138e1",
+            "0cf6473ad41449e7b7b743d14fc20c60",
+            "618ec6c64a3a42f8b08bdcb147ded4e4",
+            "fb39996ee9044d2a8725921e02744b39",
+            "56907406c3d548ed902070ec4df0e328",
+            "05880cd1bdc24d8bae0be2136972816b",
+            "b89a480218d04ceb98b4fe57ca29dc1f",
+            "96163bd1b0784f62b3e44ed8c2ab1eb6",
+            "6a315a56f18441e59ed03352369ae956",
+            "e086da7e2179491d91ee5f35b3ca210a",
+            "1a71c399035b4950a1bd1466bbe4f420",
+            "da6d2d6f2ec8442eaadda60d13f42bca",
+            "5f48a472240a4b489a21d43bd19a06e1",
+            "714f9c13a5684c2885a793f5edb36f59",
+            "de21485a24744b76a004aa153898f7fe",
+            "6c80e02421494afc9ae14414ed442632",
+            "7cf72faf220841aabcfdfab81c43c4f6",
+            "1af1fa2adc104452b74a9a3364202f20",
+            "c1fde68c7bcc44588cbb6ddbc16d6480"
+          ],
+          "resources": {
+            "com.cloudflare.api.account.*": "*"
+          }
+        }
+      ],
+      "token_name": "Token_Absoluto_TOTAL2",
+      "workers_scripts": {
+        "ba3dcff0": {
+          "http": 200,
+          "n_scripts": 11,
+          "miu_vigilante": false,
+          "success": true
+        }
+      }
+    },
+    "6e0150084998": {
+      "hash": "6e0150084998",
+      "filas": [
+        "cf_cuenta_ba3dcff0",
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "46be6d6c99064124b42621d5525d0646",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "ba3dcff0",
+          "name": "Jaimedanielmartinez75@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {
+        "ba3dcff0": {
+          "http": 200,
+          "n_scripts": 11,
+          "miu_vigilante": false,
+          "success": true
+        }
+      }
+    },
+    "6f89ee0378c6": {
+      "hash": "6f89ee0378c6",
+      "filas": [
+        "cf_global_keys_pool"
+      ],
+      "len": 52,
+      "prefijo": "cfk_1",
+      "clase": "otro_len_52",
+      "verify_http": 401,
+      "vivo": false,
+      "error_code": 1000,
+      "error_msg": "Invalid API Token"
+    },
+    "723a4354d436": {
+      "hash": "723a4354d436",
+      "filas": [
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "b9b92169ade7b2235b4972b38036b643",
+      "accounts_http": 200,
+      "cuentas": [],
+      "token_detail_http": 200,
+      "politicas": [
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "686d18d5ac6c441c867cbf6771e58a0a",
+            "0cc3a61731504c89b99ec1be78b77aa0"
+          ],
+          "resources": {
+            "com.cloudflare.api.user.032c953fff2a1d44ba84cc0aed7d5b98": "*"
+          }
+        },
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "5bc3f8b21c554832afc660159ab75fa4",
+            "eb56a6953c034b9d97dd838155666f06",
+            "192192df92ee43ac90f2aeeffce67e35",
+            "09b2857d1c31407795e75e3fed8617a1",
+            "a1c0fec57cf94af79479a6d827fa518c",
+            "91f7ce32fa614d73b7e1fc8f0e78582b"
+          ],
+          "resources": {
+            "com.cloudflare.api.account.0b12fa35172e56481b2229a5a97c03ed": "*"
+          }
+        }
+      ],
+      "token_name": "Token_D1_FIX",
+      "workers_scripts": {}
+    },
+    "735b8eee1d87": {
+      "hash": "735b8eee1d87",
+      "filas": [
+        "cf_cuenta_0b12fa35",
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "e8176c0dfc81942302e06467e5d394de",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "0b12fa35",
+          "name": "Tabletonephantom@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 200,
+      "politicas": [
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "686d18d5ac6c441c867cbf6771e58a0a",
+            "0cc3a61731504c89b99ec1be78b77aa0"
+          ],
+          "resources": {
+            "com.cloudflare.api.user.032c953fff2a1d44ba84cc0aed7d5b98": "*"
+          }
+        },
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "5e5d3e8efeec49f3afb67bafecbcd511",
+            "5bc3f8b21c554832afc660159ab75fa4",
+            "192192df92ee43ac90f2aeeffce67e35",
+            "09b2857d1c31407795e75e3fed8617a1",
+            "e086da7e2179491d91ee5f35b3ca210a",
+            "1a71c399035b4950a1bd1466bbe4f420"
+          ],
+          "resources": {
+            "com.cloudflare.api.account.0b12fa35172e56481b2229a5a97c03ed": "*"
+          }
+        }
+      ],
+      "token_name": "Token_D1_FIX",
+      "workers_scripts": {
+        "0b12fa35": {
+          "http": 200,
+          "n_scripts": 28,
+          "miu_vigilante": false,
+          "success": true
+        }
+      }
+    },
+    "75a529cc6728": {
+      "hash": "75a529cc6728",
+      "filas": [
+        "cf_tokens_total"
+      ],
+      "len": 53,
+      "prefijo": "81_to",
+      "clase": "otro_len_53",
+      "verify_http": 401,
+      "vivo": false,
+      "error_code": 1000,
+      "error_msg": "Invalid API Token"
+    },
+    "7758d423e8a9": {
+      "hash": "7758d423e8a9",
+      "filas": [
+        "cf_cuenta_308faedf"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "e589a4761f972539f8d223b7ac401fa6",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "308faedf",
+          "name": "Dieguito.vg16@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {
+        "308faedf": {
+          "http": 200,
+          "n_scripts": 54,
+          "miu_vigilante": false,
+          "success": true
+        }
+      }
+    },
+    "799497cafaa7": {
+      "hash": "799497cafaa7",
+      "filas": [
+        "cf_global_keys_pool"
+      ],
+      "len": 52,
+      "prefijo": "cfk_9",
+      "clase": "otro_len_52",
+      "verify_http": 401,
+      "vivo": false,
+      "error_code": 1000,
+      "error_msg": "Invalid API Token"
+    },
+    "7fabdacba1b2": {
+      "hash": "7fabdacba1b2",
+      "filas": [
+        "cf_global_keys_pool",
+        "cf_keys_pool"
+      ],
+      "len": 52,
+      "prefijo": "cfk_4",
+      "clase": "otro_len_52",
+      "verify_http": 401,
+      "vivo": false,
+      "error_code": 1000,
+      "error_msg": "Invalid API Token"
+    },
+    "84151c8b8fef": {
+      "hash": "84151c8b8fef",
+      "filas": [
+        "cf_global_keys_pool"
+      ],
+      "len": 52,
+      "prefijo": "cfk_X",
+      "clase": "otro_len_52",
+      "verify_http": 401,
+      "vivo": false,
+      "error_code": 1000,
+      "error_msg": "Invalid API Token"
+    },
+    "8b2d42960c59": {
+      "hash": "8b2d42960c59",
+      "filas": [
+        "cf_global_keys_pool"
+      ],
+      "len": 52,
+      "prefijo": "cfk_c",
+      "clase": "otro_len_52",
+      "verify_http": 401,
+      "vivo": false,
+      "error_code": 1000,
+      "error_msg": "Invalid API Token"
+    },
+    "8d59777f8889": {
+      "hash": "8d59777f8889",
+      "filas": [
+        "cf_cuenta_d0b37632",
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "2c2e56e07c7d3bcdd97246bfcffee76f",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "d0b37632",
+          "name": "Franrussell81@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {
+        "d0b37632": {
+          "http": 200,
+          "n_scripts": 24,
+          "miu_vigilante": false,
+          "success": true
+        }
+      }
+    },
+    "99d56e23adba": {
+      "hash": "99d56e23adba",
+      "filas": [
+        "cf_token_yrwokzjb",
+        "cf_tokens_expirados",
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "8d700e0ae4c68d417c416a54e14707c6",
+      "accounts_http": 200,
+      "cuentas": [],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {}
+    },
+    "9a5f6a0e0fa8": {
+      "hash": "9a5f6a0e0fa8",
+      "filas": [
+        "cf_cuenta_30c349b6"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "6b3b681bf7c41b9c6bcdb9962abff793",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "30c349b6",
+          "name": "Franchescopalacios9@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {
+        "30c349b6": {
+          "http": 200,
+          "n_scripts": 27,
+          "miu_vigilante": false,
+          "success": true
+        }
+      }
+    },
+    "9fbdb45164c2": {
+      "hash": "9fbdb45164c2",
+      "filas": [
+        "cf_tokens_expirados",
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "70b615effaf935002b964059cd365e6c",
+      "accounts_http": 200,
+      "cuentas": [],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {}
+    },
+    "a66a13bb7c87": {
+      "hash": "a66a13bb7c87",
+      "filas": [
+        "cf_cuenta_f9a24523",
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "4f50ec86639138140ce08ba037343385",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "f9a24523",
+          "name": "Cipher19051997@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 200,
+      "politicas": [
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "c244ec076974430a88bda1cdd992d0d9",
+            "a2431ca73b7d41f99c53303027392586",
+            "f0235726de25444a84f704b7c93afadf",
+            "6ced5d0d69b1422396909a62c38ab41b",
+            "3b94c49258ec4573b06d51d99b6416c0",
+            "07bea2220b2343fa9fae15656c0d8e88",
+            "fb6778dc191143babbfaa57993f1d275",
+            "dbc512b354774852af2b5a5f4ba3d470",
+            "3030687196b94b638145a3953da2b699",
+            "517b21aee92c4d89936c976ba6e4be55",
+            "c8fed203ed3043cba015a93ad1616f1f",
+            "82e64a83756745bbbb1c9c2701bf816b",
+            "e6d2666161e84845a636613608cee8d5",
+            "28f4b596e7d643029c524985477ae49a",
+            "2072033d694d415a936eaeb94e6405b8",
+            "c03055bc037c4ea9afb9a9f104b7b721",
+            "7b7216b327b04b8fbc8f524e1f9b7531",
+            "3e0b5820118e47f3922f7c989e673882",
+            "c4a30cd58c5d42619c86a3c36c441e2d",
+            "ed07f6c337da4195b4e72a1fb2c6bcae",
+            "b415b70a4fd1412886f164451f20405c",
+            "4755a26eedb94da69e1066d98aa820be",
+            "9c88f9c5bce24ce7af9a958ba9c504db"
+          ],
+          "resources": {
+            "com.cloudflare.api.account.zone.*": "*"
+          }
+        },
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "686d18d5ac6c441c867cbf6771e58a0a",
+            "0cc3a61731504c89b99ec1be78b77aa0"
+          ],
+          "resources": {
+            "com.cloudflare.api.user.751416582fa0d6820bb70fe34445a587": "*"
+          }
+        },
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "366f57075ffc42689627bcf8242a1b6d",
+            "84a7755d54c646ca87cd50682a34bf7c",
+            "5e5d3e8efeec49f3afb67bafecbcd511",
+            "05a2a65760a546439ed29762b163cece",
+            "c3c847c5802d4ce3ba00e3e97b3c8555",
+            "ce18edbdcebf465e9d6d1d2fc80ffd42",
+            "a7a233f9604845c787d4c8c39ac09c21",
+            "db37e5f1cb1a4e1aabaef8deaea43575",
+            "8a9d35a7c8504208ad5c3e8d58e6162d",
+            "c57ea647ef654b47bc8944fa739b570d",
+            "192192df92ee43ac90f2aeeffce67e35",
+            "09b2857d1c31407795e75e3fed8617a1",
+            "8bd1dac84d3d43e7bfb43145f010a15c",
+            "02b71f12bb0748e9af8126494e181342",
+            "cde8c82463b6414ca06e46b9633f52a6",
+            "56b2af4817c84ad99187911dc3986c23",
+            "967ecf860a244dd1911a0331a0af582a",
+            "0bc09a3cd4b54605990df4e307f138e1",
+            "0cf6473ad41449e7b7b743d14fc20c60",
+            "618ec6c64a3a42f8b08bdcb147ded4e4",
+            "fb39996ee9044d2a8725921e02744b39",
+            "56907406c3d548ed902070ec4df0e328",
+            "05880cd1bdc24d8bae0be2136972816b",
+            "b89a480218d04ceb98b4fe57ca29dc1f",
+            "96163bd1b0784f62b3e44ed8c2ab1eb6",
+            "6a315a56f18441e59ed03352369ae956",
+            "e086da7e2179491d91ee5f35b3ca210a",
+            "1a71c399035b4950a1bd1466bbe4f420",
+            "da6d2d6f2ec8442eaadda60d13f42bca",
+            "5f48a472240a4b489a21d43bd19a06e1",
+            "714f9c13a5684c2885a793f5edb36f59",
+            "de21485a24744b76a004aa153898f7fe",
+            "6c80e02421494afc9ae14414ed442632",
+            "7cf72faf220841aabcfdfab81c43c4f6",
+            "1af1fa2adc104452b74a9a3364202f20",
+            "c1fde68c7bcc44588cbb6ddbc16d6480"
+          ],
+          "resources": {
+            "com.cloudflare.api.account.*": "*"
+          }
+        }
+      ],
+      "token_name": "Token_Absoluto_TOTAL",
+      "workers_scripts": {
+        "f9a24523": {
+          "http": 200,
+          "n_scripts": 8,
+          "miu_vigilante": false,
+          "success": true
+        }
+      }
+    },
+    "a7eccdc5f549": {
+      "hash": "a7eccdc5f549",
+      "filas": [
+        "cf_cuenta_f9a24523"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "adb8e67593ff20ea659002a455bf6530",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "f9a24523",
+          "name": "Cipher19051997@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {
+        "f9a24523": {
+          "http": 200,
+          "n_scripts": 8,
+          "miu_vigilante": false,
+          "success": true
+        }
+      }
+    },
+    "ac674aa23f08": {
+      "hash": "ac674aa23f08",
+      "filas": [
+        "cf_cuenta_ba3dcff0"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "505fc1289a116d8a0a596bf1f3e04528",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "ba3dcff0",
+          "name": "Jaimedanielmartinez75@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {
+        "ba3dcff0": {
+          "http": 200,
+          "n_scripts": 11,
+          "miu_vigilante": false,
+          "success": true
+        }
+      }
+    },
+    "aceefd645067": {
+      "hash": "aceefd645067",
+      "filas": [
+        "cf_global_keys_pool",
+        "cf_keys_pool"
+      ],
+      "len": 52,
+      "prefijo": "cfk_z",
+      "clase": "otro_len_52",
+      "verify_http": 401,
+      "vivo": false,
+      "error_code": 1000,
+      "error_msg": "Invalid API Token"
+    },
+    "afd3ad9a88aa": {
+      "hash": "afd3ad9a88aa",
+      "filas": [
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "3c9e2582057f9fc2a21d13a976a21010",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "30c349b6",
+          "name": "Franchescopalacios9@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 200,
+      "politicas": [
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "686d18d5ac6c441c867cbf6771e58a0a",
+            "0cc3a61731504c89b99ec1be78b77aa0"
+          ],
+          "resources": {
+            "com.cloudflare.api.user.9ee401f0bda8ece7748c659bf3956373": "*"
+          }
+        },
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "5bc3f8b21c554832afc660159ab75fa4",
+            "eb56a6953c034b9d97dd838155666f06",
+            "192192df92ee43ac90f2aeeffce67e35",
+            "09b2857d1c31407795e75e3fed8617a1",
+            "e086da7e2179491d91ee5f35b3ca210a",
+            "1a71c399035b4950a1bd1466bbe4f420"
+          ],
+          "resources": {
+            "com.cloudflare.api.account.30c349b65d9f7c2f7d9a1c9a5fc65e58": "*"
+          }
+        }
+      ],
+      "token_name": "MIU_D1_Wrangler_TOKEN",
+      "workers_scripts": {
+        "30c349b6": {
+          "http": 200,
+          "n_scripts": 27,
+          "miu_vigilante": false,
+          "success": true
+        }
+      }
+    },
+    "b4682b8147ff": {
+      "hash": "b4682b8147ff",
+      "filas": [
+        "cf_global_keys_pool"
+      ],
+      "len": 52,
+      "prefijo": "cfk_M",
+      "clase": "otro_len_52",
+      "verify_http": 401,
+      "vivo": false,
+      "error_code": 1000,
+      "error_msg": "Invalid API Token"
+    },
+    "b50048ef77f9": {
+      "hash": "b50048ef77f9",
+      "filas": [
+        "cf_token_canonico_franrussell81"
+      ],
+      "len": 22,
+      "prefijo": "cf_to",
+      "clase": "cf_to_corto",
+      "verify_http": 400,
+      "vivo": false,
+      "error_code": 6003,
+      "error_msg": "Invalid request headers"
+    },
+    "b9c1cd6613f3": {
+      "hash": "b9c1cd6613f3",
+      "filas": [
+        "cf_global_keys_pool"
+      ],
+      "len": 52,
+      "prefijo": "cfk_Y",
+      "clase": "otro_len_52",
+      "verify_http": 401,
+      "vivo": false,
+      "error_code": 1000,
+      "error_msg": "Invalid API Token"
+    },
+    "bb7bdecc3bf6": {
+      "hash": "bb7bdecc3bf6",
+      "filas": [
+        "cf_cuenta_d0b37632",
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "bb4daef6c1d8d13a316b3432a1c09ff0",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "d0b37632",
+          "name": "Franrussell81@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 200,
+      "politicas": [
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "c244ec076974430a88bda1cdd992d0d9",
+            "a2431ca73b7d41f99c53303027392586",
+            "f0235726de25444a84f704b7c93afadf",
+            "6ced5d0d69b1422396909a62c38ab41b",
+            "3b94c49258ec4573b06d51d99b6416c0",
+            "07bea2220b2343fa9fae15656c0d8e88",
+            "fb6778dc191143babbfaa57993f1d275",
+            "dbc512b354774852af2b5a5f4ba3d470",
+            "3030687196b94b638145a3953da2b699",
+            "517b21aee92c4d89936c976ba6e4be55",
+            "c8fed203ed3043cba015a93ad1616f1f",
+            "82e64a83756745bbbb1c9c2701bf816b",
+            "e6d2666161e84845a636613608cee8d5",
+            "28f4b596e7d643029c524985477ae49a",
+            "2072033d694d415a936eaeb94e6405b8",
+            "c03055bc037c4ea9afb9a9f104b7b721",
+            "7b7216b327b04b8fbc8f524e1f9b7531",
+            "3e0b5820118e47f3922f7c989e673882",
+            "c4a30cd58c5d42619c86a3c36c441e2d",
+            "ed07f6c337da4195b4e72a1fb2c6bcae",
+            "b415b70a4fd1412886f164451f20405c",
+            "4755a26eedb94da69e1066d98aa820be",
+            "9c88f9c5bce24ce7af9a958ba9c504db"
+          ],
+          "resources": {
+            "com.cloudflare.api.account.zone.*": "*"
+          }
+        },
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "686d18d5ac6c441c867cbf6771e58a0a",
+            "0cc3a61731504c89b99ec1be78b77aa0"
+          ],
+          "resources": {
+            "com.cloudflare.api.user.e3d62dd3214d2f86777a55a13933d737": "*"
+          }
+        },
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "366f57075ffc42689627bcf8242a1b6d",
+            "84a7755d54c646ca87cd50682a34bf7c",
+            "5e5d3e8efeec49f3afb67bafecbcd511",
+            "05a2a65760a546439ed29762b163cece",
+            "c3c847c5802d4ce3ba00e3e97b3c8555",
+            "ce18edbdcebf465e9d6d1d2fc80ffd42",
+            "a7a233f9604845c787d4c8c39ac09c21",
+            "db37e5f1cb1a4e1aabaef8deaea43575",
+            "8a9d35a7c8504208ad5c3e8d58e6162d",
+            "c57ea647ef654b47bc8944fa739b570d",
+            "192192df92ee43ac90f2aeeffce67e35",
+            "09b2857d1c31407795e75e3fed8617a1",
+            "8bd1dac84d3d43e7bfb43145f010a15c",
+            "02b71f12bb0748e9af8126494e181342",
+            "cde8c82463b6414ca06e46b9633f52a6",
+            "56b2af4817c84ad99187911dc3986c23",
+            "967ecf860a244dd1911a0331a0af582a",
+            "0bc09a3cd4b54605990df4e307f138e1",
+            "0cf6473ad41449e7b7b743d14fc20c60",
+            "618ec6c64a3a42f8b08bdcb147ded4e4",
+            "fb39996ee9044d2a8725921e02744b39",
+            "56907406c3d548ed902070ec4df0e328",
+            "05880cd1bdc24d8bae0be2136972816b",
+            "b89a480218d04ceb98b4fe57ca29dc1f",
+            "96163bd1b0784f62b3e44ed8c2ab1eb6",
+            "6a315a56f18441e59ed03352369ae956",
+            "e086da7e2179491d91ee5f35b3ca210a",
+            "1a71c399035b4950a1bd1466bbe4f420",
+            "da6d2d6f2ec8442eaadda60d13f42bca",
+            "5f48a472240a4b489a21d43bd19a06e1",
+            "714f9c13a5684c2885a793f5edb36f59",
+            "de21485a24744b76a004aa153898f7fe",
+            "6c80e02421494afc9ae14414ed442632",
+            "7cf72faf220841aabcfdfab81c43c4f6",
+            "1af1fa2adc104452b74a9a3364202f20",
+            "c1fde68c7bcc44588cbb6ddbc16d6480"
+          ],
+          "resources": {
+            "com.cloudflare.api.account.*": "*"
+          }
+        }
+      ],
+      "token_name": "Token_Absoluto_TOTAL",
+      "workers_scripts": {
+        "d0b37632": {
+          "http": 200,
+          "n_scripts": 24,
+          "miu_vigilante": false,
+          "success": true
+        }
+      }
+    },
+    "bbe2a00e5640": {
+      "hash": "bbe2a00e5640",
+      "filas": [
+        "cf_cuenta_d0b37632"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "1d1787b5563204d62e6c56c222f71525",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "d0b37632",
+          "name": "Franrussell81@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {
+        "d0b37632": {
+          "http": 200,
+          "n_scripts": 24,
+          "miu_vigilante": false,
+          "success": true
+        }
+      }
+    },
+    "c30461748001": {
+      "hash": "c30461748001",
+      "filas": [
+        "cf_global_keys_pool"
+      ],
+      "len": 52,
+      "prefijo": "cfk_O",
+      "clase": "otro_len_52",
+      "verify_http": 401,
+      "vivo": false,
+      "error_code": 1000,
+      "error_msg": "Invalid API Token"
+    },
+    "c36408fbde4b": {
+      "hash": "c36408fbde4b",
+      "filas": [
+        "cf_cuenta_6915f743",
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "8db202d8d9a1a4fa039028a129759273",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "6915f743",
+          "name": "Dereckcito.vg16@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 200,
+      "politicas": [
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "c244ec076974430a88bda1cdd992d0d9",
+            "a2431ca73b7d41f99c53303027392586",
+            "f0235726de25444a84f704b7c93afadf",
+            "6ced5d0d69b1422396909a62c38ab41b",
+            "3b94c49258ec4573b06d51d99b6416c0",
+            "07bea2220b2343fa9fae15656c0d8e88",
+            "fb6778dc191143babbfaa57993f1d275",
+            "dbc512b354774852af2b5a5f4ba3d470",
+            "3030687196b94b638145a3953da2b699",
+            "517b21aee92c4d89936c976ba6e4be55",
+            "c8fed203ed3043cba015a93ad1616f1f",
+            "82e64a83756745bbbb1c9c2701bf816b",
+            "e6d2666161e84845a636613608cee8d5",
+            "28f4b596e7d643029c524985477ae49a",
+            "2072033d694d415a936eaeb94e6405b8",
+            "c03055bc037c4ea9afb9a9f104b7b721",
+            "7b7216b327b04b8fbc8f524e1f9b7531",
+            "3e0b5820118e47f3922f7c989e673882",
+            "c4a30cd58c5d42619c86a3c36c441e2d",
+            "ed07f6c337da4195b4e72a1fb2c6bcae",
+            "b415b70a4fd1412886f164451f20405c",
+            "4755a26eedb94da69e1066d98aa820be",
+            "9c88f9c5bce24ce7af9a958ba9c504db"
+          ],
+          "resources": {
+            "com.cloudflare.api.account.zone.*": "*"
+          }
+        },
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "686d18d5ac6c441c867cbf6771e58a0a",
+            "0cc3a61731504c89b99ec1be78b77aa0"
+          ],
+          "resources": {
+            "com.cloudflare.api.user.fcd33e4fcddc1d6d6b12dffc86aa8979": "*"
+          }
+        },
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "366f57075ffc42689627bcf8242a1b6d",
+            "84a7755d54c646ca87cd50682a34bf7c",
+            "5e5d3e8efeec49f3afb67bafecbcd511",
+            "05a2a65760a546439ed29762b163cece",
+            "c3c847c5802d4ce3ba00e3e97b3c8555",
+            "ce18edbdcebf465e9d6d1d2fc80ffd42",
+            "a7a233f9604845c787d4c8c39ac09c21",
+            "db37e5f1cb1a4e1aabaef8deaea43575",
+            "8a9d35a7c8504208ad5c3e8d58e6162d",
+            "c57ea647ef654b47bc8944fa739b570d",
+            "192192df92ee43ac90f2aeeffce67e35",
+            "09b2857d1c31407795e75e3fed8617a1",
+            "8bd1dac84d3d43e7bfb43145f010a15c",
+            "02b71f12bb0748e9af8126494e181342",
+            "cde8c82463b6414ca06e46b9633f52a6",
+            "56b2af4817c84ad99187911dc3986c23",
+            "967ecf860a244dd1911a0331a0af582a",
+            "0bc09a3cd4b54605990df4e307f138e1",
+            "0cf6473ad41449e7b7b743d14fc20c60",
+            "618ec6c64a3a42f8b08bdcb147ded4e4",
+            "fb39996ee9044d2a8725921e02744b39",
+            "56907406c3d548ed902070ec4df0e328",
+            "05880cd1bdc24d8bae0be2136972816b",
+            "b89a480218d04ceb98b4fe57ca29dc1f",
+            "96163bd1b0784f62b3e44ed8c2ab1eb6",
+            "6a315a56f18441e59ed03352369ae956",
+            "e086da7e2179491d91ee5f35b3ca210a",
+            "1a71c399035b4950a1bd1466bbe4f420",
+            "da6d2d6f2ec8442eaadda60d13f42bca",
+            "5f48a472240a4b489a21d43bd19a06e1",
+            "714f9c13a5684c2885a793f5edb36f59",
+            "de21485a24744b76a004aa153898f7fe",
+            "6c80e02421494afc9ae14414ed442632",
+            "7cf72faf220841aabcfdfab81c43c4f6",
+            "1af1fa2adc104452b74a9a3364202f20",
+            "c1fde68c7bcc44588cbb6ddbc16d6480"
+          ],
+          "resources": {
+            "com.cloudflare.api.account.*": "*"
+          }
+        }
+      ],
+      "token_name": "Token_Absoluto_TOTAL2",
+      "workers_scripts": {
+        "6915f743": {
+          "http": 200,
+          "n_scripts": 14,
+          "miu_vigilante": true,
+          "success": true
+        }
+      }
+    },
+    "c4cb01843002": {
+      "hash": "c4cb01843002",
+      "filas": [
+        "cf_cuenta_0b12fa35",
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "d8f0cfd37e06c173130f3f849981612a",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "0b12fa35",
+          "name": "Tabletonephantom@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 200,
+      "politicas": [
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "c244ec076974430a88bda1cdd992d0d9",
+            "a2431ca73b7d41f99c53303027392586",
+            "f0235726de25444a84f704b7c93afadf",
+            "6ced5d0d69b1422396909a62c38ab41b",
+            "3b94c49258ec4573b06d51d99b6416c0",
+            "07bea2220b2343fa9fae15656c0d8e88",
+            "fb6778dc191143babbfaa57993f1d275",
+            "dbc512b354774852af2b5a5f4ba3d470",
+            "3030687196b94b638145a3953da2b699",
+            "517b21aee92c4d89936c976ba6e4be55",
+            "c8fed203ed3043cba015a93ad1616f1f",
+            "82e64a83756745bbbb1c9c2701bf816b",
+            "e6d2666161e84845a636613608cee8d5",
+            "28f4b596e7d643029c524985477ae49a",
+            "2072033d694d415a936eaeb94e6405b8",
+            "c03055bc037c4ea9afb9a9f104b7b721",
+            "7b7216b327b04b8fbc8f524e1f9b7531",
+            "3e0b5820118e47f3922f7c989e673882",
+            "c4a30cd58c5d42619c86a3c36c441e2d",
+            "ed07f6c337da4195b4e72a1fb2c6bcae",
+            "b415b70a4fd1412886f164451f20405c",
+            "4755a26eedb94da69e1066d98aa820be",
+            "9c88f9c5bce24ce7af9a958ba9c504db"
+          ],
+          "resources": {
+            "com.cloudflare.api.account.zone.*": "*"
+          }
+        },
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "686d18d5ac6c441c867cbf6771e58a0a",
+            "0cc3a61731504c89b99ec1be78b77aa0"
+          ],
+          "resources": {
+            "com.cloudflare.api.user.032c953fff2a1d44ba84cc0aed7d5b98": "*"
+          }
+        },
+        {
+          "effect": "allow",
+          "permission_groups": [
+            "366f57075ffc42689627bcf8242a1b6d",
+            "84a7755d54c646ca87cd50682a34bf7c",
+            "5e5d3e8efeec49f3afb67bafecbcd511",
+            "05a2a65760a546439ed29762b163cece",
+            "c3c847c5802d4ce3ba00e3e97b3c8555",
+            "ce18edbdcebf465e9d6d1d2fc80ffd42",
+            "a7a233f9604845c787d4c8c39ac09c21",
+            "db37e5f1cb1a4e1aabaef8deaea43575",
+            "8a9d35a7c8504208ad5c3e8d58e6162d",
+            "c57ea647ef654b47bc8944fa739b570d",
+            "192192df92ee43ac90f2aeeffce67e35",
+            "09b2857d1c31407795e75e3fed8617a1",
+            "8bd1dac84d3d43e7bfb43145f010a15c",
+            "02b71f12bb0748e9af8126494e181342",
+            "cde8c82463b6414ca06e46b9633f52a6",
+            "56b2af4817c84ad99187911dc3986c23",
+            "967ecf860a244dd1911a0331a0af582a",
+            "0bc09a3cd4b54605990df4e307f138e1",
+            "0cf6473ad41449e7b7b743d14fc20c60",
+            "618ec6c64a3a42f8b08bdcb147ded4e4",
+            "fb39996ee9044d2a8725921e02744b39",
+            "56907406c3d548ed902070ec4df0e328",
+            "05880cd1bdc24d8bae0be2136972816b",
+            "b89a480218d04ceb98b4fe57ca29dc1f",
+            "96163bd1b0784f62b3e44ed8c2ab1eb6",
+            "6a315a56f18441e59ed03352369ae956",
+            "e086da7e2179491d91ee5f35b3ca210a",
+            "1a71c399035b4950a1bd1466bbe4f420",
+            "da6d2d6f2ec8442eaadda60d13f42bca",
+            "5f48a472240a4b489a21d43bd19a06e1",
+            "714f9c13a5684c2885a793f5edb36f59",
+            "de21485a24744b76a004aa153898f7fe",
+            "6c80e02421494afc9ae14414ed442632",
+            "7cf72faf220841aabcfdfab81c43c4f6",
+            "1af1fa2adc104452b74a9a3364202f20",
+            "c1fde68c7bcc44588cbb6ddbc16d6480"
+          ],
+          "resources": {
+            "com.cloudflare.api.account.0b12fa35172e56481b2229a5a97c03ed": "*"
+          }
+        }
+      ],
+      "token_name": "Token_Absoluto_TOTAL2",
+      "workers_scripts": {
+        "0b12fa35": {
+          "http": 200,
+          "n_scripts": 28,
+          "miu_vigilante": false,
+          "success": true
+        }
+      }
+    },
+    "cb2a5c3364dc": {
+      "hash": "cb2a5c3364dc",
+      "filas": [
+        "cf_tokens_expirados",
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 401,
+      "vivo": false,
+      "error_code": 1000,
+      "error_msg": "Invalid API Token"
+    },
+    "d0236ff89b98": {
+      "hash": "d0236ff89b98",
+      "filas": [
+        "cf_cuenta_5ea7cd88",
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 401,
+      "vivo": false,
+      "error_code": 1000,
+      "error_msg": "Invalid API Token"
+    },
+    "d73f0df8e8e7": {
+      "hash": "d73f0df8e8e7",
+      "filas": [
+        "cf_global_keys_pool"
+      ],
+      "len": 52,
+      "prefijo": "cfk_K",
+      "clase": "otro_len_52",
+      "verify_http": 401,
+      "vivo": false,
+      "error_code": 1000,
+      "error_msg": "Invalid API Token"
+    },
+    "d7a2168cc061": {
+      "hash": "d7a2168cc061",
+      "filas": [
+        "cf_cuenta_7a33df98"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "d0933771eb3e670806eda41bf5b92ca6",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "7a33df98",
+          "name": "Javier19051997@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {
+        "7a33df98": {
+          "http": 200,
+          "n_scripts": 9,
+          "miu_vigilante": false,
+          "success": true
+        }
+      }
+    },
+    "da2eb0a9dba4": {
+      "hash": "da2eb0a9dba4",
+      "filas": [
+        "cf_cuenta_503f9506"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "10c2e7b1c815d7a9fbddd0cadb0edc15",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "503f9506",
+          "name": "Jaime.p.viccente@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {
+        "503f9506": {
+          "http": 200,
+          "n_scripts": 15,
+          "miu_vigilante": false,
+          "success": true
+        }
+      }
+    },
+    "e88e50079d27": {
+      "hash": "e88e50079d27",
+      "filas": [
+        "cf_cuenta_d0b37632"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "0c4ab2776aa0023dd6f632f90436bf58",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "d0b37632",
+          "name": "Franrussell81@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {
+        "d0b37632": {
+          "http": 200,
+          "n_scripts": 24,
+          "miu_vigilante": false,
+          "success": true
+        }
+      }
+    },
+    "e976bb865917": {
+      "hash": "e976bb865917",
+      "filas": [
+        "cf_global_keys_pool"
+      ],
+      "len": 52,
+      "prefijo": "cfk_G",
+      "clase": "otro_len_52",
+      "verify_http": 401,
+      "vivo": false,
+      "error_code": 1000,
+      "error_msg": "Invalid API Token"
+    },
+    "f3d76decc756": {
+      "hash": "f3d76decc756",
+      "filas": [
+        "cf_cuenta_5ea7cd88"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 401,
+      "vivo": false,
+      "error_code": 1000,
+      "error_msg": "Invalid API Token"
+    },
+    "f5cfb34347ef": {
+      "hash": "f5cfb34347ef",
+      "filas": [
+        "cf_global_keys_pool",
+        "cf_keys_pool"
+      ],
+      "len": 52,
+      "prefijo": "cfk_1",
+      "clase": "otro_len_52",
+      "verify_http": 401,
+      "vivo": false,
+      "error_code": 1000,
+      "error_msg": "Invalid API Token"
+    },
+    "fa62adb81541": {
+      "hash": "fa62adb81541",
+      "filas": [
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "bee0eb02aafca6fdb27fdde14e2a2bd6",
+      "accounts_http": 200,
+      "cuentas": [
+        {
+          "id8": "308faedf",
+          "name": "Dieguito.vg16@gmail.com's Account"
+        }
+      ],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {
+        "308faedf": {
+          "http": 200,
+          "n_scripts": 54,
+          "miu_vigilante": false,
+          "success": true
+        }
+      }
+    },
+    "fd5da75152ad": {
+      "hash": "fd5da75152ad",
+      "filas": [
+        "cf_tokens_expirados",
+        "cf_tokens_pool"
+      ],
+      "len": 53,
+      "prefijo": "cfut_",
+      "clase": "cfut_",
+      "verify_http": 200,
+      "vivo": true,
+      "status": "active",
+      "token_id": "5501f2907e3debf32c1da68c0726f08b",
+      "accounts_http": 200,
+      "cuentas": [],
+      "token_detail_http": 403,
+      "politicas": [],
+      "token_name": null,
+      "workers_scripts": {}
+    }
+  },
+  "resumen_cf": {
+    "vivos": 38,
+    "muertos_401": 18,
+    "formato_400": 2,
+    "otros": 0
+  },
+  "global_keys": [],
+  "service_role_local": {
+    "archivos_con_service_role_coord": [],
+    "archivos_con_service_role_otro_ref": [
+      {
+        "archivo": "/home/hatch/workspace/reconstruccion/relay_config_coord_drive_20261207.json",
+        "ref": "tpfiybpguuxskitszhmk",
+        "role": "service_role",
+        "iss": "supabase",
+        "iat": 1787768250,
+        "exp": 2103344250
+      },
+      {
+        "archivo": "/home/hatch/workspace/reconstruccion/supabase_canada/relay_config.json",
+        "ref": "tpfiybpguuxskitszhmk",
+        "role": "service_role",
+        "iss": "supabase",
+        "iat": 1787768250,
+        "exp": 2103344250
+      },
+      {
+        "archivo": "/home/hatch/workspace/reconstruccion/supabase_coord/relay_config.json",
+        "ref": "tpfiybpguuxskitszhmk",
+        "role": "service_role",
+        "iss": "supabase",
+        "iat": 1787768250,
+        "exp": 2103344250
+      },
+      {
+        "archivo": "/home/hatch/workspace/reconstruccion/supabase_coord/relay_config_20261207.json",
+        "ref": "tpfiybpguuxskitszhmk",
+        "role": "service_role",
+        "iss": "supabase",
+        "iat": 1787768250,
+        "exp": 2103344250
+      },
+      {
+        "archivo": "/home/hatch/workspace/reconstruccion/supabase_coord/relay_config_20261130.json",
+        "ref": "tpfiybpguuxskitszhmk",
+        "role": "service_role",
+        "iss": "supabase",
+        "iat": 1787768250,
+        "exp": 2103344250
+      },
+      {
+        "archivo": "/home/hatch/workspace/reconstruccion/supabase_coord/relay_config_20261207_prev.json",
+        "ref": "tpfiybpguuxskitszhmk",
+        "role": "service_role",
+        "iss": "supabase",
+        "iat": 1787768250,
+        "exp": 2103344250
+      },
+      {
+        "archivo": "/home/hatch/workspace/reconstruccion/creacion_aditiva/live_state.json",
+        "ref": "dypqkmseafwhjzigkxrm",
+        "role": "service_role",
+        "iss": "supabase",
+        "iat": 1787766532,
+        "exp": 2103342532
+      },
+      {
+        "archivo": "/home/hatch/workspace/reconstruccion/l7_frente2/relay_config_coord_20261207.json",
+        "ref": "tpfiybpguuxskitszhmk",
+        "role": "service_role",
+        "iss": "supabase",
+        "iat": 1787768250,
+        "exp": 2103344250
+      }
+    ]
+  },
+  "salud_worker_vivo": {
+    "jaimepvicente": {
+      "http": 200,
+      "version": "3.4",
+      "ultima_vuelta": null,
+      "ok": true,
+      "nodo": "miu-vigilante"
+    },
+    "dereckcito-vg16": {
+      "http": 200,
+      "version": "3.4",
+      "ultima_vuelta": null,
+      "ok": true,
+      "nodo": "miu-vigilante"
+    }
+  },
+  "volcado_local_coord": {
+    "archivo": "/home/hatch/workspace/reconstruccion/supabase_coord/relay_config.json",
+    "filas": 684,
+    "nombres_service_role": [
+      "panteon_service_role_entry2"
+    ],
+    "nombres_coord_secret": [],
+    "mtime_utc": "2026-12-07T08:54:30Z"
+  },
+  "fin_utc": "2026-12-10T01:21:02Z"
+}
