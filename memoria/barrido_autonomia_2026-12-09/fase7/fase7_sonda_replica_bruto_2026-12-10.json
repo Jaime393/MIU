@@ -1,0 +1,129 @@
+{
+ "fecha_inicio_utc": "2026-12-10T15:02:28.220304+00:00",
+ "ref_coord": "fepyzxwyneervidlybvi",
+ "metodo": "V3 anon-local -> PAT PostgREST -> Management SELECT",
+ "coord_relay_postgrest": [
+  {
+   "toma": 1,
+   "ts_utc": "2026-12-10T15:02:29.140734+00:00",
+   "content_range": "*/1106",
+   "curl_rc": 0,
+   "body_len": 2
+  },
+  {
+   "toma": 2,
+   "ts_utc": "2026-12-10T15:03:29.955422+00:00",
+   "content_range": "*/1106",
+   "curl_rc": 0,
+   "body_len": 2
+  },
+  {
+   "toma": 3,
+   "ts_utc": "2026-12-10T15:04:30.741439+00:00",
+   "content_range": "*/1106",
+   "curl_rc": 0,
+   "body_len": 2
+  }
+ ],
+ "pat": {
+  "http": "200",
+  "hallado": true
+ },
+ "statement_timeout": {
+  "http": "201",
+  "raw": "[{\"name\":\"statement_timeout\",\"setting\":\"120000\",\"unit\":\"ms\",\"source\":\"configuration file\",\"sourcefile\":\"/etc/postgresql-custom/platform-defaults.conf\"}]"
+ },
+ "relay_count_sql_toma1": {
+  "http": "201",
+  "raw": "[{\"relay\":1,\"guion_bajo\":29,\"gossip\":6496,\"ts_now\":\"2026-12-10 15:04:35.303722+00\"}]"
+ },
+ "relay_count_sql_toma2": {
+  "http": "201",
+  "raw": "[{\"relay\":1,\"guion_bajo\":29,\"gossip\":6497,\"ts_now\":\"2026-12-10 15:05:06.52419+00\"}]"
+ },
+ "relay_count_sql_toma3": {
+  "http": "201",
+  "raw": "[{\"relay\":1,\"guion_bajo\":29,\"gossip\":6497,\"ts_now\":\"2026-12-10 15:05:07.709221+00\"}]"
+ },
+ "snapshot_nombres": {
+  "http": "201",
+  "n_filas": 1106
+ },
+ "replica_tablas": {
+  "http": "201",
+  "raw": "[{\"table_name\":\"replica_conflictos\"},{\"table_name\":\"replica_exclusiones\"}]"
+ },
+ "replica_funciones": {
+  "http": "201",
+  "raw": "[{\"proname\":\"fn_replica_http_get_esperar\"},{\"proname\":\"fn_replica_http_post_esperar\"},{\"proname\":\"fn_replica_relay_config\"}]"
+ },
+ "replica_exclusiones": {
+  "http": "201",
+  "raw": "[{\"clave\":\"golden_keys_estado_oct24\"},{\"clave\":\"llm_gemini_estado\"},{\"clave\":\"llm_keys_vivas_oct19\"},{\"clave\":\"llm_pool_union_v1\"},{\"clave\":\"llm_pool_union_v2\"},{\"clave\":\"llm_vercel_key17_estado\"},{\"clave\":\"reemplazo_llm_vercel_key17\"}]"
+ },
+ "replica_conflictos_count": {
+  "http": "201",
+  "raw": "[{\"n\":0}]"
+ },
+ "marcador_replica": {
+  "http": "201",
+  "raw": "[]"
+ },
+ "extensiones": {
+  "http": "201",
+  "raw": "[{\"extname\":\"pg_cron\",\"extversion\":\"1.6.4\"},{\"extname\":\"pg_net\",\"extversion\":\"0.20.4\"}]"
+ },
+ "cron_jobs": {
+  "http": "201",
+  "raw": "[{\"jobid\":1,\"jobname\":\"heartbeat-panteon\",\"schedule\":\"*/15 * * * *\",\"active\":true},{\"jobid\":2,\"jobname\":\"reporte-canada\",\"schedule\":\"*/30 * * * *\",\"active\":true},{\"jobid\":3,\"jobname\":\"ciclo-llm-1h\",\"schedule\":\"0 * * * *\",\"active\":true},{\"jobid\":4,\"jobname\":\"sync-estado-6h\",\"schedule\":\"0 */6 * * *\",\"active\":true},{\"jobid\":5,\"jobname\":\"corpus-push-12h\",\"schedule\":\"0 */12 * * *\",\"active\":true},{\"jobid\":6,\"jobname\":\"vigia-retorno-canada\",\"schedule\":\"*/5 * * * *\",\"active\":true},{\"jobid\":7,\"jobname\":\"deadman-p3\",\"schedule\":\"*/15 * * * *\",\"active\":true},{\"jobid\":8,\"jobname\":\"deadman-p3-prueba-diaria\",\"schedule\":\"0 12 * * *\",\"active\":true},{\"jobid\":9,\"jobname\":\"medicion-semanal\",\"schedule\":\"0 6 * * 0\",\"active\":true},{\"jobid\":10,\"jobname\":\"distribuidor-coord-v2-6h\",\"schedule\":\"30 */6 * * *\",\"active\":true},{\"jobid\":11,\"jobname\":\"resondeo-excluidos-semanal\",\"schedule\":\"0 5 * * 0\",\"active\":true},{\"jobid\":12,\"jobname\":\"corpus-sync-v2-6h\",\"schedule\":\"0 */6 * * *\",\"active\":true}]"
+ },
+ "job_run_details_recientes": {
+  "http": "201",
+  "raw": "[{\"jobid\":6,\"runid\":10140,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 15:05:00.090819+00\",\"end_time\":\"2026-12-10 15:05:00.100253+00\",\"msg\":\"1 row\"},{\"jobid\":1,\"runid\":10137,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 15:00:00.131476+00\",\"end_time\":\"2026-12-10 15:00:00.150624+00\",\"msg\":\"1 row\"},{\"jobid\":2,\"runid\":10136,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 15:00:00.127328+00\",\"end_time\":\"2026-12-10 15:00:00.153566+00\",\"msg\":\"1 row\"},{\"jobid\":3,\"runid\":10138,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 15:00:00.115832+00\",\"end_time\":\"2026-12-10 15:00:00.152177+00\",\"msg\":\"1 row\"},{\"jobid\":6,\"runid\":10135,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 15:00:00.114619+00\",\"end_time\":\"2026-12-10 15:00:00.122084+00\",\"msg\":\"1 row\"},{\"jobid\":7,\"runid\":10139,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 15:00:00.113419+00\",\"end_time\":\"2026-12-10 15:00:00.254944+00\",\"msg\":\"1 row\"},{\"jobid\":6,\"runid\":10134,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:55:00.081564+00\",\"end_time\":\"2026-12-10 14:55:00.090677+00\",\"msg\":\"1 row\"},{\"jobid\":6,\"runid\":10133,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:50:00.087328+00\",\"end_time\":\"2026-12-10 14:50:00.096024+00\",\"msg\":\"1 row\"},{\"jobid\":6,\"runid\":10130,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:45:00.211091+00\",\"end_time\":\"2026-12-10 14:45:00.2195+00\",\"msg\":\"1 row\"},{\"jobid\":1,\"runid\":10131,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:45:00.210592+00\",\"end_time\":\"2026-12-10 14:45:00.2511+00\",\"msg\":\"1 row\"},{\"jobid\":7,\"runid\":10132,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:45:00.209617+00\",\"end_time\":\"2026-12-10 14:45:00.236241+00\",\"msg\":\"1 row\"},{\"jobid\":6,\"runid\":10129,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:40:00.082971+00\",\"end_time\":\"2026-12-10 14:40:00.091525+00\",\"msg\":\"1 row\"},{\"jobid\":6,\"runid\":10128,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:35:00.146973+00\",\"end_time\":\"2026-12-10 14:35:00.155072+00\",\"msg\":\"1 row\"},{\"jobid\":7,\"runid\":10127,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:30:00.119912+00\",\"end_time\":\"2026-12-10 14:30:00.281624+00\",\"msg\":\"1 row\"},{\"jobid\":1,\"runid\":10126,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:30:00.119327+00\",\"end_time\":\"2026-12-10 14:30:00.155727+00\",\"msg\":\"1 row\"},{\"jobid\":2,\"runid\":10125,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:30:00.117729+00\",\"end_time\":\"2026-12-10 14:30:00.154253+00\",\"msg\":\"1 row\"},{\"jobid\":6,\"runid\":10124,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:30:00.117214+00\",\"end_time\":\"2026-12-10 14:30:00.12667+00\",\"msg\":\"1 row\"},{\"jobid\":6,\"runid\":10123,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:25:00.382281+00\",\"end_time\":\"2026-12-10 14:25:00.401404+00\",\"msg\":\"1 row\"},{\"jobid\":6,\"runid\":10122,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:20:00.14707+00\",\"end_time\":\"2026-12-10 14:20:00.15321+00\",\"msg\":\"1 row\"},{\"jobid\":6,\"runid\":10119,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:15:00.259779+00\",\"end_time\":\"2026-12-10 14:15:00.275011+00\",\"msg\":\"1 row\"},{\"jobid\":1,\"runid\":10120,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:15:00.2581+00\",\"end_time\":\"2026-12-10 14:15:00.315515+00\",\"msg\":\"1 row\"},{\"jobid\":7,\"runid\":10121,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:15:00.254752+00\",\"end_time\":\"2026-12-10 14:15:00.417628+00\",\"msg\":\"1 row\"},{\"jobid\":6,\"runid\":10118,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:10:00.095597+00\",\"end_time\":\"2026-12-10 14:10:00.104235+00\",\"msg\":\"1 row\"},{\"jobid\":6,\"runid\":10117,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:05:00.113413+00\",\"end_time\":\"2026-12-10 14:05:00.125845+00\",\"msg\":\"1 row\"},{\"jobid\":3,\"runid\":10115,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:00:00.127649+00\",\"end_time\":\"2026-12-10 14:00:00.159549+00\",\"msg\":\"1 row\"},{\"jobid\":7,\"runid\":10116,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:00:00.118415+00\",\"end_time\":\"2026-12-10 14:00:00.331612+00\",\"msg\":\"1 row\"},{\"jobid\":1,\"runid\":10114,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:00:00.116951+00\",\"end_time\":\"2026-12-10 14:00:00.158058+00\",\"msg\":\"1 row\"},{\"jobid\":2,\"runid\":10113,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:00:00.116399+00\",\"end_time\":\"2026-12-10 14:00:00.160605+00\",\"msg\":\"1 row\"},{\"jobid\":6,\"runid\":10112,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:00:00.113915+00\",\"end_time\":\"2026-12-10 14:00:00.122744+00\",\"msg\":\"1 row\"},{\"jobid\":6,\"runid\":10111,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 13:55:00.115407+00\",\"end_time\":\"2026-12-10 13:55:00.125891+00\",\"msg\":\"1 row\"},{\"jobid\":6,\"runid\":10110,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 13:50:00.086187+00\",\"end_time\":\"2026-12-10 13:50:00.095075+00\",\"msg\":\"1 row\"},{\"jobid\":7,\"runid\":10109,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 13:45:00.113885+00\",\"end_time\":\"2026-12-10 13:45:00.140705+00\",\"msg\":\"1 row\"},{\"jobid\":6,\"runid\":10107,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 13:45:00.112817+00\",\"end_time\":\"2026-12-10 13:45:00.119659+00\",\"msg\":\"1 row\"},{\"jobid\":1,\"runid\":10108,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 13:45:00.11001+00\",\"end_time\":\"2026-12-10 13:45:00.146408+00\",\"msg\":\"1 row\"},{\"jobid\":6,\"runid\":10106,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 13:40:00.104497+00\",\"end_time\":\"2026-12-10 13:40:00.112034+00\",\"msg\":\"1 row\"},{\"jobid\":6,\"runid\":10105,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 13:35:00.223486+00\",\"end_time\":\"2026-12-10 13:35:00.243384+00\",\"msg\":\"1 row\"},{\"jobid\":1,\"runid\":10103,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 13:30:00.140207+00\",\"end_time\":\"2026-12-10 13:30:00.186008+00\",\"msg\":\"1 row\"},{\"jobid\":2,\"runid\":10102,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 13:30:00.139656+00\",\"end_time\":\"2026-12-10 13:30:00.183689+00\",\"msg\":\"1 row\"},{\"jobid\":6,\"runid\":10101,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 13:30:00.139075+00\",\"end_time\":\"2026-12-10 13:30:00.148143+00\",\"msg\":\"1 row\"},{\"jobid\":7,\"runid\":10104,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 13:30:00.135063+00\",\"end_time\":\"2026-12-10 13:30:00.327625+00\",\"msg\":\"1 row\"}]"
+ },
+ "job_run_details_10": {
+  "http": "201",
+  "raw": "[{\"jobid\":10,\"runid\":10080,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 12:30:00.148379+00\",\"end_time\":\"2026-12-10 12:30:00.260867+00\"},{\"jobid\":10,\"runid\":9937,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 06:30:00.135149+00\",\"end_time\":\"2026-12-10 06:30:00.271682+00\"},{\"jobid\":10,\"runid\":9796,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 00:30:00.130566+00\",\"end_time\":\"2026-12-10 00:30:00.268138+00\"}]"
+ },
+ "pgnet_total": {
+  "http": "201",
+  "raw": "[{\"n\":55,\"min_created\":\"2026-12-10 09:05:00.231758+00\",\"max_created\":\"2026-12-10 15:00:00.159555+00\"}]"
+ },
+ "pgnet_por_codigo": {
+  "http": "201",
+  "raw": "[{\"status_code\":null,\"n\":26},{\"status_code\":201,\"n\":14},{\"status_code\":200,\"n\":9},{\"status_code\":401,\"n\":6}]"
+ },
+ "pgnet_ultimas_6h": {
+  "http": "201",
+  "raw": "[{\"n\":54,\"n200\":9,\"n_null\":26,\"n503\":0,\"n401\":6,\"min_created\":\"2026-12-10 09:10:00.120176+00\",\"max_created\":\"2026-12-10 15:00:00.159555+00\"}]"
+ },
+ "pgnet_ultimas_2h": {
+  "http": "201",
+  "raw": "[{\"n\":14,\"n200\":0,\"n_null\":8,\"min_created\":\"2026-12-10 13:15:00.318144+00\",\"max_created\":\"2026-12-10 15:00:00.159555+00\"}]"
+ },
+ "pgnet_errores_recientes": {
+  "http": "201",
+  "raw": "[{\"id\":10074,\"status_code\":201,\"err\":\"\",\"created\":\"2026-12-10 15:00:00.159555+00\"},{\"id\":10073,\"status_code\":401,\"err\":\"\",\"created\":\"2026-12-10 15:00:00.159555+00\"},{\"id\":10072,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 15:00:00.159555+00\"},{\"id\":10071,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 14:45:00.256562+00\"},{\"id\":10070,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 14:30:00.163037+00\"},{\"id\":10069,\"status_code\":201,\"err\":\"\",\"created\":\"2026-12-10 14:30:00.163037+00\"},{\"id\":10068,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 14:15:00.321537+00\"},{\"id\":10067,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 14:00:00.1691+00\"},{\"id\":10066,\"status_code\":201,\"err\":\"\",\"created\":\"2026-12-10 14:00:00.1691+00\"},{\"id\":10065,\"status_code\":401,\"err\":\"\",\"created\":\"2026-12-10 14:00:00.1691+00\"},{\"id\":10064,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 13:45:00.150524+00\"},{\"id\":10063,\"status_code\":201,\"err\":\"\",\"created\":\"2026-12-10 13:30:00.193318+00\"},{\"id\":10062,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 13:30:00.193318+00\"},{\"id\":10061,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 13:15:00.318144+00\"},{\"id\":10060,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 13:00:00.170752+00\"}]"
+ },
+ "distribuidor_rotacion": {
+  "http": "201",
+  "raw": "[{\"proveedor\":\"gemini\",\"ref_destino\":\"axgivfmedgnyfktknmfl\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 00:30:00.130595+00\"},{\"proveedor\":\"gemini\",\"ref_destino\":\"cgogbodocwptbfftxjpc\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 00:30:00.130595+00\"},{\"proveedor\":\"gemini\",\"ref_destino\":\"dypqkmseafwhjzigkxrm\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 00:30:00.130595+00\"},{\"proveedor\":\"gemini\",\"ref_destino\":\"gsfqmrvjpeszasxyyelw\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 00:30:00.130595+00\"},{\"proveedor\":\"gemini\",\"ref_destino\":\"hwvznynuyxkxzvkzcuhn\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 00:30:00.130595+00\"},{\"proveedor\":\"gemini\",\"ref_destino\":\"nrlzomttwyrenjmbqlkj\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 00:30:00.130595+00\"},{\"proveedor\":\"gemini\",\"ref_destino\":\"oxnisuqycclgjkkkarma\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 00:30:00.130595+00\"},{\"proveedor\":\"gemini\",\"ref_destino\":\"prygdcqyvjdejjsdlafs\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 00:30:00.130595+00\"},{\"proveedor\":\"gemini\",\"ref_destino\":\"qayrfuuvwnbikesqyhwo\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 00:30:00.130595+00\"},{\"proveedor\":\"github\",\"ref_destino\":\"axgivfmedgnyfktknmfl\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 06:30:00.13518+00\"},{\"proveedor\":\"github\",\"ref_destino\":\"cgogbodocwptbfftxjpc\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 06:30:00.13518+00\"},{\"proveedor\":\"github\",\"ref_destino\":\"dypqkmseafwhjzigkxrm\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 06:30:00.13518+00\"},{\"proveedor\":\"github\",\"ref_destino\":\"gsfqmrvjpeszasxyyelw\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 06:30:00.13518+00\"},{\"proveedor\":\"github\",\"ref_destino\":\"hwvznynuyxkxzvkzcuhn\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 06:30:00.13518+00\"},{\"proveedor\":\"github\",\"ref_destino\":\"nrlzomttwyrenjmbqlkj\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 06:30:00.13518+00\"},{\"proveedor\":\"github\",\"ref_destino\":\"oxnisuqycclgjkkkarma\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 06:30:00.13518+00\"},{\"proveedor\":\"github\",\"ref_destino\":\"prygdcqyvjdejjsdlafs\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 06:30:00.13518+00\"},{\"proveedor\":\"github\",\"ref_destino\":\"qayrfuuvwnbikesqyhwo\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 06:30:00.13518+00\"},{\"proveedor\":\"groq\",\"ref_destino\":\"axgivfmedgnyfktknmfl\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-09 18:49:11.025695+00\"},{\"proveedor\":\"groq\",\"ref_destino\":\"cgogbodocwptbfftxjpc\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-09 18:49:11.025695+00\"},{\"proveedor\":\"groq\",\"ref_destino\":\"dypqkmseafwhjzigkxrm\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-09 18:49:11.025695+00\"},{\"proveedor\":\"groq\",\"ref_destino\":\"gsfqmrvjpeszasxyyelw\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-09 18:49:11.025695+00\"},{\"proveedor\":\"groq\",\"ref_destino\":\"hwvznynuyxkxzvkzcuhn\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-09 18:49:11.025695+00\"},{\"proveedor\":\"groq\",\"ref_destino\":\"nrlzomttwyrenjmbqlkj\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-09 18:49:11.025695+00\"},{\"proveedor\":\"groq\",\"ref_destino\":\"oxnisuqycclgjkkkarma\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-09 18:49:11.025695+00\"},{\"proveedor\":\"groq\",\"ref_destino\":\"prygdcqyvjdejjsdlafs\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-09 18:49:11.025695+00\"},{\"proveedor\":\"groq\",\"ref_destino\":\"qayrfuuvwnbikesqyhwo\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-09 18:49:11.025695+00\"},{\"proveedor\":\"hf\",\"ref_destino\":\"axgivfmedgnyfktknmfl\",\"envios_ok\":1,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 12:30:00.146509+00\"},{\"proveedor\":\"hf\",\"ref_destino\":\"cgogbodocwptbfftxjpc\",\"envios_ok\":1,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 12:30:00.146509+00\"},{\"proveedor\":\"hf\",\"ref_destino\":\"dypqkmseafwhjzigkxrm\",\"envios_ok\":1,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 12:30:00.146509+00\"},{\"proveedor\":\"hf\",\"ref_destino\":\"gsfqmrvjpeszasxyyelw\",\"envios_ok\":1,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 12:30:00.146509+00\"},{\"proveedor\":\"hf\",\"ref_destino\":\"hwvznynuyxkxzvkzcuhn\",\"envios_ok\":1,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 12:30:00.146509+00\"},{\"proveedor\":\"hf\",\"ref_destino\":\"nrlzomttwyrenjmbqlkj\",\"envios_ok\":1,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 12:30:00.146509+00\"},{\"proveedor\":\"hf\",\"ref_destino\":\"oxnisuqycclgjkkkarma\",\"envios_ok\":1,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 12:30:00.146509+00\"},{\"proveedor\":\"hf\",\"ref_destino\":\"prygdcqyvjdejjsdlafs\",\"envios_ok\":1,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 12:30:00.146509+00\"},{\"proveedor\":\"hf\",\"ref_destino\":\"qayrfuuvwnbikesqyhwo\",\"envios_ok\":1,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 12:30:00.146509+00\"}]"
+ },
+ "supa_ext_anon_nombres": {
+  "http": "200",
+  "nombres": [
+   "supa_ext_axgivfmedgnyfktknmfl_anon",
+   "supa_ext_cgogbodocwptbfftxjpc_anon",
+   "supa_ext_dypqkmseafwhjzigkxrm_anon",
+   "supa_ext_fzdyxgkmpazbrfrhwfdo_anon",
+   "supa_ext_gsfqmrvjpeszasxyyelw_anon",
+   "supa_ext_hwvznynuyxkxzvkzcuhn_anon",
+   "supa_ext_nrlzomttwyrenjmbqlkj_anon",
+   "supa_ext_oxnisuqycclgjkkkarma_anon",
+   "supa_ext_prygdcqyvjdejjsdlafs_anon",
+   "supa_ext_qayrfuuvwnbikesqyhwo_anon",
+   "supa_ext_qtmcbqsahdomgsxgsaxi_anon"
+  ]
+ },
+ "fecha_fin_utc": "2026-12-10T15:05:26.459849+00:00"
+}
