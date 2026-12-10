@@ -1,0 +1,11 @@
+{
+  "fecha": "2026-12-10T15:03:40.981876+00:00",
+  "modelo_probado": "llama-3.2-3b",
+  "http": "401",
+  "clave_sha256_prefix": "84c2870d3390",
+  "error": "Authentication failed",
+  "body_keys": [
+    "error",
+    "venice_request_id"
+  ]
+}
