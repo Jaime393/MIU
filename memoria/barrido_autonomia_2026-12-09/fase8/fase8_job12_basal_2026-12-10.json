@@ -1,0 +1,24 @@
+{
+ "fecha": "2026-12-10T17:50:28.277208+00:00",
+ "ref": "fepyzxwyneervidlybvi",
+ "corpus_busqueda_conteo": {
+  "http": "201",
+  "raw": "[{\"n\":3699,\"max_ts\":\"2026-12-10 12:00:00.18148+00\"}]"
+ },
+ "corpus_sync_estado_conteo": {
+  "http": "201",
+  "raw": "[{\"n\":1124,\"max_vista\":\"2026-12-10 12:00:00.18148+00\"}]"
+ },
+ "gossip_corpus_payloads": {
+  "http": "201",
+  "raw": "[{\"id\":9636,\"tipo\":\"corpus_sync_v2\",\"origen\":\"corpus_sync_v2\",\"payload\":{\"nuevas\":29,\"conflictos\":0,\"examinadas\":29},\"ts\":\"2026-12-10 00:00:00.151779+00\"},{\"id\":9766,\"tipo\":\"corpus_sync_v2\",\"origen\":\"corpus_sync_v2\",\"payload\":{\"nuevas\":29,\"conflictos\":0,\"examinadas\":29},\"ts\":\"2026-12-10 06:00:00.149392+00\"},{\"id\":9928,\"tipo\":\"corpus_sync_v2\",\"origen\":\"corpus_sync_v2\",\"payload\":{\"nuevas\":466,\"conflictos\":0,\"examinadas\":466},\"ts\":\"2026-12-10 12:00:00.18148+00\"}]"
+ },
+ "marcador_corpus_ts": {
+  "http": "201",
+  "raw": "[{\"clave\":\"_corpus_ts\",\"valor\":\"2026-12-10 12:00:00.19926+00\",\"updated_at\":\"2026-10-17 00:00:00.126465+00\"}]"
+ },
+ "relay_conteo": {
+  "http": "201",
+  "raw": "[{\"n\":1324}]"
+ }
+}
