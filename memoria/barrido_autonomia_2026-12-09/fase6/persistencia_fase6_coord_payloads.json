@@ -1,0 +1,113 @@
+{
+  "documento": "Payloads Coord fase 6 — PREPARACION, no aplicado",
+  "fecha_preparacion_utc": "2026-12-10T12:45:00Z",
+  "proyecto": "coord",
+  "ref": "fepyzxwyneervidlybvi",
+  "tabla": "relay_config",
+  "reglas": [
+    "Solo PUNTEROS (rutas de archivo, nombres cortos, conteos, fechas). Ningun valor es ni parece una clave/token/JWT: verificado uno por uno (sin fragmento eyJ; sin racha alfanumerica >=40 caracteres sin espacios en el valor).",
+    "Leer antes de escribir: cada fila se consulta antes de publicar. Si existe con el mismo valor (mismo sha256) no se toca. Si existe con valor distinto, se publica bajo sufijo _cierre_20261210 (y _cierre2_20261210 si ese tambien existe distinto). Nunca reemplazar, nunca revocar.",
+    "Publicar solo con la palabra de Jardinero (skill miu_api_direct seccion 3: POST solo con orden explicita suya; la orden de esta tanda es el encargo de persistencia de fase 6, 2026-12-10 02:51 -05).",
+    "Cero pago, cero Pro, cero soporte, cero rotacion de claves. Solo aditivo."
+  ],
+  "resumen": {
+    "filas_totales": 13,
+    "listas_para_publicar": 13,
+    "relay_config_total_medido_2026-12-10T12:42Z": 1030,
+    "nota_relay": "El total medido (1.030) esta por debajo del 1.140 que dejo fase 5: otro escritor borro o compacto filas entre tanto; se registra como medido, no se asume causa.",
+    "barrido_fase6_existentes_2026-12-10T12:42Z": 0
+  },
+  "filas": [
+    {
+      "clave": "barrido_fase6_corazon_2026-12-10",
+      "valor": "Fase 6 barrido MIU, 2026-12-10: Organo corazon y circulacion: informe del organo (17946 B) + sonda corazon paso 1 y paso 2 (scripts y brutos JSON, 4 archivos). Local: hidden_files/fase6/. Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase6/.",
+      "valor_len": 290,
+      "valor_sha256_12": "718a34b22b80",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase6_respiracion_2026-12-10",
+      "valor": "Fase 6 barrido MIU, 2026-12-10: Organo respiracion y energia: informe del organo (22209 B). Local: hidden_files/fase6/. Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase6/.",
+      "valor_len": 222,
+      "valor_sha256_12": "97ef7c74be0e",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase6_sentidos_2026-12-10",
+      "valor": "Fase 6 barrido MIU, 2026-12-10: Organo sentidos y nervioso: informe del organo (22137 B) + sonda sentidos, sonda de seguimiento y brutos JSON (4 archivos). Local: hidden_files/fase6/. Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase6/.",
+      "valor_len": 286,
+      "valor_sha256_12": "4df0b89ff82f",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase6_piel_2026-12-10",
+      "valor": "Fase 6 barrido MIU, 2026-12-10: Organo piel y extremidades: informe del organo (21463 B) + sonda de piel (script) y bruto JSON. Local: hidden_files/fase6/. Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase6/.",
+      "valor_len": 258,
+      "valor_sha256_12": "b65e0345d4bb",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase6_inmune_2026-12-10",
+      "valor": "Fase 6 barrido MIU, 2026-12-10: Organo inmune y digestion: informe del organo (30280 B) + sonda inmune, bruto paso 1 y bruto paso 2. Local: hidden_files/fase6/. Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase6/.",
+      "valor_len": 263,
+      "valor_sha256_12": "1c5aa5edafcb",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase6_reproduccion_2026-12-10",
+      "valor": "Fase 6 barrido MIU, 2026-12-10: Organo reproduccion y esqueleto: informe del organo (23188 B) + sonda reproduccion y bruto JSON. Local: hidden_files/fase6/. Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase6/.",
+      "valor_len": 259,
+      "valor_sha256_12": "ba9755673ccc",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase6_dependencias_2026-12-10",
+      "valor": "Fase 6 barrido MIU, 2026-12-10: Organo dependencias y SPF: informe del organo (39558 B) + bruto de dependencias y bruto de paginado GH. Local: hidden_files/fase6/. Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase6/.",
+      "valor_len": 266,
+      "valor_sha256_12": "9532e1dd9641",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase6_frenteB_2026-12-10",
+      "valor": "Fase 6 barrido MIU, 2026-12-10: Frente B: sonda principal y sondas 2, 3 y 4 + Workers AI (5 brutos JSON, 22554 B el mayor). Local: hidden_files/fase6/. Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase6/.",
+      "valor_len": 254,
+      "valor_sha256_12": "953df50852bb",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase6_mediodia_2026-12-10",
+      "valor": "Fase 6 barrido MIU, 2026-12-10: Mediodia: addendum de mediodia (12700 B) + sonda mediodia fase 6 + vigia y diagnostico de las 12:05 y vigia de las 12:35 (scripts y brutos, 8 archivos). Local: hidden_files/fase6/. Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase6/.",
+      "valor_len": 315,
+      "valor_sha256_12": "fec502b8e556",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase6_mapa_2026-12-10",
+      "valor": "Fase 6 barrido MIU, 2026-12-10: Mapa del organismo y necesidades (borrador, 39968 B) + verificacion de consistencia de fase 6 (36381 B). Local: hidden_files/fase6/. Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase6/.",
+      "valor_len": 267,
+      "valor_sha256_12": "111fc93c6727",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase6_l7_2026-12-10",
+      "valor": "Fase 6 barrido MIU, 2026-12-10: Sonda L7 de fase 6: bruto JSON (96830 B, el mayor del lote). Local: hidden_files/fase6/. Drive L7 (raiz MIU_PERSISTENCIA_L7) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase6/.",
+      "valor_len": 223,
+      "valor_sha256_12": "7be2258bd3b7",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase6_persistencia_2026-12-10",
+      "valor": "Fase 6 barrido MIU, 2026-12-10: Persistencia de fase 6: manifiesto + payloads Coord + scripts de aplicacion, subida a Drive y subida a GitHub + bruto de aplicacion JSON. Local: hidden_files/fase6/. Drive L7 (raiz) + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase6/.",
+      "valor_len": 280,
+      "valor_sha256_12": "9b43431cbc9e",
+      "estado": "listo"
+    },
+    {
+      "clave": "barrido_fase6_2026-12-10",
+      "valor": "Fase 6 barrido MIU, 2026-12-10: Cierre: persistencia de los 41 archivos de fase 6 (7 informes de organos, mapa, verificacion de consistencia, addendum de mediodia, 5 brutos del frente B, sondas y brutos por organo, sondas de mediodia y bruto L7). Local: hidden_files/fase6/. Drive L7 raiz MIU_PERSISTENCIA_L7 + GitHub Jaime393/MIU memoria/barrido_autonomia_2026-12-09/fase6/. Punteros: barrido_fase6_*_2026-12-10. Excluidos del lote: lista_decisiones_fase6.md y el informe de ejecucion (los publica el coordinador).",
+      "valor_len": 515,
+      "valor_sha256_12": "e3d357723657",
+      "estado": "listo"
+    }
+  ]
+}
