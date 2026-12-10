@@ -1,0 +1,40 @@
+{
+ "fecha": "2026-12-10T17:49:40.166750+00:00",
+ "ref": "fepyzxwyneervidlybvi",
+ "cron_job_10_12": {
+  "http": "201",
+  "raw": "[{\"jobid\":10,\"jobname\":\"distribuidor-coord-v2-6h\",\"schedule\":\"30 */6 * * *\",\"active\":true,\"command\":\"SELECT public.fn_distribuidor_coord_v2(NULL, NULL, false)\"},{\"jobid\":12,\"jobname\":\"corpus-sync-v2-6h\",\"schedule\":\"0 */6 * * *\",\"active\":true,\"command\":\"SELECT fn_corpus_sync_v2()\"}]"
+ },
+ "job_run_details_10_12": {
+  "http": "201",
+  "raw": "[{\"jobid\":10,\"runid\":10080,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 12:30:00.148379+00\",\"end_time\":\"2026-12-10 12:30:00.260867+00\",\"dur_s\":\"0.112488\",\"return_message\":\"1 row\"},{\"jobid\":12,\"runid\":10063,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 12:00:00.180836+00\",\"end_time\":\"2026-12-10 12:00:00.535434+00\",\"dur_s\":\"0.354598\",\"return_message\":\"1 row\"},{\"jobid\":10,\"runid\":9937,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 06:30:00.135149+00\",\"end_time\":\"2026-12-10 06:30:00.271682+00\",\"dur_s\":\"0.136533\",\"return_message\":\"1 row\"},{\"jobid\":12,\"runid\":9921,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 06:00:00.149346+00\",\"end_time\":\"2026-12-10 06:00:00.428724+00\",\"dur_s\":\"0.279378\",\"return_message\":\"1 row\"},{\"jobid\":10,\"runid\":9796,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 00:30:00.130566+00\",\"end_time\":\"2026-12-10 00:30:00.268138+00\",\"dur_s\":\"0.137572\",\"return_message\":\"1 row\"},{\"jobid\":12,\"runid\":9779,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 00:00:00.150424+00\",\"end_time\":\"2026-12-10 00:00:00.443074+00\",\"dur_s\":\"0.292650\",\"return_message\":\"1 row\"}]"
+ },
+ "job12_corpus_baseline": {
+  "http": "400",
+  "raw": "{\"message\":\"Failed to run sql query: ERROR:  42P01: relation \\\"corpus\\\" does not exist\\nLINE 1: SELECT count(*) AS n FROM corpus\\n                                  ^\\n\"}"
+ },
+ "job12_corpus_por_origen": {
+  "http": "400",
+  "raw": "{\"message\":\"Failed to run sql query: ERROR:  42P01: relation \\\"corpus\\\" does not exist\\nLINE 1: SELECT count(*) AS n, max(ts) AS max_ts FROM corpus\\n                                                     ^\\n\"}"
+ },
+ "tokens_estado_basal": {
+  "http": "201",
+  "raw": "[{\"clave\":\"groq_1\",\"estado\":\"muerto\",\"fallos_consecutivos\":109,\"ultimo_fallo\":null,\"ts\":\"2026-10-31 00:00:00+00\"},{\"clave\":\"groq_2\",\"estado\":\"muerto\",\"fallos_consecutivos\":109,\"ultimo_fallo\":null,\"ts\":\"2026-10-31 00:00:00+00\"},{\"clave\":\"groq_3\",\"estado\":\"muerto\",\"fallos_consecutivos\":109,\"ultimo_fallo\":null,\"ts\":\"2026-10-31 00:00:00+00\"},{\"clave\":\"groq_4\",\"estado\":\"muerto\",\"fallos_consecutivos\":109,\"ultimo_fallo\":null,\"ts\":\"2026-10-31 00:00:00+00\"},{\"clave\":\"groq_5\",\"estado\":\"muerto\",\"fallos_consecutivos\":109,\"ultimo_fallo\":null,\"ts\":\"2026-10-31 00:00:00+00\"},{\"clave\":\"groq_api_key_2\",\"estado\":\"muerto\",\"fallos_consecutivos\":109,\"ultimo_fallo\":null,\"ts\":\"2026-10-31 00:00:00+00\"},{\"clave\":\"groq_api_key_3\",\"estado\":\"muerto\",\"fallos_consecutivos\":109,\"ultimo_fallo\":null,\"ts\":\"2026-10-31 00:00:00+00\"},{\"clave\":\"groq_api_key_activo\",\"estado\":\"muerto\",\"fallos_consecutivos\":109,\"ultimo_fallo\":null,\"ts\":\"2026-10-31 00:00:00+00\"},{\"clave\":\"groq_key_2\",\"estado\":\"muerto\",\"fallos_consecutivos\":109,\"ultimo_fallo\":null,\"ts\":\"2026-10-31 00:00:00+00\"},{\"clave\":\"groq_key_3\",\"estado\":\"muerto\",\"fallos_consecutivos\":109,\"ultimo_fallo\":null,\"ts\":\"2026-10-31 00:00:00+00\"},{\"clave\":\"groq_key1\",\"estado\":\"muerto\",\"fallos_consecutivos\":109,\"ultimo_fallo\":null,\"ts\":\"2026-10-31 00:00:00+00\"},{\"clave\":\"groq_key3\",\"estado\":\"muerto\",\"fallos_consecutivos\":109,\"ultimo_fallo\":null,\"ts\":\"2026-10-31 00:00:00+00\"},{\"clave\":\"llm_groq_key_2\",\"estado\":\"muerto\",\"fallos_consecutivos\":110,\"ultimo_fallo\":\"2026-12-07 06:37:01+00\",\"ts\":\"2026-12-07 06:37:01+00\"},{\"clave\":\"llm_groq_key_3\",\"estado\":\"muerto\",\"fallos_consecutivos\":110,\"ultimo_fallo\":\"2026-12-07 06:37:01+00\",\"ts\":\"2026-12-07 06:37:01+00\"},{\"clave\":\"llm_groq_key_4\",\"estado\":\"muerto\",\"fallos_consecutivos\":109,\"ultimo_fallo\":null,\"ts\":\"2026-10-31 00:00:00+00\"},{\"clave\":\"llm_groq_key_5\",\"estado\":\"muerto\",\"fallos_consecutivos\":109,\"ultimo_fallo\":null,\"ts\":\"2026-10-31 00:00:00+00\"},{\"clave\":\"llm_venice_key17\",\"estado\":\"muerto\",\"fallos_consecutivos\":109,\"ultimo_fallo\":null,\"ts\":\"2026-10-31 00:00:00+00\"}]"
+ },
+ "resondeo_req_actual": {
+  "http": "201",
+  "raw": "[{\"clave\":\"resondeo_req_groq_api_key_3\",\"valor\":\"{\\\"ts\\\": \\\"2026-12-09T19:03:22.875307+00:00\\\", \\\"req\\\": 9729}\",\"updated_at\":\"2026-12-09 19:03:22.875307+00\"},{\"clave\":\"resondeo_req_groq_key3\",\"valor\":\"{\\\"ts\\\": \\\"2026-12-09T19:03:22.875307+00:00\\\", \\\"req\\\": 9730}\",\"updated_at\":\"2026-12-09 19:03:22.875307+00\"},{\"clave\":\"resondeo_req_llm_groq_key_4\",\"valor\":\"{\\\"ts\\\": \\\"2026-12-09T19:03:22.875307+00:00\\\", \\\"req\\\": 9731}\",\"updated_at\":\"2026-12-09 19:03:22.875307+00\"},{\"clave\":\"resondeo_req_llm_groq_key_5\",\"valor\":\"{\\\"ts\\\": \\\"2026-12-09T19:03:22.875307+00:00\\\", \\\"req\\\": 9732}\",\"updated_at\":\"2026-12-09 19:03:22.875307+00\"}]"
+ },
+ "veredictos_frente": {
+  "http": "201",
+  "raw": "[]"
+ },
+ "net_ventana": {
+  "http": "201",
+  "raw": "[{\"min_id\":10040,\"max_id\":10092,\"n\":53,\"min_created\":\"2026-12-10 12:00:00.245136+00\",\"max_created\":\"2026-12-10 17:45:00.14982+00\"}]"
+ },
+ "net_401_recientes": {
+  "http": "201",
+  "raw": "[{\"id\":10088,\"status_code\":401,\"err\":\"\",\"created\":\"2026-12-10 17:00:00.169696+00\"},{\"id\":10079,\"status_code\":401,\"err\":\"\",\"created\":\"2026-12-10 16:00:00.166872+00\"},{\"id\":10073,\"status_code\":401,\"err\":\"\",\"created\":\"2026-12-10 15:00:00.159555+00\"},{\"id\":10065,\"status_code\":401,\"err\":\"\",\"created\":\"2026-12-10 14:00:00.1691+00\"},{\"id\":10058,\"status_code\":401,\"err\":\"\",\"created\":\"2026-12-10 13:00:00.170752+00\"},{\"id\":10044,\"status_code\":401,\"err\":\"\",\"created\":\"2026-12-10 12:00:00.245136+00\"}]"
+ }
+}
