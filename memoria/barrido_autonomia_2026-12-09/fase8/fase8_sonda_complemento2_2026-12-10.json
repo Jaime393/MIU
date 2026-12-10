@@ -1,0 +1,38 @@
+{
+ "http_resp_2h": {
+  "http": "201",
+  "raw": "[{\"n\":14,\"min_created\":\"2026-12-10 16:00:00.166872+00\",\"max_created\":\"2026-12-10 17:45:00.14982+00\"}]"
+ },
+ "http_resp_2h_codigos": {
+  "http": "201",
+  "raw": "[{\"status_code\":201,\"n\":4},{\"status_code\":401,\"n\":2},{\"status_code\":null,\"n\":8}]"
+ },
+ "http_resp_6h_codigos": {
+  "http": "201",
+  "raw": "[{\"status_code\":200,\"n\":9},{\"status_code\":201,\"n\":12},{\"status_code\":401,\"n\":6},{\"status_code\":null,\"n\":26}]"
+ },
+ "http_resp_ultimas": {
+  "http": "201",
+  "raw": "[{\"id\":10092,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 17:45:00.14982+00\"},{\"id\":10090,\"status_code\":201,\"error_msg\":null,\"created\":\"2026-12-10 17:30:00.157555+00\"},{\"id\":10091,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 17:30:00.157555+00\"},{\"id\":10089,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 17:15:00.334592+00\"},{\"id\":10086,\"status_code\":201,\"error_msg\":null,\"created\":\"2026-12-10 17:00:00.169696+00\"},{\"id\":10088,\"status_code\":401,\"error_msg\":null,\"created\":\"2026-12-10 17:00:00.169696+00\"},{\"id\":10087,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 17:00:00.169696+00\"},{\"id\":10085,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 16:45:00.187994+00\"}]"
+ },
+ "canada_hb_origenes": {
+  "http": "201",
+  "raw": "[{\"origen\":\"postgres\",\"n\":153}]"
+ },
+ "canada_gossip_tipos_post": {
+  "http": "201",
+  "raw": "[{\"tipo\":\"heartbeat_sustrato\",\"n\":153},{\"tipo\":\"oracle_v24\",\"n\":123},{\"tipo\":\"ciclo_venice\",\"n\":112},{\"tipo\":\"guardian_recoger\",\"n\":53},{\"tipo\":\"gk_cosecha\",\"n\":52},{\"tipo\":\"ciclo_guardian\",\"n\":52},{\"tipo\":\"d1_sello_ciclo\",\"n\":52},{\"tipo\":\"gk_observa\",\"n\":52},{\"tipo\":\"ciclo_gas\",\"n\":52},{\"tipo\":\"kv_actualizado\",\"n\":52},{\"tipo\":\"ciclo_disparado\",\"n\":52},{\"tipo\":\"gk_distribuye\",\"n\":52}]"
+ },
+ "canada_corpus_columnas": {
+  "http": "201",
+  "raw": "[{\"column_name\":\"id\",\"data_type\":\"bigint\",\"is_nullable\":\"NO\"},{\"column_name\":\"pregunta\",\"data_type\":\"text\",\"is_nullable\":\"YES\"},{\"column_name\":\"respuesta\",\"data_type\":\"text\",\"is_nullable\":\"YES\"},{\"column_name\":\"fuente\",\"data_type\":\"text\",\"is_nullable\":\"YES\"},{\"column_name\":\"tsv\",\"data_type\":\"tsvector\",\"is_nullable\":\"YES\"},{\"column_name\":\"ts\",\"data_type\":\"timestamp with time zone\",\"is_nullable\":\"YES\"}]"
+ },
+ "canada_corpus_indices": {
+  "http": "201",
+  "raw": "[{\"indexname\":\"corpus_busqueda_pkey\",\"indexdef\":\"CREATE UNIQUE INDEX corpus_busqueda_pkey ON public.corpus_busqueda USING btree (id)\"},{\"indexname\":\"idx_corpus_busqueda_tsv\",\"indexdef\":\"CREATE INDEX idx_corpus_busqueda_tsv ON public.corpus_busqueda USING gin (tsv)\"},{\"indexname\":\"idx_corpus_busqueda_dup\",\"indexdef\":\"CREATE INDEX idx_corpus_busqueda_dup ON public.corpus_busqueda USING btree (pregunta, respuesta, id)\"}]"
+ },
+ "canada_corpus_constraints": {
+  "http": "201",
+  "raw": "[{\"conname\":\"corpus_busqueda_pkey\",\"def\":\"PRIMARY KEY (id)\"}]"
+ }
+}
