@@ -73,7 +73,7 @@ Total del lote: **348784 B en 42 archivos**.
 | Archivo | Tamaño (B) | md5 | blob sha | Drive id | GitHub commit |
 |---|---|---|---|---|---|
 | `persistencia_fase8_higiene.py` | 4078 | `24fa37812d022e7346fa3edd8eead07c` | `794a8db54bab4c6d7d9d87c649482dec8de2a842` | (ver §2/§3: se suben tras generar este manifiesto) | (ver §3) |
-| `persistencia_fase8_higiene_2026-12-10.json` | 4203 | `9102092519d312275d00fb3fd60b89d4` | `64b88aa2bc2337ee1f7ace6e5a85b13815c7520a` | (ver §2/§3: se suben tras generar este manifiesto) | (ver §3) |
+| `persistencia_fase8_higiene_2026-12-10.json` | 6600 | `56cb489397351e65679a7b86f1232718` | `cb2d4f907a1520982199d276d6ff9e2b1565b4e1` | (ver §2/§3: se suben tras generar este manifiesto) | (ver §3) |
 | `persistencia_fase8_drive_listar.py` | 1896 | `bccbf21c9f00daa5a75e44d16ac83b19` | `8eb67dbee15c2c37ca8dd8ed15030c4d90d1f1fb` | (ver §2/§3: se suben tras generar este manifiesto) | (ver §3) |
 | `persistencia_fase8_drive_subir.py` | 5378 | `4a3d66d133ea03acdebab2223f25d840` | `baf445aeeb48c296a71045022d19a8c73cdeb830` | (ver §2/§3: se suben tras generar este manifiesto) | (ver §3) |
 | `persistencia_fase8_drive_log_2026-12-10.jsonl` | 22308 | `db81252db1fbf9c7b6f3cd648972b97f` | `77623f6599c06a688b3826bf55fc89e315d8ff9a` | (ver §2/§3: se suben tras generar este manifiesto) | (ver §3) |
