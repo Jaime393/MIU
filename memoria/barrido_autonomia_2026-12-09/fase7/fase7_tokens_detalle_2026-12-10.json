@@ -1,0 +1,19 @@
+{
+ "fecha": "2026-12-10T15:02:37.445130+00:00",
+ "tokens_estado_todos": {
+  "http": "400",
+  "raw": "{\"message\":\"Failed to run sql query: ERROR:  42703: column \\\"muertos_confirmados\\\" does not exist\\nLINE 1: SELECT clave, estado, fallos_consecutivos, muertos_confirmados, ultimo_chequeo FROM tokens_estado ORDER BY clave\\n                                                   ^\\n\"}"
+ },
+ "tokens_estado_cols": {
+  "http": "201",
+  "raw": "[{\"column_name\":\"clave\",\"data_type\":\"text\"},{\"column_name\":\"tipo\",\"data_type\":\"text\"},{\"column_name\":\"estado\",\"data_type\":\"text\"},{\"column_name\":\"ultimo_ok\",\"data_type\":\"timestamp with time zone\"},{\"column_name\":\"ultimo_fallo\",\"data_type\":\"timestamp with time zone\"},{\"column_name\":\"fallos_consecutivos\",\"data_type\":\"integer\"},{\"column_name\":\"ts\",\"data_type\":\"timestamp with time zone\"},{\"column_name\":\"latencia_ms\",\"data_type\":\"integer\"}]"
+ },
+ "veredictos_frente_cols": {
+  "http": "201",
+  "raw": "[{\"column_name\":\"clave\",\"data_type\":\"text\"},{\"column_name\":\"frente\",\"data_type\":\"text\"},{\"column_name\":\"veredicto\",\"data_type\":\"text\"},{\"column_name\":\"codes\",\"data_type\":\"jsonb\"},{\"column_name\":\"ts\",\"data_type\":\"timestamp with time zone\"}]"
+ },
+ "fn_resondeo_def": {
+  "http": "201",
+  "raw": "[{\"def\":\"CREATE OR REPLACE FUNCTION public.fn_resondeo_excluidos()\\n RETURNS jsonb\\n LANGUAGE plpgsql\\n SECURITY DEFINER\\nAS $function$\\nDECLARE\\n  r record;\\n  v_nombre text;\\n  v_valor text;\\n  v_url text;\\n  v_req bigint;\\n  v_row jsonb;\\n  v_age interval;\\n  v_status int;\\n  v_timed_out bool;\\n  v_recogidos int := 0;\\n  v_despachados int := 0;\\n  v_probados int := 0;\\n  v_revividos int := 0;\\n  v_muertos int := 0;\\n  v_saltados int := 0;\\n  v_pendientes int := 0;\\n  v_detalle jsonb := '[]'::jsonb;\\nBEGIN\\n  -- FASE A: recoger respuestas pendientes\\n  FOR r IN SELECT clave, valor FROM public.relay_config WHERE clave LIKE 'resondeo_req_%' LOOP\\n    v_nombre := replace(r.clave, 'resondeo_req_', '');\\n    BEGIN\\n      v_row := r.valor::jsonb;\\n      v_req := (v_row->>'req')::bigint;\\n    EXCEPTION WHEN OTHERS THEN\\n      DELETE FROM public.relay_config WHERE clave = r.clave;\\n      v_saltados := v_saltados + 1;\\n      v_detalle := v_detalle || jsonb_build_object('clave', v_nombre, 'resultado', 'req_corrupto');\\n      CONTINUE;\\n    END;\\n    SELECT status_code, timed_out INTO v_status, v_timed_out\\n      FROM net._http_response WHERE id = v_req;\\n    IF NOT FOUND THEN\\n      v_age := now() - COALESCE((v_row->>'ts')::timestamptz, now());\\n      IF v_age > interval '14 days' THEN\\n        DELETE FROM public.relay_config WHERE clave = r.clave;\\n        UPDATE public.tokens_estado SET ts = now() WHERE clave = v_nombre;\\n        v_saltados := v_saltados + 1;\\n        v_detalle := v_detalle || jsonb_build_object('clave', v_nombre, 'r\"}]"
+ }
+}
