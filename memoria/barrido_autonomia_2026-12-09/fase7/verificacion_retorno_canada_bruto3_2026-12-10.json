@@ -1,0 +1,56 @@
+{
+ "fecha_inicio": "2026-12-10T15:41:40.168237+00:00",
+ "canada_corpus_hasta_e1": {
+  "http": "201",
+  "raw": "[{\"n\":48585}]"
+ },
+ "canada_corpus_duplicados": {
+  "http": "201",
+  "raw": "[{\"n_grupos_dup\":1737,\"filas_excedentes\":\"6785\"}]"
+ },
+ "canada_gossip_ventana_detalle": {
+  "http": "201",
+  "raw": "[{\"id\":237011,\"origen\":\"coord@pull\",\"tipo\":\"heartbeat\",\"ts\":\"2026-12-07 19:12:24.202+00\"},{\"id\":237096,\"origen\":\"coord@pull\",\"tipo\":\"heartbeat\",\"ts\":\"2026-12-07 19:12:24.202+00\"},{\"id\":237012,\"origen\":\"coord@pull\",\"tipo\":\"oracle_v24\",\"ts\":\"2026-12-07 19:13:04.221+00\"},{\"id\":237097,\"origen\":\"coord@pull\",\"tipo\":\"oracle_v24\",\"ts\":\"2026-12-07 19:13:04.221+00\"},{\"id\":237013,\"origen\":\"coord@pull\",\"tipo\":\"oracle_v24\",\"ts\":\"2026-12-07 19:18:09.859+00\"},{\"id\":237098,\"origen\":\"coord@pull\",\"tipo\":\"oracle_v24\",\"ts\":\"2026-12-07 19:18:09.859+00\"},{\"id\":237014,\"origen\":\"coord@pull\",\"tipo\":\"oracle_v24\",\"ts\":\"2026-12-07 19:23:14.711+00\"},{\"id\":237099,\"origen\":\"coord@pull\",\"tipo\":\"oracle_v24\",\"ts\":\"2026-12-07 19:23:14.711+00\"},{\"id\":237015,\"origen\":\"coord@pull\",\"tipo\":\"heartbeat\",\"ts\":\"2026-12-07 19:27:25.572+00\"},{\"id\":237100,\"origen\":\"coord@pull\",\"tipo\":\"heartbeat\",\"ts\":\"2026-12-07 19:27:25.572+00\"},{\"id\":237016,\"origen\":\"coord@pull\",\"tipo\":\"bcrp\",\"ts\":\"2026-12-07 19:27:53.181+00\"},{\"id\":237101,\"origen\":\"coord@pull\",\"tipo\":\"bcrp\",\"ts\":\"2026-12-07 19:27:53.181+00\"},{\"id\":237017,\"origen\":\"coord@pull\",\"tipo\":\"oracle_v24\",\"ts\":\"2026-12-07 19:28:19.14+00\"},{\"id\":237102,\"origen\":\"coord@pull\",\"tipo\":\"oracle_v24\",\"ts\":\"2026-12-07 19:28:19.14+00\"},{\"id\":236856,\"origen\":\"postgres\",\"tipo\":\"heartbeat_sustrato\",\"ts\":\"2026-12-07 19:30:00.464977+00\"},{\"id\":236860,\"origen\":\"postgres\",\"tipo\":\"heartbeat_sustrato\",\"ts\":\"2026-12-07 19:30:00.468617+00\"},{\"id\":236855,\"origen\":\"postgres\",\"tipo\":\"heartbeat_sustrato\",\"ts\":\"2026-12-07 19:30:00.469002+00\"},{\"id\":236857,\"origen\":\"postgres\",\"tipo\":\"heartbeat_sustrato\",\"ts\":\"2026-12-07 19:30:00.471813+00\"},{\"id\":236858,\"origen\":\"postgres\",\"tipo\":\"heartbeat_sustrato\",\"ts\":\"2026-12-07 19:30:00.478905+00\"},{\"id\":236859,\"origen\":\"postgres\",\"tipo\":\"heartbeat_sustrato\",\"ts\":\"2026-12-07 19:30:00.485372+00\"},{\"id\":236861,\"origen\":\"postgres\",\"tipo\":\"heartbeat_sustrato\",\"ts\":\"2026-12-07 19:30:00.569462+00\"},{\"id\":236862,\"origen\":\"postgres\",\"tipo\":\"heartbeat_sustrato\",\"ts\":\"2026-12-07 19:30:00.571819+00\"},{\"id\":236863,\"origen\":\"postgres\",\"tipo\":\"heartbeat_sustrato\",\"ts\":\"2026-12-07 19:30:00.744204+00\"},{\"id\":236864,\"origen\":\"telegram@miu-telegram\",\"tipo\":\"telegram_retroalimentacion\",\"ts\":\"2026-12-07 19:30:32.379626+00\"},{\"id\":236865,\"origen\":\"vigilante@auto\",\"tipo\":\"tokens_veredicto\",\"ts\":\"2026-12-07 19:31:09.009259+00\"},{\"id\":237018,\"origen\":\"coord@pull\",\"tipo\":\"oracle_v24\",\"ts\":\"2026-12-07 19:33:24.626+00\"},{\"id\":237103,\"origen\":\"coord@pull\",\"tipo\":\"oracle_v24\",\"ts\":\"2026-12-07 19:33:24.626+00\"},{\"id\":237019,\"origen\":\"coord@pull\",\"tipo\":\"oracle_v24\",\"ts\":\"2026-12-07 19:38:30.262+00\"},{\"id\":237104,\"origen\":\"coord@pull\",\"tipo\":\"oracle_v24\",\"ts\":\"2026-12-07 19:38:30.262+00\"},{\"id\":237020,\"origen\":\"coord@pull\",\"tipo\":\"heartbeat\",\"ts\":\"2026-12-07 19:42:33.105+00\"},{\"id\":237106,\"origen\":\"coord@pull\",\"tipo\":\"heartbeat\",\"ts\":\"2026-12-07 19:42:33.105+00\"},{\"id\":237021,\"origen\":\"coord@pull\",\"tipo\":\"oracle_v24\",\"ts\":\"2026-12-07 19:43:36.273+00\"},{\"id\":237107,\"origen\":\"coord@pull\",\"tipo\":\"oracle_v24\",\"ts\":\"2026-12-07 19:43:36.273+00\"},{\"id\":237022,\"origen\":\"coord@pull\",\"tipo\":\"oracle_v24\",\"ts\":\"2026-12-07 19:48:42.411+00\"},{\"id\":237108,\"origen\":\"coord@pull\",\"tipo\":\"oracle_v24\",\"ts\":\"2026-12-07 19:48:42.411+00\"},{\"id\":237023,\"origen\":\"coord@pull\",\"tipo\":\"oracle_v24\",\"ts\":\"2026-12-07 19:53:48.121+00\"},{\"id\":237109,\"origen\":\"coord@pull\",\"tipo\":\"oracle_v24\",\"ts\":\"2026-12-07 19:53:48.121+00\"},{\"id\":236888,\"origen\":\"postgres\",\"tipo\":\"heartbeat_sustrato\",\"ts\":\"2026-12-10 09:00:00.452277+00\"},{\"id\":236889,\"origen\":\"postgres\",\"tipo\":\"heartbeat_sustrato\",\"ts\":\"2026-12-10 09:00:00.466464+00\"},{\"id\":236890,\"origen\":\"postgres\",\"tipo\":\"heartbeat_sustrato\",\"ts\":\"2026-12-10 09:00:00.489889+00\"},{\"id\":236891,\"origen\":\"postgres\",\"tipo\":\"heartbeat_sustrato\",\"ts\":\"2026-12-10 09:00:00.493491+00\"},{\"id\":236892,\"origen\":\"postgres\",\"tipo\":\"heartbeat_sustrato\",\"ts\":\"2026-12-10 09:00:00.504286+00\"},{\"id\":236893,\"origen\":\"postgres\",\"tipo\":\"heartbeat_sustrato\",\"ts\":\"2026-12-10 09:00:00.50626+00\"},{\"id\":236894,\"origen\":\"postgres\",\"tipo\":\"heartbeat_sustrato\",\"ts\":\"2026-12-10 09:00:00.539236+00\"},{\"id\":236895,\"origen\":\"postgres\",\"tipo\":\"heartbeat_sustrato\",\"ts\":\"2026-12-10 09:00:00.600396+00\"},{\"id\":236896,\"origen\":\"postgres\",\"tipo\":\"heartbeat_sustrato\",\"ts\":\"2026-12-10 09:00:00.603181+00\"},{\"id\":236897,\"origen\":\"telegram@miu-telegram\",\"tipo\":\"telegram_retroalimentacion\",\"ts\":\"2026-12-10 09:00:31.606328+00\"},{\"id\":236898,\"origen\":\"vigilante@auto\",\"tipo\":\"tokens_veredicto\",\"ts\":\"2026-12-10 09:00:55.497697+00\"},{\"id\":236900,\"origen\":\"fn_d1_sello\",\"tipo\":\"d1_sello_ciclo\",\"ts\":\"2026-12-10 09:03:00.070779+00\"},{\"id\":236899,\"origen\":\"gk@auto\",\"tipo\":\"gk_cosecha\",\"ts\":\"2026-12-10 09:03:00.071979+00\"},{\"id\":236902,\"origen\":\"n8n-sql\",\"tipo\":\"heartbeat_n8n\",\"ts\":\"2026-12-10 09:05:00.232994+00\"},{\"id\":236904,\"origen\":\"gas-mesh\",\"tipo\":\"heartbeat_gas\",\"ts\":\"2026-12-10 09:05:00.235947+00\"},{\"id\":236901,\"origen\":\"j64-phi\",\"tipo\":\"phi_update\",\"ts\":\"2026-12-10 09:05:00.260387+00\"},{\"id\":236905,\"origen\":\"venice-rotator\",\"tipo\":\"ciclo_venice\",\"ts\":\"2026-12-10 09:05:00.302059+00\"},{\"id\":236903,\"origen\":\"fn_guardian_rutas_recoger\",\"tipo\":\"guardian_recoger\",\"ts\":\"2026-12-10 09:05:00.30904+00\"},{\"id\":236906,\"origen\":\"gk@auto\",\"tipo\":\"gk_distribuye\",\"ts\":\"2026-12-10 09:06:00.068878+00\"},{\"id\":236907,\"origen\":\"venice-nvidia-rotator\",\"tipo\":\"ciclo_venice\",\"ts\":\"2026-12-10 09:07:00.086365+00\"},{\"id\":236908,\"origen\":\"vigilante@auto\",\"tipo\":\"tokens_veredicto\",\"ts\":\"2026-12-10 09:07:17.248021+00\"},{\"id\":236909,\"origen\":\"fn_membrana_medir\",\"tipo\":\"membrana_parte\",\"ts\":\"2026-12-10 09:08:00.012852+00\"},{\"id\":236910,\"origen\":\"fran-oraculo-reader\",\"tipo\":\"fran_leido\",\"ts\":\"2026-12-10 09:10:00.132148+00\"},{\"id\":236911,\"origen\":\"gas-distribuidor-193\",\"tipo\":\"ciclo_gas\",\"ts\":\"2026-12-10 09:10:00.136169+00\"},{\"id\":236913,\"origen\":\"kv-cf-sql\",\"tipo\":\"kv_actualizado\",\"ts\":\"2026-12-10 09:10:00.139092+00\"},{\"id\":236915,\"origen\":\"ping-send\",\"tipo\":\"ping_batch_sent\",\"ts\":\"2026-12-10 09:10:00.139221+00\"},{\"id\":236917,\"origen\":\"guardian-resiliente\",\"tipo\":\"ciclo_guardian\",\"ts\":\"2026-12-10 09:10:00.140999+00\"},{\"id\":236916,\"origen\":\"gk@auto\",\"tipo\":\"gk_observa\",\"ts\":\"2026-12-10 09:10:00.146534+00\"},{\"id\":236912,\"origen\":\"maestro-cron\",\"tipo\":\"ciclo_disparado\",\"ts\":\"2026-12-10 09:10:00.14873+00\"},{\"id\":236914,\"origen\":\"fn_guardian_rutas\",\"tipo\":\"guardian_rutas_ciclo\",\"ts\":\"2026-12-10 09:10:00.17657+00\"},{\"id\":236920,\"origen\":\"fn_d1_sello\",\"tipo\":\"d1_sello_ciclo\",\"ts\":\"2026-12-10 09:13:00.371358+00\"},{\"id\":236919,\"origen\":\"gk@auto\",\"tipo\":\"gk_cosecha\",\"ts\":\"2026-12-10 09:13:00.372688+00\"},{\"id\":236921,\"origen\":\"venice-nvidia-rotator\",\"tipo\":\"ciclo_venice\",\"ts\":\"2026-12-10 09:14:00.046627+00\"}]"
+ },
+ "canada_gossip_ritmo_24h_precaida": {
+  "http": "201",
+  "raw": "[{\"n\":5387}]"
+ },
+ "canada_gossip_postretorno_ids": {
+  "http": "201",
+  "raw": "[{\"n\":1349,\"min_id\":236922,\"max_id\":238438}]"
+ },
+ "canada_relay_max_ts": {
+  "http": "201",
+  "raw": "[{\"max_ts\":\"2026-12-10 15:40:00.242687+00\",\"n\":3195,\"n_tras_retorno\":446}]"
+ },
+ "canada_job208_corridas": {
+  "http": "201",
+  "raw": "[{\"jobid\":208,\"runid\":361268,\"status\":\"succeeded\",\"return_message\":\"DO\",\"start_time\":\"2026-12-10 12:30:00.556404+00\",\"end_time\":\"2026-12-10 12:30:09.107021+00\"},{\"jobid\":208,\"runid\":359956,\"status\":\"succeeded\",\"return_message\":\"DO\",\"start_time\":\"2026-12-07 18:30:00.572526+00\",\"end_time\":\"2026-12-07 18:30:07.45212+00\"},{\"jobid\":208,\"runid\":358111,\"status\":\"succeeded\",\"return_message\":\"DO\",\"start_time\":\"2026-12-07 12:30:00.867987+00\",\"end_time\":\"2026-12-07 12:30:05.397424+00\"},{\"jobid\":208,\"runid\":356319,\"status\":\"succeeded\",\"return_message\":\"DO\",\"start_time\":\"2026-12-07 06:30:01.606276+00\",\"end_time\":\"2026-12-07 06:30:09.652804+00\"}]"
+ },
+ "canada_job228_corridas": {
+  "http": "201",
+  "raw": "[{\"jobid\":228,\"runid\":362174,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 15:25:00.24468+00\",\"end_time\":\"2026-12-10 15:25:00.345231+00\"},{\"jobid\":228,\"runid\":361870,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:25:00.299712+00\",\"end_time\":\"2026-12-10 14:25:00.429753+00\"},{\"jobid\":228,\"runid\":361564,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 13:25:00.307822+00\",\"end_time\":\"2026-12-10 13:25:00.437766+00\"}]"
+ },
+ "canada_job229_corridas": {
+  "http": "201",
+  "raw": "[{\"jobid\":229,\"runid\":362247,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 15:40:00.2214+00\",\"end_time\":\"2026-12-10 15:40:01.294285+00\"},{\"jobid\":229,\"runid\":361944,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:40:00.172182+00\",\"end_time\":\"2026-12-10 14:40:00.935834+00\"},{\"jobid\":229,\"runid\":361636,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 13:40:00.24574+00\",\"end_time\":\"2026-12-10 13:40:00.583339+00\"}]"
+ },
+ "coord_corpus_existe": {
+  "http": "201",
+  "raw": "[{\"table_name\":\"corpus_busqueda\"}]"
+ },
+ "coord_corpus_conteo": {
+  "http": "201",
+  "raw": "[{\"n\":3699}]"
+ },
+ "coord_gossip_corpus_sync_v2_hoy": {
+  "http": "201",
+  "raw": "[{\"id\":9928,\"ts\":\"2026-12-10 12:00:00.18148+00\",\"payload\":{\"nuevas\":466,\"conflictos\":0,\"examinadas\":466}},{\"id\":9766,\"ts\":\"2026-12-10 06:00:00.149392+00\",\"payload\":{\"nuevas\":29,\"conflictos\":0,\"examinadas\":29}},{\"id\":9636,\"ts\":\"2026-12-10 00:00:00.151779+00\",\"payload\":{\"nuevas\":29,\"conflictos\":0,\"examinadas\":29}}]"
+ },
+ "canada_gossip_corpus_sync_v2_hoy": {
+  "http": "201",
+  "raw": "[{\"n\":0}]"
+ },
+ "fecha_fin": "2026-12-10T15:42:29.326369+00:00"
+}
