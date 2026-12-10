@@ -1,0 +1,16 @@
+{
+ "fecha": "2026-12-10T07:55:49.135164+00:00",
+ "token_hallado": true,
+ "tokens_verify": {
+  "http": "200",
+  "body_inicio": "{\"result\":{\"id\":\"343489b70cef005edc15c741218c43cc\",\"status\":\"active\"},\"success\":true,\"errors\":[],\"messages\":[{\"code\":10000,\"message\":\"This API Token is valid and active\",\"type\":null}]}"
+ },
+ "graphql_workers_ai_24h": {
+  "http": "200",
+  "body_inicio": "{\"data\":null,\"errors\":[{\"message\":\"not authorized for that account\",\"path\":null,\"extensions\":{\"code\":\"authz\",\"timestamp\":\"2026-12-10T07:55:52.246271573Z\",\"ray_id\":\"a67ab093485a1891-SEA\"}}]}",
+  "ventana": [
+   "2026-12-09T07:55:50Z",
+   "2026-12-10T07:55:50Z"
+  ]
+ }
+}
