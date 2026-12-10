@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-10T08:19:02.628762+00:00",
+ "conteos": {
+  "http": "201",
+  "raw": "[{\"relay\":1144,\"gossip\":6266,\"gossip_max_ts\":\"2026-12-10 08:15:51.92934+00\",\"jobs_total\":12,\"jobs_active\":12}]"
+ },
+ "jobs_ultima": {
+  "http": "201",
+  "raw": "[{\"jobid\":1,\"jobname\":\"heartbeat-panteon\",\"active\":true},{\"jobid\":2,\"jobname\":\"reporte-canada\",\"active\":true},{\"jobid\":3,\"jobname\":\"ciclo-llm-1h\",\"active\":true},{\"jobid\":4,\"jobname\":\"sync-estado-6h\",\"active\":true},{\"jobid\":5,\"jobname\":\"corpus-push-12h\",\"active\":true},{\"jobid\":6,\"jobname\":\"vigia-retorno-canada\",\"active\":true},{\"jobid\":7,\"jobname\":\"deadman-p3\",\"active\":true},{\"jobid\":8,\"jobname\":\"deadman-p3-prueba-diaria\",\"active\":true},{\"jobid\":9,\"jobname\":\"medicion-semanal\",\"active\":true},{\"jobid\":10,\"jobname\":\"distribuidor-coord-v2-6h\",\"active\":true},{\"jobid\":11,\"jobname\":\"resondeo-excluidos-semanal\",\"active\":true},{\"jobid\":12,\"jobname\":\"corpus-sync-v2-6h\",\"active\":true}]"
+ },
+ "runs_ultimos": {
+  "http": "201",
+  "raw": "[{\"jobid\":6,\"runid\":9976,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 08:15:00.116239+00\"},{\"jobid\":7,\"runid\":9978,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 08:15:00.114982+00\"},{\"jobid\":6,\"runid\":9975,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 08:10:00.093732+00\"},{\"jobid\":6,\"runid\":9974,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 08:05:00.083572+00\"},{\"jobid\":7,\"runid\":9973,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 08:00:00.142795+00\"},{\"jobid\":3,\"runid\":9972,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 08:00:00.138291+00\"},{\"jobid\":6,\"runid\":9969,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 08:00:00.125722+00\"},{\"jobid\":6,\"runid\":9968,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 07:55:00.080269+00\"}]"
+ },
+ "vigia": {
+  "http": "201",
+  "raw": "[{\"clave\":\"heartbeat_estado\",\"valor\":\"VIVO: heartbeat con edad 00:01:56.588013\",\"updated_at\":\"2026-12-10 08:15:00.115013+00\"},{\"clave\":\"puente_estado\",\"valor\":\"VIVO: bridge_ts con edad 04:49:18.115013\",\"updated_at\":\"2026-12-10 08:15:00.115013+00\"},{\"clave\":\"pulso_v1_estado\",\"valor\":\"NO_SE: sin feeder (clave pulso_v1_ultima_fila ausente)\",\"updated_at\":\"2026-12-10 08:15:00.115013+00\"},{\"clave\":\"termux_estado\",\"valor\":\"SILENCIO: sin filas tipo=termux_heartbeat en toda la historia (POST 400, P11i pendiente)\",\"updated_at\":\"2026-12-10 08:15:00.115013+00\"},{\"clave\":\"vigia_canada_estado\",\"valor\":\"{\\\"ts\\\": \\\"2026-12-10T08:15:00.116267+00:00\\\", \\\"req\\\": 10003, \\\"fase\\\": \\\"sonda\\\", \\\"estado\\\": \\\"vigilando\\\"}\",\"updated_at\":\"2026-12-09 01:04:59.276122+00\"}]"
+ },
+ "heartbeat_24h": {
+  "http": "201",
+  "raw": "[{\"n\":93}]"
+ },
+ "termux_hist": {
+  "http": "201",
+  "raw": "[{\"n\":0}]"
+ },
+ "canada_serie": {
+  "http": "201",
+  "raw": "[{\"n\":0}]"
+ },
+ "sambanova_coord": {
+  "http": "201",
+  "raw": "[{\"n\":1}]"
+ },
+ "llm_counts": {
+  "http": "201",
+  "raw": "[{\"n\":149}]"
+ },
+ "net_retencion": {
+  "http": "201",
+  "raw": "[{\"n\":124,\"min_created\":\"2026-12-10 02:20:00.108017+00\",\"max_created\":\"2026-12-10 08:15:00.14382+00\"}]"
+ }
+}
