@@ -1,0 +1,24 @@
+{
+ "fecha": "2026-12-10T01:09:06.274814+00:00",
+ "ref": "fepyzxwyneervidlybvi",
+ "esquema_distribuidor_envios": {
+  "http": "201",
+  "raw": "[{\"column_name\":\"id\",\"data_type\":\"bigint\"},{\"column_name\":\"proveedor\",\"data_type\":\"text\"},{\"column_name\":\"ref_destino\",\"data_type\":\"text\"},{\"column_name\":\"request_id\",\"data_type\":\"bigint\"},{\"column_name\":\"encolado_ts\",\"data_type\":\"timestamp with time zone\"},{\"column_name\":\"estado\",\"data_type\":\"text\"},{\"column_name\":\"status_code\",\"data_type\":\"integer\"},{\"column_name\":\"verificado_ts\",\"data_type\":\"timestamp with time zone\"}]"
+ },
+ "marcador_last_completo": {
+  "http": "201",
+  "raw": "[{\"clave\":\"_dist_coord_v2_last\",\"valor\":\"12-10 00:30|prov=gemini|encolados=9|saltados=0|keys=23|ref=all|chequeo=ok: 0 faltantes|verif_prev ok=9 fallo=0 sin_resp_1h=0 aun_pendientes=0 | groq/axgivfmedgnyfktknmfl:ok(200);groq/cgogbodocwptbfftxjpc:ok(200);groq/dypqkmseafwhjzigkxrm:ok(200);groq/gsfqmrvjpeszasxyyelw:ok(200);groq/hwvznynuyxkxzvkzcuhn:ok(200);groq/nrlzomttwyrenjmbqlkj:ok(200);groq/oxnisuqycclgjkkkarma:ok(200);groq/prygdcqyvjdejjsdlafs:ok(200);groq/qayrfuuvwnbikesqyhwo:ok(200);\",\"updated_at\":\"2026-12-09 18:39:34.710972+00\"}]"
+ },
+ "job8_ultima_corrida": {
+  "http": "201",
+  "raw": "[]"
+ },
+ "job9_11_historial": {
+  "http": "201",
+  "raw": "[]"
+ },
+ "job_run_details_10_completo": {
+  "http": "201",
+  "raw": "[{\"jobid\":10,\"runid\":9796,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 00:30:00.130566+00\",\"end_time\":\"2026-12-10 00:30:00.268138+00\",\"return_message\":\"1 row\"}]"
+ }
+}
