@@ -1,0 +1,88 @@
+{
+  "fecha_utc": "2026-12-10T16:02:12Z",
+  "relay_config_total": 1358,
+  "claves_ok": 10,
+  "claves_totales": 10,
+  "resultados": [
+    {
+      "clave": "barrido_fase7_replica_2026-12-10",
+      "estado": "OK",
+      "valor_len": 411,
+      "valor_sha256_12": "b9eef40ca6cf",
+      "esperado_sha256_12": "b9eef40ca6cf",
+      "updated_at": "2026-12-10T15:59:03.24341+00:00"
+    },
+    {
+      "clave": "barrido_fase7_venice_2026-12-10",
+      "estado": "OK",
+      "valor_len": 375,
+      "valor_sha256_12": "7f43ff553562",
+      "esperado_sha256_12": "7f43ff553562",
+      "updated_at": "2026-12-10T15:59:05.756324+00:00"
+    },
+    {
+      "clave": "barrido_fase7_borradores_2026-12-10",
+      "estado": "OK",
+      "valor_len": 366,
+      "valor_sha256_12": "b386daca0e92",
+      "esperado_sha256_12": "b386daca0e92",
+      "updated_at": "2026-12-10T15:59:10.780255+00:00"
+    },
+    {
+      "clave": "barrido_fase7_canada_2026-12-10",
+      "estado": "OK",
+      "valor_len": 374,
+      "valor_sha256_12": "86072b708ea0",
+      "esperado_sha256_12": "86072b708ea0",
+      "updated_at": "2026-12-10T15:59:13.126532+00:00"
+    },
+    {
+      "clave": "barrido_fase7_vigilancia_2026-12-10",
+      "estado": "OK",
+      "valor_len": 389,
+      "valor_sha256_12": "c38888b89f87",
+      "esperado_sha256_12": "c38888b89f87",
+      "updated_at": "2026-12-10T15:59:25.615176+00:00"
+    },
+    {
+      "clave": "barrido_fase7_cierre_fase6_2026-12-10",
+      "estado": "OK",
+      "valor_len": 350,
+      "valor_sha256_12": "8e65bbbb0689",
+      "esperado_sha256_12": "8e65bbbb0689",
+      "updated_at": "2026-12-10T16:01:07.478907+00:00"
+    },
+    {
+      "clave": "barrido_fase7_consistencia_2026-12-10",
+      "estado": "OK",
+      "valor_len": 373,
+      "valor_sha256_12": "ee19d6f6a87b",
+      "esperado_sha256_12": "ee19d6f6a87b",
+      "updated_at": "2026-12-10T16:01:15.458796+00:00"
+    },
+    {
+      "clave": "barrido_fase7_l7_2026-12-10",
+      "estado": "OK",
+      "valor_len": 340,
+      "valor_sha256_12": "d5958342a6ae",
+      "esperado_sha256_12": "d5958342a6ae",
+      "updated_at": "2026-12-10T16:01:17.463825+00:00"
+    },
+    {
+      "clave": "barrido_fase7_persistencia_2026-12-10",
+      "estado": "OK",
+      "valor_len": 290,
+      "valor_sha256_12": "d33eced00478",
+      "esperado_sha256_12": "d33eced00478",
+      "updated_at": "2026-12-10T16:01:25.15822+00:00"
+    },
+    {
+      "clave": "barrido_fase7_2026-12-10",
+      "estado": "OK",
+      "valor_len": 481,
+      "valor_sha256_12": "af9dc31e373a",
+      "esperado_sha256_12": "af9dc31e373a",
+      "updated_at": "2026-12-10T16:01:27.297343+00:00"
+    }
+  ]
+}
