@@ -1,0 +1,77 @@
+{
+ "fecha_inicio_utc": "2026-12-10T15:05:55.966072+00:00",
+ "pat_http": "200",
+ "count_plano": {
+  "http": "201",
+  "raw": "[{\"n\":1106}]"
+ },
+ "count_1": {
+  "http": "201",
+  "raw": "[{\"n\":1144}]"
+ },
+ "count_clave": {
+  "http": "201",
+  "raw": "[{\"n\":1144}]"
+ },
+ "count_where_true": {
+  "http": "201",
+  "raw": "[{\"n\":1144}]"
+ },
+ "count_no_guion": {
+  "http": "201",
+  "raw": "[{\"n\":1115}]"
+ },
+ "reltuples": {
+  "http": "201",
+  "raw": "[{\"relname\":\"gossip_log\",\"est\":5973,\"relpages\":225},{\"relname\":\"relay_config\",\"est\":1106,\"relpages\":34}]"
+ },
+ "count_gossip_plano": {
+  "http": "201",
+  "raw": "[{\"n\":6497}]"
+ },
+ "count_distinct_clave": {
+  "http": "201",
+  "raw": "[{\"n\":1144}]"
+ },
+ "max_updated": {
+  "http": "201",
+  "raw": "[{\"max_upd\":\"2026-12-10 15:06:00.14983+00\",\"min_upd\":\"2026-09-30 02:53:14.083573+00\"}]"
+ },
+ "count_plano_repite": {
+  "http": "201",
+  "raw": "[{\"n\":1144}]"
+ },
+ "destinos_conteo": {
+  "axgi": {
+   "ref": "axgivfmedgnyfktknmfl",
+   "token_en_coord": false,
+   "ts_utc": "2026-12-10T15:06:53.931625+00:00"
+  },
+  "dypq": {
+   "ref": "dypqkmseafwhjzigkxrm",
+   "token_en_coord": false,
+   "ts_utc": "2026-12-10T15:06:54.606960+00:00"
+  },
+  "gsfq": {
+   "ref": "gsfqmrvjpeszasxyyelw",
+   "token_en_coord": false,
+   "ts_utc": "2026-12-10T15:06:55.430925+00:00"
+  },
+  "hwvz": {
+   "ref": "hwvznynuyxkxzvkzcuhn",
+   "token_en_coord": false,
+   "ts_utc": "2026-12-10T15:06:56.395820+00:00"
+  },
+  "nrlz": {
+   "ref": "nrlzomttwyrenjmbqlkj",
+   "token_en_coord": false,
+   "ts_utc": "2026-12-10T15:06:57.492762+00:00"
+  },
+  "qayr": {
+   "ref": "qayrfuuvwnbikesqyhwo",
+   "token_en_coord": false,
+   "ts_utc": "2026-12-10T15:06:58.397166+00:00"
+  }
+ },
+ "fecha_fin_utc": "2026-12-10T15:06:58.397209+00:00"
+}
