@@ -1,0 +1,32 @@
+{
+ "fecha": "2026-12-10T18:55:39.113641+00:00",
+ "ref": "fepyzxwyneervidlybvi",
+ "job_run_details_12": {
+  "http": "201",
+  "raw": "[{\"jobid\":12,\"runid\":10205,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 18:00:00.199153+00\",\"end_time\":\"2026-12-10 18:00:00.520961+00\",\"dur_s\":\"0.321808\",\"return_message\":\"1 row\"},{\"jobid\":12,\"runid\":10063,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 12:00:00.180836+00\",\"end_time\":\"2026-12-10 12:00:00.535434+00\",\"dur_s\":\"0.354598\",\"return_message\":\"1 row\"},{\"jobid\":12,\"runid\":9921,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 06:00:00.149346+00\",\"end_time\":\"2026-12-10 06:00:00.428724+00\",\"dur_s\":\"0.279378\",\"return_message\":\"1 row\"},{\"jobid\":12,\"runid\":9779,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 00:00:00.150424+00\",\"end_time\":\"2026-12-10 00:00:00.443074+00\",\"dur_s\":\"0.292650\",\"return_message\":\"1 row\"}]"
+ },
+ "gossip_corpus_1800": {
+  "http": "201",
+  "raw": "[{\"id\":10153,\"tipo\":\"corpus_sync_v2\",\"origen\":\"corpus_sync_v2\",\"payload\":{\"nuevas\":492,\"conflictos\":0,\"examinadas\":492},\"ts\":\"2026-12-10 18:00:00.199192+00\"}]"
+ },
+ "corpus_busqueda_despues": {
+  "http": "201",
+  "raw": "[{\"n\":4191,\"max_ts\":\"2026-12-10 18:00:00.199192+00\"}]"
+ },
+ "corpus_sync_estado_despues": {
+  "http": "201",
+  "raw": "[{\"n\":1608,\"max_vista\":\"2026-12-10 18:00:00.199192+00\"}]"
+ },
+ "marcador_corpus_ts_despues": {
+  "http": "201",
+  "raw": "[{\"clave\":\"_corpus_ts\",\"valor\":\"2026-12-10 12:00:00.19926+00\",\"updated_at\":\"2026-10-17 00:00:00.126465+00\"}]"
+ },
+ "relay_conteo_despues": {
+  "http": "201",
+  "raw": "[{\"n\":1096}]"
+ },
+ "corpus_busqueda_ultimas": {
+  "http": "201",
+  "raw": "[{\"id\":3702,\"pregunta\":\"relay config barrido_fase7_replica_2026-12-10\",\"fuente\":\"relay_config\",\"ts\":\"2026-12-10 18:00:00.199192+00\"},{\"id\":3703,\"pregunta\":\"relay config barrido_fase7_venice_2026-12-10\",\"fuente\":\"relay_config\",\"ts\":\"2026-12-10 18:00:00.199192+00\"},{\"id\":3704,\"pregunta\":\"relay config golden_groq_6217\",\"fuente\":\"relay_config\",\"ts\":\"2026-12-10 18:00:00.199192+00\"},{\"id\":3705,\"pregunta\":\"relay config golden_groq_5322\",\"fuente\":\"relay_config\",\"ts\":\"2026-12-10 18:00:00.199192+00\"},{\"id\":3706,\"pregunta\":\"relay config golden_groq_5320\",\"fuente\":\"relay_config\",\"ts\":\"2026-12-10 18:00:00.199192+00\"},{\"id\":3707,\"pregunta\":\"relay config golden_groq_5325\",\"fuente\":\"relay_config\",\"ts\":\"2026-12-10 18:00:00.199192+00\"},{\"id\":3708,\"pregunta\":\"relay config barrido_fase7_decisiones_2026-12-10\",\"fuente\":\"relay_config\",\"ts\":\"2026-12-10 18:00:00.199192+00\"},{\"id\":3709,\"pregunta\":\"relay config golden_groq_4892\",\"fuente\":\"relay_config\",\"ts\":\"2026-12-10 18:00:00.199192+00\"},{\"id\":3710,\"pregunta\":\"relay config heartbeat_estado\",\"fuente\":\"relay_config\",\"ts\":\"2026-12-10 18:00:00.199192+00\"},{\"id\":3729,\"pregunta\":\"relay config _sync_ts\",\"fuente\":\"relay_config\",\"ts\":\"2026-12-10 18:00:00.199192+00\"}]"
+ }
+}
