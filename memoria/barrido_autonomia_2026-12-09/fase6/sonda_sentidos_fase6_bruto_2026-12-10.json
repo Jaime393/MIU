@@ -1,0 +1,561 @@
+{
+ "fecha": "2026-12-10T07:53:43.894611+00:00",
+ "ref": "fepyzxwyneervidlybvi",
+ "sondas": {
+  "heartbeat_24h": {
+   "http": "206",
+   "n": 94
+  },
+  "heartbeat_ultimas12": {
+   "http": "200",
+   "rows": [
+    {
+     "id": 9795,
+     "ts": "2026-12-10T07:42:24.452+00:00",
+     "payload": "{\"nodo\":\"xavrL5\",\"phi\":\"39106.39\",\"ciclo\":\"27134\",\"mesh_count\":1037}"
+    },
+    {
+     "id": 9790,
+     "ts": "2026-12-10T07:27:14.034+00:00",
+     "payload": "{\"nodo\":\"xavrL5\",\"phi\":\"39106.39\",\"ciclo\":\"27134\",\"mesh_count\":1037}"
+    },
+    {
+     "id": 9786,
+     "ts": "2026-12-10T07:13:32.304+00:00",
+     "payload": "{\"nodo\":\"xavrL5\",\"phi\":\"39106.39\",\"ciclo\":\"27134\",\"mesh_count\":1037}"
+    },
+    {
+     "id": 9781,
+     "ts": "2026-12-10T06:57:21.048+00:00",
+     "payload": "{\"nodo\":\"xavrL5\",\"phi\":\"39106.39\",\"ciclo\":\"27134\",\"mesh_count\":1037}"
+    },
+    {
+     "id": 9777,
+     "ts": "2026-12-10T06:42:15.263+00:00",
+     "payload": "{\"nodo\":\"xavrL5\",\"phi\":\"39106.39\",\"ciclo\":\"27134\",\"mesh_count\":1037}"
+    },
+    {
+     "id": 9773,
+     "ts": "2026-12-10T06:27:17.403+00:00",
+     "payload": "{\"nodo\":\"xavrL5\",\"phi\":\"39106.39\",\"ciclo\":\"27134\",\"mesh_count\":1037}"
+    },
+    {
+     "id": 9769,
+     "ts": "2026-12-10T06:12:16.56+00:00",
+     "payload": "{\"nodo\":\"xavrL5\",\"phi\":\"39106.39\",\"ciclo\":\"27134\",\"mesh_count\":1037}"
+    },
+    {
+     "id": 9763,
+     "ts": "2026-12-10T05:57:14.622+00:00",
+     "payload": "{\"nodo\":\"xavrL5\",\"phi\":\"39106.39\",\"ciclo\":\"27134\",\"mesh_count\":1037}"
+    },
+    {
+     "id": 9759,
+     "ts": "2026-12-10T05:42:21.208+00:00",
+     "payload": "{\"nodo\":\"xavrL5\",\"phi\":\"39106.39\",\"ciclo\":\"27134\",\"mesh_count\":1037}"
+    },
+    {
+     "id": 9754,
+     "ts": "2026-12-10T05:27:15.441+00:00",
+     "payload": "{\"nodo\":\"xavrL5\",\"phi\":\"39106.39\",\"ciclo\":\"27134\",\"mesh_count\":1038}"
+    },
+    {
+     "id": 9744,
+     "ts": "2026-12-10T05:13:39.067+00:00",
+     "payload": "{\"nodo\":\"xavrL5\",\"phi\":\"39106.39\",\"ciclo\":\"27134\",\"mesh_count\":1037}"
+    },
+    {
+     "id": 9740,
+     "ts": "2026-12-10T04:57:41.694+00:00",
+     "payload": "{\"nodo\":\"xavrL5\",\"phi\":\"39106.39\",\"ciclo\":\"27134\",\"mesh_count\":1037}"
+    }
+   ]
+  },
+  "heartbeat_gaps_s": [
+   910,
+   822,
+   971,
+   906,
+   898,
+   901,
+   902,
+   893,
+   906,
+   816,
+   957
+  ],
+  "heartbeat_payload_ultimas3": {
+   "http": "200",
+   "rows": [
+    {
+     "id": 9795,
+     "ts": "2026-12-10T07:42:24.452+00:00",
+     "payload": "{\"nodo\":\"xavrL5\",\"phi\":\"39106.39\",\"ciclo\":\"27134\",\"mesh_count\":1037}"
+    },
+    {
+     "id": 9790,
+     "ts": "2026-12-10T07:27:14.034+00:00",
+     "payload": "{\"nodo\":\"xavrL5\",\"phi\":\"39106.39\",\"ciclo\":\"27134\",\"mesh_count\":1037}"
+    },
+    {
+     "id": 9786,
+     "ts": "2026-12-10T07:13:32.304+00:00",
+     "payload": "{\"nodo\":\"xavrL5\",\"phi\":\"39106.39\",\"ciclo\":\"27134\",\"mesh_count\":1037}"
+    }
+   ]
+  },
+  "savia_bridge_24h": {
+   "http": "206",
+   "n": 2
+  },
+  "savia_bridge_ultimas8": {
+   "http": "200",
+   "rows": [
+    {
+     "id": 9712,
+     "ts": "2026-12-10T03:25:42+00:00",
+     "origen": "github-action"
+    },
+    {
+     "id": 9393,
+     "ts": "2026-12-09T11:47:44+00:00",
+     "origen": "github-action"
+    }
+   ]
+  },
+  "savia_bridge_total": {
+   "http": "206",
+   "n": 2
+  },
+  "termux_silencio_total": {
+   "http": "206",
+   "n": 54
+  },
+  "termux_silencio_24h": {
+   "http": "206",
+   "n": 54
+  },
+  "puente_silencio_total": {
+   "http": "206",
+   "n": 14
+  },
+  "puente_silencio_24h": {
+   "http": "206",
+   "n": 14
+  },
+  "termux_heartbeat_total": {
+   "http": "200",
+   "n": 0
+  },
+  "termux_heartbeat_24h": {
+   "http": "200",
+   "n": 0
+  },
+  "pulso_total": {
+   "http": "206",
+   "n": 14
+  },
+  "pulso_24h": {
+   "http": "206",
+   "n": 9
+  },
+  "deadman_alerta_total": {
+   "http": "200",
+   "n": 0
+  },
+  "deadman_alerta_24h": {
+   "http": "200",
+   "n": 0
+  },
+  "heartbeat_vigia_prueba_total": {
+   "http": "200",
+   "n": 0
+  },
+  "heartbeat_vigia_prueba_24h": {
+   "http": "200",
+   "n": 0
+  },
+  "termux_silencio_ultimas12": {
+   "http": "200",
+   "rows": [
+    {
+     "id": 9796,
+     "ts": "2026-12-10T07:45:00.115145+00:00",
+     "origen": "deadman-p3"
+    },
+    {
+     "id": 9792,
+     "ts": "2026-12-10T07:30:00.101659+00:00",
+     "origen": "deadman-p3"
+    },
+    {
+     "id": 9787,
+     "ts": "2026-12-10T07:15:00.113038+00:00",
+     "origen": "deadman-p3"
+    },
+    {
+     "id": 9783,
+     "ts": "2026-12-10T07:00:00.123899+00:00",
+     "origen": "deadman-p3"
+    },
+    {
+     "id": 9778,
+     "ts": "2026-12-10T06:45:00.219731+00:00",
+     "origen": "deadman-p3"
+    },
+    {
+     "id": 9774,
+     "ts": "2026-12-10T06:30:00.149774+00:00",
+     "origen": "deadman-p3"
+    },
+    {
+     "id": 9770,
+     "ts": "2026-12-10T06:15:00.116846+00:00",
+     "origen": "deadman-p3"
+    },
+    {
+     "id": 9765,
+     "ts": "2026-12-10T06:00:00.146495+00:00",
+     "origen": "deadman-p3"
+    },
+    {
+     "id": 9761,
+     "ts": "2026-12-10T05:45:00.113011+00:00",
+     "origen": "deadman-p3"
+    },
+    {
+     "id": 9756,
+     "ts": "2026-12-10T05:30:00.103206+00:00",
+     "origen": "deadman-p3"
+    },
+    {
+     "id": 9745,
+     "ts": "2026-12-10T05:15:00.159736+00:00",
+     "origen": "deadman-p3"
+    },
+    {
+     "id": 9741,
+     "ts": "2026-12-10T05:00:00.128392+00:00",
+     "origen": "deadman-p3"
+    }
+   ]
+  },
+  "termux_silencio_gaps_s": [
+   900,
+   900,
+   900,
+   900,
+   900,
+   900,
+   900,
+   900,
+   900,
+   900,
+   900
+  ],
+  "puente_silencio_ultimas6": {
+   "http": "200",
+   "rows": [
+    {
+     "id": 9708,
+     "ts": "2026-12-10T03:15:00.106031+00:00",
+     "origen": "deadman-p3"
+    },
+    {
+     "id": 9703,
+     "ts": "2026-12-10T03:00:00.1398+00:00",
+     "origen": "deadman-p3"
+    },
+    {
+     "id": 9695,
+     "ts": "2026-12-10T02:45:00.114624+00:00",
+     "origen": "deadman-p3"
+    },
+    {
+     "id": 9689,
+     "ts": "2026-12-10T02:30:00.094243+00:00",
+     "origen": "deadman-p3"
+    },
+    {
+     "id": 9684,
+     "ts": "2026-12-10T02:15:00.10309+00:00",
+     "origen": "deadman-p3"
+    },
+    {
+     "id": 9679,
+     "ts": "2026-12-10T02:00:00.141527+00:00",
+     "origen": "deadman-p3"
+    }
+   ]
+  },
+  "pulso_ultimas5": {
+   "http": "200",
+   "rows": [
+    {
+     "id": 9749,
+     "ts": "2026-12-10T05:18:33.336439+00:00",
+     "origen": "gossip-anonimo"
+    },
+    {
+     "id": 9748,
+     "ts": "2026-12-10T05:18:32.969176+00:00",
+     "origen": "gossip-anonimo"
+    },
+    {
+     "id": 9747,
+     "ts": "2026-12-10T05:18:32.620875+00:00",
+     "origen": "gossip-anonimo"
+    },
+    {
+     "id": 9730,
+     "ts": "2026-12-10T04:20:53.455258+00:00",
+     "origen": "gossip-anonimo"
+    },
+    {
+     "id": 9521,
+     "ts": "2026-12-09T19:15:53.775053+00:00",
+     "origen": "gossip-anonimo"
+    }
+   ]
+  },
+  "gossip_total": {
+   "http": "206",
+   "n": 6256
+  },
+  "gossip_ultimas5": {
+   "http": "200",
+   "rows": [
+    {
+     "id": 9798,
+     "ts": "2026-12-10T07:45:53.394816+00:00",
+     "tipo": "vigia_silencio",
+     "origen": "miu-vigia-silencio"
+    },
+    {
+     "id": 9797,
+     "ts": "2026-12-10T07:45:47.804+00:00",
+     "tipo": "oracle_v24",
+     "origen": null
+    },
+    {
+     "id": 9796,
+     "ts": "2026-12-10T07:45:00.115145+00:00",
+     "tipo": "termux_silencio",
+     "origen": "deadman-p3"
+    },
+    {
+     "id": 9795,
+     "ts": "2026-12-10T07:42:24.452+00:00",
+     "tipo": "heartbeat",
+     "origen": null
+    },
+    {
+     "id": 9794,
+     "ts": "2026-12-10T07:31:57.64+00:00",
+     "tipo": "oracle_v24",
+     "origen": null
+    }
+   ]
+  },
+  "ultimas24h": {
+   "http": "200",
+   "n_leidas": 461,
+   "tipos": {
+    "vigia_silencio": 87,
+    "oracle_v24": 115,
+    "termux_silencio": 54,
+    "heartbeat": 94,
+    "bcrp": 12,
+    "corpus_sync_v2": 4,
+    "latido": 10,
+    "ejecutor-tareas": 2,
+    "pulso": 9,
+    "savia_bridge": 2,
+    "oracle_cableado": 2,
+    "puente_silencio": 14,
+    "observabilidad_estado": 1,
+    "observabilidad": 2,
+    "github-bridge": 3,
+    "navegador_resultado": 43,
+    "tg_webhook_audit": 1,
+    "bot_audit": 1,
+    "beacons-v221": 1,
+    "resondeo_excluidos": 1,
+    "medicion_semanal": 2,
+    "metricas_eficiencia": 1
+   },
+   "origenes": {
+    "miu-vigia-silencio": 87,
+    "null": 221,
+    "deadman-p3": 68,
+    "corpus_sync_v2": 4,
+    "pulso-v1": 10,
+    "gossip-anonimo": 19,
+    "github-action": 3,
+    "github-action-cablear": 2,
+    "navegador@cloudflare": 7,
+    "gh-tg-webhook-register": 1,
+    "navegador@github-actions": 36,
+    "fn_resondeo_excluidos": 1,
+    "pg_cron-medicion-semanal": 2
+   },
+   "ts_min": "2026-12-09T07:53:38.616+00:00",
+   "ts_max": "2026-12-10T07:45:53.394816+00:00"
+  },
+  "relay_claves_estado": {
+   "http": "200",
+   "rows": [
+    {
+     "clave": "_dist_coord_v2_cursor",
+     "valor": "hf|2026-12-10 06:30 UTC",
+     "updated_at": "2026-12-09T18:39:34.710972+00:00"
+    },
+    {
+     "clave": "_dist_coord_v2_last",
+     "valor": "12-10 06:30|prov=github|encolados=9|saltados=0|keys=21|ref=all|chequeo=ok: 0 faltantes|verif_prev ok=9 fallo=0 sin_resp_1h=0 aun_pendientes=0 | gemini/axgivfmedgnyfktknmfl:ok(200);gemini/cgogbodocwptbfftxjpc:ok(200);gemini/dypqkmseafwhjzigkxrm:ok(200);gemini/gsfqmrvjpeszasxyyelw:ok(200);gemini/hwvznynuyxkxzvkzcuhn:ok(200);gemini/nrlzomttwyrenjmbqlkj:ok(200);gemini/oxnisuqycclgjkkkarma:ok(200);gemini/prygdcqyvjdejjsdlafs:ok(200);gemini/qayrfuuvwnbikesqyhwo:ok(200);",
+     "updated_at": "2026-12-09T18:39:34.710972+00:00"
+    },
+    {
+     "clave": "_supa_ext_faltantes",
+     "valor": "ninguna|2026-12-10 06:30 UTC",
+     "updated_at": "2026-12-09T18:39:34.710972+00:00"
+    },
+    {
+     "clave": "bridge_ts",
+     "valor": "2026-12-10T03:25:42Z",
+     "updated_at": "2026-12-09T11:47:47.189717+00:00"
+    },
+    {
+     "clave": "heartbeat_estado",
+     "valor": "VIVO: heartbeat con edad 00:02:35.663145",
+     "updated_at": "2026-12-10T07:45:00.115145+00:00"
+    },
+    {
+     "clave": "medicion_semanal_ultima",
+     "valor": "{\"avisos\": [], \"frenos\": [], \"medido_en\": \"2026-12-09T18:39:54.513723+00:00\", \"semana_id\": \"2026-W50\", \"proyectos_ok\": 1, \"pg_net_en_coord\": true, \"proyectos_error\": 10}",
+     "updated_at": "2026-12-09T18:39:54.513723+00:00"
+    },
+    {
+     "clave": "puente_estado",
+     "valor": "VIVO: bridge_ts con edad 04:19:18.115145",
+     "updated_at": "2026-12-10T07:45:00.115145+00:00"
+    },
+    {
+     "clave": "pulso_v1_estado",
+     "valor": "NO_SE: sin feeder (clave pulso_v1_ultima_fila ausente)",
+     "updated_at": "2026-12-10T07:45:00.115145+00:00"
+    },
+    {
+     "clave": "termux_estado",
+     "valor": "SILENCIO: sin filas tipo=termux_heartbeat en toda la historia (POST 400, P11i pendiente)",
+     "updated_at": "2026-12-10T07:45:00.115145+00:00"
+    },
+    {
+     "clave": "vigia_canada_estado",
+     "valor": "{\"ts\": \"2026-12-10T07:50:00.084333+00:00\", \"req\": 9995, \"fase\": \"sonda\", \"estado\": \"vigilando\"}",
+     "updated_at": "2026-12-09T01:04:59.276122+00:00"
+    },
+    {
+     "clave": "vigilante_claves_cursor",
+     "valor": "{\"indice\": 0, \"total\": 187, \"ultima_corrida\": \"rehogado-coord-2026-12-09\", \"vuelta_completa\": true, \"ts\": \"2026-12-09T19:03:45.871784+00:00\", \"nota\": \"Estado re-hogado desde Canada (caida 2026-12-07). Ultima vuelta completa conocida en Canada: 2026-12-02 ~20:21 UTC, 187 unidades (frente28). El cursor exacto de Canada al caer es NO SE; la vuelta se reinicia desde 0.\"}",
+     "updated_at": "2026-12-09T19:03:47.537044+00:00"
+    }
+   ]
+  },
+  "relay_total": {
+   "http": "206",
+   "n": 1144
+  },
+  "vigilante_a": {
+   "http": "200",
+   "body": "{\"ok\":true,\"nodo\":\"miu-vigilante\",\"version\":\"3.4\",\"ultima_vuelta\":{\"corrida_id\":\"vigilante-202612071630\",\"unidades_totales\":481,\"vivos\":1,\"muertos\":0,\"sin_veredicto\":0,\"muertos_nombres\":[],\"por_proveedor\":{\"vercel\":{\"probadas\":1,\"vivos\":1,\"muertos\":0,\"sin_veredicto\":0}},\"excluidos_muertos\":9,\"unidades_antes_exclusion\":487,\"ts\":\"2026-12-07T16:30:41.659Z\"}}"
+  },
+  "vigilante_b": {
+   "http": "200",
+   "body": "{\"ok\":true,\"nodo\":\"miu-vigilante\",\"version\":\"3.4\",\"ultima_vuelta\":{\"corrida_id\":\"vigilante-202612071630\",\"unidades_totales\":481,\"vivos\":1,\"muertos\":0,\"sin_veredicto\":0,\"muertos_nombres\":[],\"por_proveedor\":{\"vercel\":{\"probadas\":1,\"vivos\":1,\"muertos\":0,\"sin_veredicto\":0}},\"excluidos_muertos\":9,\"unidades_antes_exclusion\":487,\"ts\":\"2026-12-07T16:30:41.659Z\"}}"
+  },
+  "gh_runs_miu-ecosistema": {
+   "http": "200",
+   "ratelimit_remaining": "53",
+   "total_count": null,
+   "n_leidos": 0
+  },
+  "gh_runs_MIU": {
+   "http": "200",
+   "ratelimit_remaining": "55",
+   "total_count": null,
+   "n_leidos": 0
+  }
+ },
+ "pat_hallado": true,
+ "mgmt": {
+  "cron_job_todos": {
+   "http": "201",
+   "raw": "[{\"jobid\":1,\"jobname\":\"heartbeat-panteon\",\"schedule\":\"*/15 * * * *\",\"active\":true},{\"jobid\":2,\"jobname\":\"reporte-canada\",\"schedule\":\"*/30 * * * *\",\"active\":true},{\"jobid\":3,\"jobname\":\"ciclo-llm-1h\",\"schedule\":\"0 * * * *\",\"active\":true},{\"jobid\":4,\"jobname\":\"sync-estado-6h\",\"schedule\":\"0 */6 * * *\",\"active\":true},{\"jobid\":5,\"jobname\":\"corpus-push-12h\",\"schedule\":\"0 */12 * * *\",\"active\":true},{\"jobid\":6,\"jobname\":\"vigia-retorno-canada\",\"schedule\":\"*/5 * * * *\",\"active\":true},{\"jobid\":7,\"jobname\":\"deadman-p3\",\"schedule\":\"*/15 * * * *\",\"active\":true},{\"jobid\":8,\"jobname\":\"deadman-p3-prueba-diaria\",\"schedule\":\"0 12 * * *\",\"active\":true},{\"jobid\":9,\"jobname\":\"medicion-semanal\",\"schedule\":\"0 6 * * 0\",\"active\":true},{\"jobid\":10,\"jobname\":\"distribuidor-coord-v2-6h\",\"schedule\":\"30 */6 * * *\",\"active\":true},{\"jobid\":11,\"jobname\":\"resondeo-excluidos-semanal\",\"schedule\":\"0 5 * * 0\",\"active\":true},{\"jobid\":12,\"jobname\":\"corpus-sync-v2-6h\",\"schedule\":\"0 */6 * * *\",\"active\":true}]"
+  },
+  "job_run_details_10": {
+   "http": "201",
+   "raw": "[{\"jobid\":10,\"runid\":9937,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 06:30:00.135149+00\",\"end_time\":\"2026-12-10 06:30:00.271682+00\",\"msg\":\"1 row\"},{\"jobid\":10,\"runid\":9796,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 00:30:00.130566+00\",\"end_time\":\"2026-12-10 00:30:00.268138+00\",\"msg\":\"1 row\"}]"
+  },
+  "job_run_details_7": {
+   "http": "201",
+   "raw": "[{\"jobid\":7,\"runid\":9966,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 07:45:00.115112+00\",\"end_time\":\"2026-12-10 07:45:00.295986+00\",\"msg\":\"1 row\"},{\"jobid\":7,\"runid\":9961,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 07:30:00.101438+00\",\"end_time\":\"2026-12-10 07:30:00.260013+00\",\"msg\":\"1 row\"},{\"jobid\":7,\"runid\":9955,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 07:15:00.113+00\",\"end_time\":\"2026-12-10 07:15:00.307094+00\",\"msg\":\"1 row\"},{\"jobid\":7,\"runid\":9950,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 07:00:00.123154+00\",\"end_time\":\"2026-12-10 07:00:00.145707+00\",\"msg\":\"1 row\"}]"
+  },
+  "job_run_details_6": {
+   "http": "201",
+   "raw": "[{\"jobid\":6,\"runid\":9967,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 07:50:00.084311+00\",\"end_time\":\"2026-12-10 07:50:00.111964+00\",\"msg\":\"1 row\"},{\"jobid\":6,\"runid\":9964,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 07:45:00.116324+00\",\"end_time\":\"2026-12-10 07:45:00.14491+00\",\"msg\":\"1 row\"},{\"jobid\":6,\"runid\":9963,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 07:40:00.100928+00\",\"end_time\":\"2026-12-10 07:40:00.126935+00\",\"msg\":\"1 row\"}]"
+  },
+  "job_run_details_8": {
+   "http": "201",
+   "raw": "[]"
+  },
+  "job_run_fallos_24h": {
+   "http": "201",
+   "raw": "[{\"jobid\":1,\"status\":\"succeeded\",\"n\":96,\"max_start\":\"2026-12-10 07:45:00.119326+00\"},{\"jobid\":2,\"status\":\"succeeded\",\"n\":48,\"max_start\":\"2026-12-10 07:30:00.109183+00\"},{\"jobid\":3,\"status\":\"succeeded\",\"n\":24,\"max_start\":\"2026-12-10 07:00:00.114799+00\"},{\"jobid\":4,\"status\":\"succeeded\",\"n\":4,\"max_start\":\"2026-12-10 06:00:00.151845+00\"},{\"jobid\":5,\"status\":\"succeeded\",\"n\":2,\"max_start\":\"2026-12-10 00:00:00.176288+00\"},{\"jobid\":6,\"status\":\"succeeded\",\"n\":288,\"max_start\":\"2026-12-10 07:50:00.084311+00\"},{\"jobid\":7,\"status\":\"succeeded\",\"n\":53,\"max_start\":\"2026-12-10 07:45:00.115112+00\"},{\"jobid\":10,\"status\":\"succeeded\",\"n\":2,\"max_start\":\"2026-12-10 06:30:00.135149+00\"},{\"jobid\":12,\"status\":\"succeeded\",\"n\":2,\"max_start\":\"2026-12-10 06:00:00.149346+00\"}]"
+  },
+  "job_run_resumen_24h": {
+   "http": "201",
+   "raw": "[{\"jobid\":1,\"n\":96,\"max_start\":\"2026-12-10 07:45:00.119326+00\"},{\"jobid\":2,\"n\":48,\"max_start\":\"2026-12-10 07:30:00.109183+00\"},{\"jobid\":3,\"n\":24,\"max_start\":\"2026-12-10 07:00:00.114799+00\"},{\"jobid\":4,\"n\":4,\"max_start\":\"2026-12-10 06:00:00.151845+00\"},{\"jobid\":5,\"n\":2,\"max_start\":\"2026-12-10 00:00:00.176288+00\"},{\"jobid\":6,\"n\":288,\"max_start\":\"2026-12-10 07:50:00.084311+00\"},{\"jobid\":7,\"n\":53,\"max_start\":\"2026-12-10 07:45:00.115112+00\"},{\"jobid\":10,\"n\":2,\"max_start\":\"2026-12-10 06:30:00.135149+00\"},{\"jobid\":12,\"n\":2,\"max_start\":\"2026-12-10 06:00:00.149346+00\"}]"
+  },
+  "net_http_2h": {
+   "http": "201",
+   "raw": "[{\"n\":48,\"n200\":9,\"n_sin_resp\":21,\"n_otros\":18}]"
+  },
+  "net_http_6h": {
+   "http": "201",
+   "raw": "[{\"n\":124,\"n200\":9,\"n_sin_resp\":70,\"n_otros\":45}]"
+  },
+  "net_http_24h": {
+   "http": "201",
+   "raw": "[{\"n\":124,\"n200\":9,\"n_sin_resp\":70,\"n_otros\":45}]"
+  },
+  "net_http_recientes": {
+   "http": "201",
+   "raw": "[{\"id\":9995,\"status_code\":503,\"err\":\"\",\"created\":\"2026-12-10 07:50:00.11366+00\"},{\"id\":9994,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 07:45:00.142607+00\"},{\"id\":9993,\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10003.049000 ms (DNS time: 9.121000 ms, TCP/SSL handshake time: 22.948000 ms, HTTP Request/Response time: 9970.100000 m\",\"created\":\"2026-12-10 07:45:00.142607+00\"},{\"id\":9992,\"status_code\":503,\"err\":\"\",\"created\":\"2026-12-10 07:40:00.127537+00\"},{\"id\":9991,\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10001.169000 ms (DNS time: 37.793000 ms, TCP/SSL handshake time: 21.737000 ms, HTTP Request/Response time: 9940.427000 \",\"created\":\"2026-12-10 07:35:00.146412+00\"},{\"id\":9990,\"status_code\":null,\"err\":\"Timeout of 5000 ms reached. Total time: 5001.535000 ms (DNS time: 3.592000 ms, TCP/SSL handshake time: 25.392000 ms, HTTP Request/Response time: 4971.002000 ms)\",\"created\":\"2026-12-10 07:30:00.121602+00\"},{\"id\":9989,\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10008.241000 ms (DNS time: 4.197000 ms, TCP/SSL handshake time: 30.810000 ms, HTTP Request/Response time: 9972.502000 m\",\"created\":\"2026-12-10 07:30:00.121602+00\"},{\"id\":9988,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 07:30:00.121602+00\"},{\"id\":9987,\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10001.209000 ms (DNS time: 13.110000 ms, TCP/SSL handshake time: 24.431000 ms, HTTP Request/Response time: 9962.768000 \",\"created\":\"2026-12-10 07:25:00.130617+00\"},{\"id\":9986,\"status_code\":503,\"err\":\"\",\"created\":\"2026-12-10 07:20:00.132975+00\"},{\"id\":9985,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 07:15:00.133754+00\"},{\"id\":9984,\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10001.486000 ms (DNS time: 14.326000 ms, TCP/SSL handshake time: 21.328000 ms, HTTP Request/Response time: 9964.937000 \",\"created\":\"2026-12-10 07:15:00.133754+00\"},{\"id\":9983,\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10001.968000 ms (DNS time: 6.587000 ms, TCP/SSL handshake time: 25.961000 ms, HTTP Request/Response time: 9969.268000 m\",\"created\":\"2026-12-10 07:10:00.120799+00\"},{\"id\":9982,\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10001.569000 ms (DNS time: 21.246000 ms, TCP/SSL handshake time: 24.286000 ms, HTTP Request/Response time: 9955.118000 \",\"created\":\"2026-12-10 07:05:00.238869+00\"},{\"id\":9981,\"status_code\":null,\"err\":\"Timeout of 5000 ms reached. Total time: 5000.846000 ms (DNS time: 1.174000 ms, TCP/SSL handshake time: 39.008000 ms, HTTP Request/Response time: 4958.505000 ms)\",\"created\":\"2026-12-10 07:00:00.134416+00\"},{\"id\":9980,\"status_code\":401,\"err\":\"\",\"created\":\"2026-12-10 07:00:00.134416+00\"},{\"id\":9979,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 07:00:00.134416+00\"},{\"id\":9978,\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10001.959000 ms (DNS time: 8.061000 ms, TCP/SSL handshake time: 54.802000 ms, HTTP Request/Response time: 9937.213000 m\",\"created\":\"2026-12-10 07:00:00.134416+00\"},{\"id\":9977,\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10001.787000 ms (DNS time: 14.191000 ms, TCP/SSL handshake time: 31.859000 ms, HTTP Request/Response time: 9954.187000 \",\"created\":\"2026-12-10 06:55:00.161374+00\"},{\"id\":9976,\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10001.230000 ms (DNS time: 15.742000 ms, TCP/SSL handshake time: 32.156000 ms, HTTP Request/Response time: 9951.781000 \",\"created\":\"2026-12-10 06:50:00.111671+00\"},{\"id\":9975,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 06:45:00.26372+00\"},{\"id\":9974,\"status_code\":503,\"err\":\"\",\"created\":\"2026-12-10 06:45:00.26372+00\"},{\"id\":9973,\"status_code\":503,\"err\":\"\",\"created\":\"2026-12-10 06:40:00.119447+00\"},{\"id\":9972,\"status_code\":503,\"err\":\"\",\"created\":\"2026-12-10 06:35:00.356461+00\"},{\"id\":9971,\"status_code\":200,\"err\":\"\",\"created\":\"2026-12-10 06:30:01.965408+00\"}]"
+  },
+  "net_http_errores_6h": {
+   "http": "201",
+   "raw": "[{\"status_code\":503,\"err\":\"\",\"n\":39},{\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"n\":25},{\"status_code\":200,\"err\":\"\",\"n\":9},{\"status_code\":401,\"err\":\"\",\"n\":6},{\"status_code\":null,\"err\":\"Timeout of 5000 ms reached. Total time: 5001.646000 ms (DNS time: 10.297000 ms, TCP/SSL handshake time: 35.817000 ms, HT\",\"n\":1},{\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10001.404000 ms (DNS time: 12.157000 ms, TCP/SSL handshake time: 39.272000 ms, \",\"n\":1},{\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10002.051000 ms (DNS time: 16.014000 ms, TCP/SSL handshake time: 24.581000 ms, \",\"n\":1},{\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10001.142000 ms (DNS time: 14.800000 ms, TCP/SSL handshake time: 29.614000 ms, \",\"n\":1},{\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10001.803000 ms (DNS time: 19.589000 ms, TCP/SSL handshake time: 27.664000 ms, \",\"n\":1},{\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10003.153000 ms (DNS time: 6.503000 ms, TCP/SSL handshake time: 31.800000 ms, H\",\"n\":1},{\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10001.569000 ms (DNS time: 21.246000 ms, TCP/SSL handshake time: 24.286000 ms, \",\"n\":1},{\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10001.787000 ms (DNS time: 14.191000 ms, TCP/SSL handshake time: 31.859000 ms, \",\"n\":1},{\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10002.113000 ms (DNS time: 9.074000 ms, TCP/SSL handshake time: 28.548000 ms, H\",\"n\":1},{\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10001.608000 ms (DNS time: 12.659000 ms, TCP/SSL handshake time: 28.836000 ms, \",\"n\":1},{\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10006.572000 ms (DNS time: 12.920000 ms, TCP/SSL handshake time: 23.541000 ms, \",\"n\":1}]"
+  },
+  "distribuidor_envios_resumen": {
+   "http": "400",
+   "raw": "{\"message\":\"Failed to run sql query: ERROR:  42703: column \\\"created_at\\\" does not exist\\nLINE 1: SELECT estado, proveedor, count(*) AS n, max(created_at) AS max_created FROM distribuidor_envios GROUP BY estado, proveedor ORDER BY proveedor, estado\\n                                                     ^\\n\"}"
+  },
+  "distribuidor_marcador": {
+   "http": "201",
+   "raw": "[{\"clave\":\"_dist_coord_v2_cursor\",\"valor\":\"hf|2026-12-10 06:30 UTC\",\"updated_at\":\"2026-12-09 18:39:34.710972+00\"},{\"clave\":\"_dist_coord_v2_last\",\"valor\":\"12-10 06:30|prov=github|encolados=9|saltados=0|keys=21|ref=all|chequeo=ok: 0 faltantes|verif_prev ok=9 fallo=0 sin_resp_1h=0 aun_pendientes=0 | gemini/axgivfmedgnyfktknmfl:ok(200);gemini/cgogbodocwptbfftxjpc:ok(200);gemini/dypqkmseafwhjzigkxrm:ok(200);gemini/gsfqmrvjpeszasxyyelw:ok(200);gemini/hwvznynuyxkxzvkzcuhn:ok(200);gemini/nrlzomttwyrenjmbqlkj:ok(200);gemini/oxnisuqycclgjkkkarma:ok(200);gemi\",\"updated_at\":\"2026-12-09 18:39:34.710972+00\"}]"
+  },
+  "funciones_pg_net": {
+   "http": "201",
+   "raw": "[{\"nspname\":\"extensions\",\"proname\":\"grant_pg_net_access\"},{\"nspname\":\"net\",\"proname\":\"_http_collect_response\"},{\"nspname\":\"net\",\"proname\":\"http_collect_response\"},{\"nspname\":\"net\",\"proname\":\"http_delete\"},{\"nspname\":\"net\",\"proname\":\"http_get\"},{\"nspname\":\"net\",\"proname\":\"http_post\"},{\"nspname\":\"public\",\"proname\":\"fn_ciclo_llm\"},{\"nspname\":\"public\",\"proname\":\"fn_corpus_push\"},{\"nspname\":\"public\",\"proname\":\"fn_distribuidor_canada_v2\"},{\"nspname\":\"public\",\"proname\":\"fn_distribuidor_coord_v2\"},{\"nspname\":\"public\",\"proname\":\"fn_heartbeat_panteon\"},{\"nspname\":\"public\",\"proname\":\"fn_http_get_esperar\"},{\"nspname\":\"public\",\"proname\":\"fn_http_post_esperar\"},{\"nspname\":\"public\",\"proname\":\"fn_medicion_semanal\"},{\"nspname\":\"public\",\"proname\":\"fn_replica_http_get_esperar\"},{\"nspname\":\"public\",\"proname\":\"fn_replica_http_post_esperar\"},{\"nspname\":\"public\",\"proname\":\"fn_reporte_canada\"},{\"nspname\":\"public\",\"proname\":\"fn_resondeo_excluidos\"},{\"nspname\":\"public\",\"proname\":\"fn_sync_estado\"},{\"nspname\":\"public\",\"proname\":\"fn_vigia_retorno_canada\"},{\"nspname\":\"public\",\"proname\":\"fn_vigia_sonda_canada\"}]"
+  },
+  "cron_comandos_net": {
+   "http": "201",
+   "raw": "[]"
+  },
+  "cron_comandos_todos": {
+   "http": "201",
+   "raw": "[{\"jobid\":1,\"jobname\":\"heartbeat-panteon\",\"schedule\":\"*/15 * * * *\",\"cmd\":\"SELECT fn_heartbeat_panteon()\"},{\"jobid\":2,\"jobname\":\"reporte-canada\",\"schedule\":\"*/30 * * * *\",\"cmd\":\"SELECT fn_reporte_canada()\"},{\"jobid\":3,\"jobname\":\"ciclo-llm-1h\",\"schedule\":\"0 * * * *\",\"cmd\":\"SELECT fn_ciclo_llm()\"},{\"jobid\":4,\"jobname\":\"sync-estado-6h\",\"schedule\":\"0 */6 * * *\",\"cmd\":\"SELECT fn_sync_estado()\"},{\"jobid\":5,\"jobname\":\"corpus-push-12h\",\"schedule\":\"0 */12 * * *\",\"cmd\":\"SELECT fn_corpus_push()\"},{\"jobid\":6,\"jobname\":\"vigia-retorno-canada\",\"schedule\":\"*/5 * * * *\",\"cmd\":\"SELECT fn_vigia_retorno_canada()\"},{\"jobid\":7,\"jobname\":\"deadman-p3\",\"schedule\":\"*/15 * * * *\",\"cmd\":\"SELECT fn_deadman_p3()\"},{\"jobid\":8,\"jobname\":\"deadman-p3-prueba-diaria\",\"schedule\":\"0 12 * * *\",\"cmd\":\" INSERT INTO gossip_log (tipo, origen, destino, ts) VALUES ('heartbeat_vigia_prueba', 'deadman-p3', 'enjambre', now()) \"},{\"jobid\":9,\"jobname\":\"medicion-semanal\",\"schedule\":\"0 6 * * 0\",\"cmd\":\"SELECT public.fn_medicion_semanal(NULL)\"},{\"jobid\":10,\"jobname\":\"distribuidor-coord-v2-6h\",\"schedule\":\"30 */6 * * *\",\"cmd\":\"SELECT public.fn_distribuidor_coord_v2(NULL, NULL, false)\"},{\"jobid\":11,\"jobname\":\"resondeo-excluidos-semanal\",\"schedule\":\"0 5 * * 0\",\"cmd\":\"SELECT fn_resondeo_excluidos();\"},{\"jobid\":12,\"jobname\":\"corpus-sync-v2-6h\",\"schedule\":\"0 */6 * * *\",\"cmd\":\"SELECT fn_corpus_sync_v2()\"}]"
+  }
+ }
+}
