@@ -1,0 +1,40 @@
+{
+ "fecha": "2026-12-10T07:54:55.662698+00:00",
+ "ref": "fepyzxwyneervidlybvi",
+ "venice_7d_por_hora_status": {
+  "http": "201",
+  "raw": "[{\"h\":\"2026-12-10 07:00:00+00\",\"status_code\":401,\"n\":1},{\"h\":\"2026-12-10 06:00:00+00\",\"status_code\":401,\"n\":1},{\"h\":\"2026-12-10 05:00:00+00\",\"status_code\":401,\"n\":1},{\"h\":\"2026-12-10 04:00:00+00\",\"status_code\":401,\"n\":1},{\"h\":\"2026-12-10 03:00:00+00\",\"status_code\":401,\"n\":1},{\"h\":\"2026-12-10 02:00:00+00\",\"status_code\":401,\"n\":1}]"
+ },
+ "venice_primera_401": {
+  "http": "201",
+  "raw": "[{\"primera_401\":\"2026-12-10 02:00:00.154123+00\",\"ultima_401\":\"2026-12-10 07:00:00.134416+00\",\"n\":6}]"
+ },
+ "venice_200_historia": {
+  "http": "201",
+  "raw": "[{\"primer_200\":null,\"ultimo_200\":null,\"n\":0}]"
+ },
+ "cola_groq_7d": {
+  "http": "400",
+  "raw": "{\"message\":\"Failed to run sql query: ERROR:  42703: column q.created does not exist\\nLINE 1: SELECT count(*) AS n, min(q.created) AS min_c, max(q.created) AS max_c FROM net.http_request_queue q WHERE q.url LIKE '%groq%' AND q.created >= '2026-12-03T00:00:00Z'\\n                                  ^\\n\"}"
+ },
+ "cola_venice_7d": {
+  "http": "400",
+  "raw": "{\"message\":\"Failed to run sql query: ERROR:  42703: column q.created does not exist\\nLINE 1: SELECT count(*) AS n, min(q.created) AS min_c, max(q.created) AS max_c FROM net.http_request_queue q WHERE q.url LIKE '%venice%' AND q.created >= '2026-12-03T00:00:00Z'\\n                                  ^\\n\"}"
+ },
+ "cola_venice_recientes_con_respuesta": {
+  "http": "400",
+  "raw": "{\"message\":\"Failed to run sql query: ERROR:  42703: column r.request_id does not exist\\nLINE 1: SELECT q.url, r.status_code, left(coalesce(r.content,''),120) AS contenido, r.created FROM net.http_request_queue q JOIN net._http_response r ON r.request_id = q.id WHERE q.url LIKE '%venice%' ORDER BY r.created DESC LIMIT 8\\n                                                                                                                                                         ^\\n\"}"
+ },
+ "cola_groq_recientes_con_respuesta": {
+  "http": "400",
+  "raw": "{\"message\":\"Failed to run sql query: ERROR:  42703: column r.request_id does not exist\\nLINE 1: SELECT q.url, r.status_code, left(coalesce(r.content,''),120) AS contenido, r.created FROM net.http_request_queue q JOIN net._http_response r ON r.request_id = q.id WHERE q.url LIKE '%groq%' ORDER BY r.created DESC LIMIT 8\\n                                                                                                                                                         ^\\n\"}"
+ },
+ "job3_runs_7d_conteo": {
+  "http": "201",
+  "raw": "[{\"status\":\"succeeded\",\"n\":176,\"min_s\":\"2026-12-03 00:00:00.165086+00\",\"max_s\":\"2026-12-10 07:00:00.114799+00\"}]"
+ },
+ "venice_24h_detalle": {
+  "http": "201",
+  "raw": "[{\"id\":9875,\"status_code\":401,\"created\":\"2026-12-10 02:00:00.154123+00\"},{\"id\":9895,\"status_code\":401,\"created\":\"2026-12-10 03:00:00.147723+00\"},{\"id\":9913,\"status_code\":401,\"created\":\"2026-12-10 04:00:00.141733+00\"},{\"id\":9933,\"status_code\":401,\"created\":\"2026-12-10 05:00:00.143211+00\"},{\"id\":9951,\"status_code\":401,\"created\":\"2026-12-10 06:00:00.180424+00\"},{\"id\":9980,\"status_code\":401,\"created\":\"2026-12-10 07:00:00.134416+00\"}]"
+ }
+}
