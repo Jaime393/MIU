@@ -1,0 +1,178 @@
+{
+  "fecha": "2026-12-10T01:26:11.746982+00:00",
+  "ref": "fepyzxwyneervidlybvi",
+  "sondas": {
+    "termux_heartbeat_total": {
+      "http": "200",
+      "n": 0
+    },
+    "termux_heartbeat_24h": {
+      "http": "200",
+      "n": 0
+    },
+    "origen_termux_total": {
+      "http": "200",
+      "n": 0
+    },
+    "termux_silencio_total": {
+      "http": "206",
+      "n": 28
+    },
+    "termux_silencio_24h": {
+      "http": "206",
+      "n": 28
+    },
+    "termux_silencio_ultimas12": {
+      "http": "200",
+      "rows": [
+        {
+          "id": 9660,
+          "ts": "2026-12-10T01:15:00.147149+00:00",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9656,
+          "ts": "2026-12-10T01:00:00.131628+00:00",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9652,
+          "ts": "2026-12-10T00:45:00.121565+00:00",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9647,
+          "ts": "2026-12-10T00:30:00.138403+00:00",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9642,
+          "ts": "2026-12-10T00:15:00.145646+00:00",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9635,
+          "ts": "2026-12-10T00:00:00.197428+00:00",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9629,
+          "ts": "2026-12-09T23:45:00.113023+00:00",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9626,
+          "ts": "2026-12-09T23:30:00.12847+00:00",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9621,
+          "ts": "2026-12-09T23:15:00.113093+00:00",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9613,
+          "ts": "2026-12-09T23:00:00.15473+00:00",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9609,
+          "ts": "2026-12-09T22:45:00.130272+00:00",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9605,
+          "ts": "2026-12-09T22:30:00.1117+00:00",
+          "origen": "deadman-p3"
+        }
+      ]
+    },
+    "gossip_total": {
+      "http": "206",
+      "n": 6121
+    },
+    "gossip_ultimas5": {
+      "http": "200",
+      "rows": [
+        {
+          "id": 9663,
+          "ts": "2026-12-10T01:21:08.895+00:00",
+          "tipo": "oracle_v24",
+          "origen": null
+        },
+        {
+          "id": 9662,
+          "ts": "2026-12-10T01:20:40.924958+00:00",
+          "tipo": "navegador_resultado",
+          "origen": "navegador@cloudflare"
+        },
+        {
+          "id": 9661,
+          "ts": "2026-12-10T01:15:51.410208+00:00",
+          "tipo": "vigia_silencio",
+          "origen": "miu-vigia-silencio"
+        },
+        {
+          "id": 9660,
+          "ts": "2026-12-10T01:15:00.147149+00:00",
+          "tipo": "termux_silencio",
+          "origen": "deadman-p3"
+        },
+        {
+          "id": 9659,
+          "ts": "2026-12-10T01:15:00.147149+00:00",
+          "tipo": "puente_silencio",
+          "origen": "deadman-p3"
+        }
+      ]
+    },
+    "ultimas24h": {
+      "http": "200",
+      "n_leidas": 421,
+      "tipos": {
+        "oracle_v24": 114,
+        "navegador_resultado": 41,
+        "vigia_silencio": 89,
+        "puente_silencio": 6,
+        "termux_silencio": 28,
+        "heartbeat": 93,
+        "corpus_sync_v2": 3,
+        "bcrp": 11,
+        "tg_webhook_audit": 1,
+        "bot_audit": 1,
+        "github-bridge": 3,
+        "beacons-v221": 2,
+        "latido": 10,
+        "pulso": 9,
+        "resondeo_excluidos": 1,
+        "medicion_semanal": 2,
+        "metricas_eficiencia": 2,
+        "ejecutor-tareas": 2,
+        "observabilidad": 1,
+        "savia_bridge": 1,
+        "oracle_cableado": 1
+      },
+      "origenes": {
+        "null": 218,
+        "navegador@cloudflare": 5,
+        "miu-vigia-silencio": 89,
+        "deadman-p3": 34,
+        "corpus_sync_v2": 3,
+        "gh-tg-webhook-register": 1,
+        "navegador@github-actions": 36,
+        "github-action": 2,
+        "gossip-anonimo": 19,
+        "pulso-v1": 10,
+        "fn_resondeo_excluidos": 1,
+        "pg_cron-medicion-semanal": 2,
+        "github-action-cablear": 1
+      },
+      "ts_min": "2026-12-09T01:30:51.591505+00:00",
+      "ts_max": "2026-12-10T01:21:08.895+00:00"
+    },
+    "tipo_termux_total": {
+      "http": "206",
+      "n": 28
+    }
+  }
+}
