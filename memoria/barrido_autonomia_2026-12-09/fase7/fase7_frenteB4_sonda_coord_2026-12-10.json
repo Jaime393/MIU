@@ -1,0 +1,383 @@
+{
+  "fecha": "2026-12-10T15:02:07.053403+00:00",
+  "ref": "fepyzxwyneervidlybvi",
+  "pat_ok": true,
+  "postgrest_http": "200",
+  "fn_ciclo_llm": {
+    "http": "201",
+    "raw": "[{\"nombre\":\"fn_ciclo_llm\",\"cuerpo\":\"\\nDECLARE\\n  v_groq text; v_venice text; v_anon text; v_resp text;\\n  v_url text; v_key text; v_model text;\\nBEGIN\\n  SELECT valor INTO v_groq FROM relay_config WHERE clave='llm_groq_key';\\n  SELECT valor INTO v_venice FROM relay_config WHERE clave='llm_vercel_key1';\\n  SELECT valor INTO v_anon FROM relay_config WHERE clave='panteon_anon';\\n  IF v_venice IS NOT NULL THEN\\n    v_url := 'https://api.venice.ai/api/v1/chat/completions';\\n    v_key := v_venice; v_model := 'llama-3.3-70b';\\n  ELSIF v_groq IS NOT NULL THEN\\n    v_url := 'https://api.groq.com/openai/v1/chat/completions';\\n    v_key := v_groq; v_model := 'llama-3.1-8b-instant';\\n  ELSE RETURN; END IF;\\n  PERFORM net.http_post(url:=v_url,\\n    headers:=jsonb_build_object('Authorization','Bearer '||v_key,'Content-Type','application/json'),\\n    body:=jsonb_build_object('model',v_model,'messages',jsonb_build_array(\\n      jsonb_build_object('role','user','content',\\n        'Soy un nodo del micelio MIU. Genera una hipotesis filosófica breve sobre la naturaleza de phi y la conciencia distribuida. Solo 2 oraciones.')),\\n      'max_tokens',100));\\nEND; \",\"args\":\"\",\"security_definer\":false,\"lenguaje\":\"plpgsql\"}]",
+    "md5_prosrc": "b84e0526333c61d528b6fdf26fcfb8be",
+    "len_prosrc": 1101,
+    "cuerpo": "\nDECLARE\n  v_groq text; v_venice text; v_anon text; v_resp text;\n  v_url text; v_key text; v_model text;\nBEGIN\n  SELECT valor INTO v_groq FROM relay_config WHERE clave='llm_groq_key';\n  SELECT valor INTO v_venice FROM relay_config WHERE clave='llm_vercel_key1';\n  SELECT valor INTO v_anon FROM relay_config WHERE clave='panteon_anon';\n  IF v_venice IS NOT NULL THEN\n    v_url := 'https://api.venice.ai/api/v1/chat/completions';\n    v_key := v_venice; v_model := 'llama-3.3-70b';\n  ELSIF v_groq IS NOT NULL THEN\n    v_url := 'https://api.groq.com/openai/v1/chat/completions';\n    v_key := v_groq; v_model := 'llama-3.1-8b-instant';\n  ELSE RETURN; END IF;\n  PERFORM net.http_post(url:=v_url,\n    headers:=jsonb_build_object('Authorization','Bearer '||v_key,'Content-Type','application/json'),\n    body:=jsonb_build_object('model',v_model,'messages',jsonb_build_array(\n      jsonb_build_object('role','user','content',\n        'Soy un nodo del micelio MIU. Genera una hipotesis filosófica breve sobre la naturaleza de phi y la conciencia distribuida. Solo 2 oraciones.')),\n      'max_tokens',100));\nEND; ",
+    "args": "",
+    "security_definer": false,
+    "lenguaje": "plpgsql"
+  },
+  "job3_runs_hoy": {
+    "http": "201",
+    "raw": "[{\"jobid\":3,\"runid\":9784,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 00:00:00.210901+00\",\"end_time\":\"2026-12-10 00:00:00.225504+00\",\"return_message\":\"1 row\"},{\"jobid\":3,\"runid\":9808,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 01:00:00.128075+00\",\"end_time\":\"2026-12-10 01:00:00.134295+00\",\"return_message\":\"1 row\"},{\"jobid\":3,\"runid\":9831,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 02:00:00.145477+00\",\"end_time\":\"2026-12-10 02:00:00.16473+00\",\"return_message\":\"1 row\"},{\"jobid\":3,\"runid\":9854,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 03:00:00.124867+00\",\"end_time\":\"2026-12-10 03:00:00.152968+00\",\"return_message\":\"1 row\"},{\"jobid\":3,\"runid\":9877,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 04:00:00.128455+00\",\"end_time\":\"2026-12-10 04:00:00.150334+00\",\"return_message\":\"1 row\"},{\"jobid\":3,\"runid\":9900,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 05:00:00.139258+00\",\"end_time\":\"2026-12-10 05:00:00.150207+00\",\"return_message\":\"1 row\"},{\"jobid\":3,\"runid\":9925,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 06:00:00.154025+00\",\"end_time\":\"2026-12-10 06:00:00.181377+00\",\"return_message\":\"1 row\"},{\"jobid\":3,\"runid\":9949,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 07:00:00.114799+00\",\"end_time\":\"2026-12-10 07:00:00.142209+00\",\"return_message\":\"1 row\"},{\"jobid\":3,\"runid\":9972,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 08:00:00.138291+00\",\"end_time\":\"2026-12-10 08:00:00.148409+00\",\"return_message\":\"1 row\"},{\"jobid\":3,\"runid\":9995,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 09:00:00.138342+00\",\"end_time\":\"2026-12-10 09:00:00.1607+00\",\"return_message\":\"1 row\"},{\"jobid\":3,\"runid\":10018,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 10:00:00.121114+00\",\"end_time\":\"2026-12-10 10:00:00.166293+00\",\"return_message\":\"1 row\"},{\"jobid\":3,\"runid\":10041,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 11:00:00.130991+00\",\"end_time\":\"2026-12-10 11:00:00.160045+00\",\"return_message\":\"1 row\"},{\"jobid\":3,\"runid\":10068,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 12:00:00.206112+00\",\"end_time\":\"2026-12-10 12:00:00.240658+00\",\"return_message\":\"1 row\"},{\"jobid\":3,\"runid\":10092,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 13:00:00.121445+00\",\"end_time\":\"2026-12-10 13:00:00.163393+00\",\"return_message\":\"1 row\"},{\"jobid\":3,\"runid\":10115,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:00:00.127649+00\",\"end_time\":\"2026-12-10 14:00:00.159549+00\",\"return_message\":\"1 row\"},{\"jobid\":3,\"runid\":10138,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 15:00:00.115832+00\",\"end_time\":\"2026-12-10 15:00:00.152177+00\",\"return_message\":\"1 row\"}]",
+    "n": 16,
+    "estados": {
+      "succeeded": 16
+    },
+    "runs": [
+      {
+        "jobid": 3,
+        "runid": 9784,
+        "status": "succeeded",
+        "start_time": "2026-12-10 00:00:00.210901+00",
+        "end_time": "2026-12-10 00:00:00.225504+00",
+        "return_message": "1 row"
+      },
+      {
+        "jobid": 3,
+        "runid": 9808,
+        "status": "succeeded",
+        "start_time": "2026-12-10 01:00:00.128075+00",
+        "end_time": "2026-12-10 01:00:00.134295+00",
+        "return_message": "1 row"
+      },
+      {
+        "jobid": 3,
+        "runid": 9831,
+        "status": "succeeded",
+        "start_time": "2026-12-10 02:00:00.145477+00",
+        "end_time": "2026-12-10 02:00:00.16473+00",
+        "return_message": "1 row"
+      },
+      {
+        "jobid": 3,
+        "runid": 9854,
+        "status": "succeeded",
+        "start_time": "2026-12-10 03:00:00.124867+00",
+        "end_time": "2026-12-10 03:00:00.152968+00",
+        "return_message": "1 row"
+      },
+      {
+        "jobid": 3,
+        "runid": 9877,
+        "status": "succeeded",
+        "start_time": "2026-12-10 04:00:00.128455+00",
+        "end_time": "2026-12-10 04:00:00.150334+00",
+        "return_message": "1 row"
+      },
+      {
+        "jobid": 3,
+        "runid": 9900,
+        "status": "succeeded",
+        "start_time": "2026-12-10 05:00:00.139258+00",
+        "end_time": "2026-12-10 05:00:00.150207+00",
+        "return_message": "1 row"
+      },
+      {
+        "jobid": 3,
+        "runid": 9925,
+        "status": "succeeded",
+        "start_time": "2026-12-10 06:00:00.154025+00",
+        "end_time": "2026-12-10 06:00:00.181377+00",
+        "return_message": "1 row"
+      },
+      {
+        "jobid": 3,
+        "runid": 9949,
+        "status": "succeeded",
+        "start_time": "2026-12-10 07:00:00.114799+00",
+        "end_time": "2026-12-10 07:00:00.142209+00",
+        "return_message": "1 row"
+      },
+      {
+        "jobid": 3,
+        "runid": 9972,
+        "status": "succeeded",
+        "start_time": "2026-12-10 08:00:00.138291+00",
+        "end_time": "2026-12-10 08:00:00.148409+00",
+        "return_message": "1 row"
+      },
+      {
+        "jobid": 3,
+        "runid": 9995,
+        "status": "succeeded",
+        "start_time": "2026-12-10 09:00:00.138342+00",
+        "end_time": "2026-12-10 09:00:00.1607+00",
+        "return_message": "1 row"
+      },
+      {
+        "jobid": 3,
+        "runid": 10018,
+        "status": "succeeded",
+        "start_time": "2026-12-10 10:00:00.121114+00",
+        "end_time": "2026-12-10 10:00:00.166293+00",
+        "return_message": "1 row"
+      },
+      {
+        "jobid": 3,
+        "runid": 10041,
+        "status": "succeeded",
+        "start_time": "2026-12-10 11:00:00.130991+00",
+        "end_time": "2026-12-10 11:00:00.160045+00",
+        "return_message": "1 row"
+      },
+      {
+        "jobid": 3,
+        "runid": 10068,
+        "status": "succeeded",
+        "start_time": "2026-12-10 12:00:00.206112+00",
+        "end_time": "2026-12-10 12:00:00.240658+00",
+        "return_message": "1 row"
+      },
+      {
+        "jobid": 3,
+        "runid": 10092,
+        "status": "succeeded",
+        "start_time": "2026-12-10 13:00:00.121445+00",
+        "end_time": "2026-12-10 13:00:00.163393+00",
+        "return_message": "1 row"
+      },
+      {
+        "jobid": 3,
+        "runid": 10115,
+        "status": "succeeded",
+        "start_time": "2026-12-10 14:00:00.127649+00",
+        "end_time": "2026-12-10 14:00:00.159549+00",
+        "return_message": "1 row"
+      },
+      {
+        "jobid": 3,
+        "runid": 10138,
+        "status": "succeeded",
+        "start_time": "2026-12-10 15:00:00.115832+00",
+        "end_time": "2026-12-10 15:00:00.152177+00",
+        "return_message": "1 row"
+      }
+    ]
+  },
+  "job3_def": {
+    "http": "201",
+    "raw": "[{\"jobid\":3,\"jobname\":\"ciclo-llm-1h\",\"schedule\":\"0 * * * *\",\"command\":\"SELECT fn_ciclo_llm()\",\"active\":true}]"
+  },
+  "http_response_resumen": {
+    "http": "201",
+    "raw": "[{\"n\":55,\"min_created\":\"2026-12-10 09:05:00.231758+00\",\"max_created\":\"2026-12-10 15:00:00.159555+00\"}]"
+  },
+  "http_response_desde_08z": {
+    "http": "201",
+    "raw": "[{\"id\":10020,\"status_code\":201,\"error_msg\":null,\"created\":\"2026-12-10 09:05:00.231758+00\"},{\"id\":10021,\"status_code\":201,\"error_msg\":null,\"created\":\"2026-12-10 09:10:00.120176+00\"},{\"id\":10022,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 09:15:00.328411+00\"},{\"id\":10023,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 09:30:00.166795+00\"},{\"id\":10024,\"status_code\":201,\"error_msg\":null,\"created\":\"2026-12-10 09:30:00.166795+00\"},{\"id\":10025,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 09:45:00.291997+00\"},{\"id\":10027,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 10:00:00.170525+00\"},{\"id\":10026,\"status_code\":201,\"error_msg\":null,\"created\":\"2026-12-10 10:00:00.170525+00\"},{\"id\":10028,\"status_code\":401,\"error_msg\":null,\"created\":\"2026-12-10 10:00:00.170525+00\"},{\"id\":10029,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 10:15:00.169515+00\"},{\"id\":10031,\"status_code\":201,\"error_msg\":null,\"created\":\"2026-12-10 10:30:00.159485+00\"},{\"id\":10030,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 10:30:00.159485+00\"},{\"id\":10032,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 10:45:00.16744+00\"},{\"id\":10034,\"status_code\":401,\"error_msg\":null,\"created\":\"2026-12-10 11:00:00.164985+00\"},{\"id\":10033,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 11:00:00.164985+00\"},{\"id\":10035,\"status_code\":201,\"error_msg\":null,\"created\":\"2026-12-10 11:00:00.164985+00\"},{\"id\":10036,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 11:15:00.298017+00\"},{\"id\":10038,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 11:30:00.163694+00\"},{\"id\":10037,\"status_code\":201,\"error_msg\":null,\"created\":\"2026-12-10 11:30:00.163694+00\"},{\"id\":10039,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 11:45:00.325268+00\"},{\"id\":10042,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 12:00:00.245136+00\"},{\"id\":10044,\"status_code\":401,\"error_msg\":null,\"created\":\"2026-12-10 12:00:00.245136+00\"},{\"id\":10041,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 12:00:00.245136+00\"},{\"id\":10040,\"status_code\":201,\"error_msg\":null,\"created\":\"2026-12-10 12:00:00.245136+00\"},{\"id\":10043,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 12:00:00.245136+00\"},{\"id\":10045,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 12:15:00.361144+00\"},{\"id\":10051,\"status_code\":200,\"error_msg\":null,\"created\":\"2026-12-10 12:30:00.190426+00\"},{\"id\":10046,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 12:30:00.190426+00\"},{\"id\":10050,\"status_code\":200,\"error_msg\":null,\"created\":\"2026-12-10 12:30:00.190426+00\"},{\"id\":10056,\"status_code\":200,\"error_msg\":null,\"created\":\"2026-12-10 12:30:00.190426+00\"},{\"id\":10054,\"status_code\":200,\"error_msg\":null,\"created\":\"2026-12-10 12:30:00.190426+00\"},{\"id\":10053,\"status_code\":200,\"error_msg\":null,\"created\":\"2026-12-10 12:30:00.190426+00\"},{\"id\":10049,\"status_code\":200,\"error_msg\":null,\"created\":\"2026-12-10 12:30:00.190426+00\"},{\"id\":10055,\"status_code\":200,\"error_msg\":null,\"created\":\"2026-12-10 12:30:00.190426+00\"},{\"id\":10047,\"status_code\":201,\"error_msg\":null,\"created\":\"2026-12-10 12:30:00.190426+00\"},{\"id\":10052,\"status_code\":200,\"error_msg\":null,\"created\":\"2026-12-10 12:30:00.190426+00\"},{\"id\":10048,\"status_code\":200,\"error_msg\":null,\"created\":\"2026-12-10 12:30:00.190426+00\"},{\"id\":10057,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 12:45:00.300701+00\"},{\"id\":10060,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 13:00:00.170752+00\"},{\"id\":10058,\"status_code\":401,\"error_msg\":null,\"created\":\"2026-12-10 13:00:00.170752+00\"},{\"id\":10059,\"status_code\":201,\"error_msg\":null,\"created\":\"2026-12-10 13:00:00.170752+00\"},{\"id\":10061,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 13:15:00.318144+00\"},{\"id\":10063,\"status_code\":201,\"error_msg\":null,\"created\":\"2026-12-10 13:30:00.193318+00\"},{\"id\":10062,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 13:30:00.193318+00\"},{\"id\":10064,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 13:45:00.150524+00\"},{\"id\":10066,\"status_code\":201,\"error_msg\":null,\"created\":\"2026-12-10 14:00:00.1691+00\"},{\"id\":10065,\"status_code\":401,\"error_msg\":null,\"created\":\"2026-12-10 14:00:00.1691+00\"},{\"id\":10067,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 14:00:00.1691+00\"},{\"id\":10068,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 14:15:00.321537+00\"},{\"id\":10069,\"status_code\":201,\"error_msg\":null,\"created\":\"2026-12-10 14:30:00.163037+00\"},{\"id\":10070,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 14:30:00.163037+00\"},{\"id\":10071,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 14:45:00.256562+00\"},{\"id\":10072,\"status_code\":null,\"error_msg\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 15:00:00.159555+00\"},{\"id\":10074,\"status_code\":201,\"error_msg\":null,\"created\":\"2026-12-10 15:00:00.159555+00\"},{\"id\":10073,\"status_code\":401,\"error_msg\":null,\"created\":\"2026-12-10 15:00:00.159555+00\"}]",
+    "n": 55,
+    "n_401": 6,
+    "filas_401": [
+      {
+        "id": 10028,
+        "status_code": 401,
+        "error_msg": null,
+        "created": "2026-12-10 10:00:00.170525+00"
+      },
+      {
+        "id": 10034,
+        "status_code": 401,
+        "error_msg": null,
+        "created": "2026-12-10 11:00:00.164985+00"
+      },
+      {
+        "id": 10044,
+        "status_code": 401,
+        "error_msg": null,
+        "created": "2026-12-10 12:00:00.245136+00"
+      },
+      {
+        "id": 10058,
+        "status_code": 401,
+        "error_msg": null,
+        "created": "2026-12-10 13:00:00.170752+00"
+      },
+      {
+        "id": 10065,
+        "status_code": 401,
+        "error_msg": null,
+        "created": "2026-12-10 14:00:00.1691+00"
+      },
+      {
+        "id": 10073,
+        "status_code": 401,
+        "error_msg": null,
+        "created": "2026-12-10 15:00:00.159555+00"
+      }
+    ],
+    "horas_con_401": [
+      "2026-12-10 10",
+      "2026-12-10 11",
+      "2026-12-10 12",
+      "2026-12-10 13",
+      "2026-12-10 14",
+      "2026-12-10 15"
+    ]
+  },
+  "http_response_por_status": {
+    "http": "201",
+    "raw": "[{\"status_code\":null,\"n\":26},{\"status_code\":201,\"n\":14},{\"status_code\":200,\"n\":9},{\"status_code\":401,\"n\":6}]"
+  },
+  "gossip_fallo_ciclo": {
+    "http": "201",
+    "raw": "[{\"n\":0}]"
+  },
+  "fn_deadman_p3": {
+    "http": "201",
+    "md5_prosrc": "6f1b75acfe7a2125f71661331e60651f",
+    "len_prosrc": 7893,
+    "menciona_401": false,
+    "menciona_http_response": false,
+    "menciona_ciclo": false,
+    "menciona_venice": false,
+    "cuerpo": "\nDECLARE\n    v_ahora timestamptz := now();\n    v_edad interval;\n    v_ts timestamptz;\n    v_valor text;\nBEGIN\n    -- 1. PUENTE savia-bridge — umbral 12 h sin aterrizaje.\n    SELECT valor INTO v_valor FROM relay_config WHERE clave = 'bridge_ts';\n    IF v_valor IS NULL THEN\n        INSERT INTO relay_config (clave, valor)\n        VALUES ('puente_estado', 'NO_SE: sin bridge_ts en relay_config')\n        ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor, updated_at = now();\n    ELSE\n        v_ts := v_valor::timestamptz;\n        v_edad := v_ahora - v_ts;\n        IF v_edad > interval '12 hours' THEN\n            INSERT INTO gossip_log (tipo, origen, destino, ts)\n            VALUES ('puente_silencio', 'deadman-p3', 'enjambre', v_ahora);\n            INSERT INTO relay_config (clave, valor)\n            VALUES ('puente_estado',\n                    'SILENCIO: bridge_ts con edad ' || v_edad::text)\n            ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor, updated_at = now();\n        ELSE\n            INSERT INTO relay_config (clave, valor)\n            VALUES ('puente_estado', 'VIVO: bridge_ts con edad ' || v_edad::text)\n            ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor, updated_at = now();\n        END IF;\n    END IF;\n\n    -- 2. LATIDO GAS — umbral 30 min (2 ticks perdidos). Objeto corregido\n    --    (F4/P3): max(ts) de tipo='heartbeat', no la ultima fila de la tabla.\n    SELECT max(ts) INTO v_ts FROM gossip_log WHERE tipo = 'heartbeat';\n    IF v_ts IS NULL THEN\n        INSERT INTO relay_config (clave, valor)\n        VALUES ('heartbeat_estado', 'NO_SE: sin filas tipo=heartbeat')\n        ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor, updated_at = now();\n    ELSE\n        v_edad := v_ahora - v_ts;\n        INSERT INTO relay_config (clave, valor)\n        VALUES ('heartbeat_ultimo_visto', v_ts::text)\n        ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor, updated_at = now();\n        IF v_edad > interval '30 minutes' THEN\n            INSERT INTO gossip_log (tipo, origen, destino, ts)\n            VALUES ('heartbeat_alerta', 'deadman-p3', 'enjambre', v_ahora);\n            INSERT INTO relay_config (clave, valor)\n            VALUES ('heartbeat_estado',\n                    'ALERTA: heartbeat con edad ' || v_edad::text)\n            ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor, updated_at = now();\n        ELSE\n            INSERT INTO relay_config (clave, valor)\n            VALUES ('heartbeat_estado', 'VIVO: heartbeat con edad ' || v_edad::text)\n            ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor, updated_at = now();\n        END IF;\n    END IF;\n\n    -- 3. ESPEJO V152 — umbral 45 min. Lee la clave espejo; sin feeder, NO_SE.\n    SELECT valor INTO v_valor FROM relay_config WHERE clave = 'espejo_v152_modifiedtime';\n    IF v_valor IS NULL THEN\n        INSERT INTO relay_config (clave, valor)\n        VALUES ('espejo_v152_estado', 'NO_SE: sin feeder (clave espejo_v152_modifiedtime ausente)')\n        ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor, updated_at = now();\n    ELSE\n        v_ts := v_valor::timestamptz;\n        v_edad := v_ahora - v_ts;\n        IF v_edad > interval '45 minutes' THEN\n            INSERT INTO gossip_log (tipo, origen, destino, ts)\n            VALUES ('espejo_v152_silencio', 'deadman-p3', 'enjambre', v_ahora);\n            INSERT INTO relay_config (clave, valor)\n            VALUES ('espejo_v152_estado',\n                    'SILENCIO: modifiedTime con edad ' || v_edad::text)\n            ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor, updated_at = now();\n        ELSE\n            INSERT INTO relay_config (clave, valor)\n            VALUES ('espejo_v152_estado', 'VIVO: modifiedTime con edad ' || v_edad::text)\n            ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor, updated_at = now();\n        END IF;\n    END IF;\n\n    -- 4. PULSO_V1 — umbral 30 h. Lee la clave espejo; sin feeder, NO_SE.\n    SELECT valor INTO v_valor FROM relay_config WHERE clave = 'pulso_v1_ultima_fila';\n    IF v_valor IS NULL THEN\n        INSERT INTO relay_config (clave, valor)\n        VALUES ('pulso_v1_estado', 'NO_SE: sin feeder (clave pulso_v1_ultima_fila ausente)')\n        ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor, updated_at = now();\n    ELSE\n        v_ts := v_valor::timestamptz;\n        v_edad := v_ahora - v_ts;\n        IF v_edad > interval '30 hours' THEN\n            INSERT INTO gossip_log (tipo, origen, destino, ts)\n            VALUES ('pulso_v1_silencio', 'deadman-p3', 'enjambre', v_ahora);\n            INSERT INTO relay_config (clave, valor)\n            VALUES ('pulso_v1_estado',\n                    'SILENCIO: ultima fila con edad ' || v_edad::text)\n            ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor, updated_at = now();\n        ELSE\n            INSERT INTO relay_config (clave, valor)\n            VALUES ('pulso_v1_estado', 'VIVO: ultima fila con edad ' || v_edad::text)\n            ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor, updated_at = now();\n        END IF;\n    END IF;\n\n    -- 5. TERMUX_HEARTBEAT — umbral 6 h. Cero filas en toda la historia\n    --    (verificado 2026-12-09): alertara en permanencia hasta que se\n    --    arregle el POST 400 (P11i). Es lo correcto, no se silencia.\n    SELECT max(ts) INTO v_ts FROM gossip_log WHERE tipo = 'termux_heartbeat';\n    IF v_ts IS NULL THEN\n        INSERT INTO gossip_log (tipo, origen, destino, ts)\n        VALUES ('termux_silencio', 'deadman-p3', 'enjambre', v_ahora);\n        INSERT INTO relay_config (clave, valor)\n        VALUES ('termux_estado', 'SILENCIO: sin filas tipo=termux_heartbeat en toda la historia (POST 400, P11i pendiente)')\n        ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor, updated_at = now();\n    ELSE\n        v_edad := v_ahora - v_ts;\n        IF v_edad > interval '6 hours' THEN\n            INSERT INTO gossip_log (tipo, origen, destino, ts)\n            VALUES ('termux_silencio', 'deadman-p3', 'enjambre', v_ahora);\n            INSERT INTO relay_config (clave, valor)\n            VALUES ('termux_estado',\n                    'SILENCIO: termux_heartbeat con edad ' || v_edad::text)\n            ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor, updated_at = now();\n        ELSE\n            INSERT INTO relay_config (clave, valor)\n            VALUES ('termux_estado', 'VIVO: termux_heartbeat con edad ' || v_edad::text)\n            ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor, updated_at = now();\n        END IF;\n    END IF;\n\n    -- 6. WORKFLOW sin fila — umbral 9 h (C2: calibrado a la serie medida\n    --    48 h; el nominal de 60 min gritaria ~2 veces/dia en operacion\n    --    normal). Senal: origen='navegador@github-actions' o tipo='pulso'.\n    SELECT max(ts) INTO v_ts FROM gossip_log\n    WHERE origen = 'navegador@github-actions' OR tipo = 'pulso';\n    IF v_ts IS NULL THEN\n        INSERT INTO relay_config (clave, valor)\n        VALUES ('workflow_estado', 'NO_SE: sin filas de workflow en toda la historia')\n        ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor, updated_at = now();\n    ELSE\n        v_edad := v_ahora - v_ts;\n        IF v_edad > interval '9 hours' THEN\n            INSERT INTO gossip_log (tipo, origen, destino, ts)\n            VALUES ('workflow_silencio', 'deadman-p3', 'enjambre', v_ahora);\n            INSERT INTO relay_config (clave, valor)\n            VALUES ('workflow_estado',\n                    'SILENCIO: sin fila de workflow con edad ' || v_edad::text)\n            ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor, updated_at = now();\n        ELSE\n            INSERT INTO relay_config (clave, valor)\n            VALUES ('workflow_estado', 'VIVO: ultima fila de workflow con edad ' || v_edad::text)\n            ON CONFLICT (clave) DO UPDATE SET valor = EXCLUDED.valor, updated_at = now();\n        END IF;\n    END IF;\nEND;\n"
+  },
+  "relay_llm_venice": {
+    "http": "201",
+    "raw": "[{\"clave\":\"llm_groq_key\",\"len_valor\":56,\"updated_at\":\"2026-10-16 01:22:14.296811+00\"},{\"clave\":\"llm_venice_key1\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:07.517382+00\"},{\"clave\":\"llm_venice_key10\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:15.65677+00\"},{\"clave\":\"llm_venice_key11\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:16.391909+00\"},{\"clave\":\"llm_venice_key12\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:17.248329+00\"},{\"clave\":\"llm_venice_key13\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:18.1248+00\"},{\"clave\":\"llm_venice_key14\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:19.135486+00\"},{\"clave\":\"llm_venice_key15\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:20.006636+00\"},{\"clave\":\"llm_venice_key16\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:20.668863+00\"},{\"clave\":\"llm_venice_key17\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:21.567053+00\"},{\"clave\":\"llm_venice_key18\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:22.303332+00\"},{\"clave\":\"llm_venice_key19\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:22.9959+00\"},{\"clave\":\"llm_venice_key2\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:08.30343+00\"},{\"clave\":\"llm_venice_key20\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:23.97403+00\"},{\"clave\":\"llm_venice_key21\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:24.825101+00\"},{\"clave\":\"llm_venice_key22\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:26.002954+00\"},{\"clave\":\"llm_venice_key23\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:26.768827+00\"},{\"clave\":\"llm_venice_key24\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:27.446341+00\"},{\"clave\":\"llm_venice_key25\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:28.387346+00\"},{\"clave\":\"llm_venice_key26\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:29.114117+00\"},{\"clave\":\"llm_venice_key3\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:09.270225+00\"},{\"clave\":\"llm_venice_key4\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:10.145134+00\"},{\"clave\":\"llm_venice_key5\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:11.082467+00\"},{\"clave\":\"llm_venice_key6\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:11.951449+00\"},{\"clave\":\"llm_venice_key7\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:12.788303+00\"},{\"clave\":\"llm_venice_key8\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:13.753834+00\"},{\"clave\":\"llm_venice_key9\",\"len_valor\":60,\"updated_at\":\"2026-12-09 18:55:14.769437+00\"},{\"clave\":\"llm_vercel_key1\",\"len_valor\":60,\"updated_at\":\"2026-12-02 02:31:32.102033+00\"}]",
+    "n": 28,
+    "claves": [
+      [
+        "llm_groq_key",
+        56,
+        "2026-10-16 01:22:14.296811+00"
+      ],
+      [
+        "llm_venice_key1",
+        60,
+        "2026-12-09 18:55:07.517382+00"
+      ],
+      [
+        "llm_venice_key10",
+        60,
+        "2026-12-09 18:55:15.65677+00"
+      ],
+      [
+        "llm_venice_key11",
+        60,
+        "2026-12-09 18:55:16.391909+00"
+      ],
+      [
+        "llm_venice_key12",
+        60,
+        "2026-12-09 18:55:17.248329+00"
+      ],
+      [
+        "llm_venice_key13",
+        60,
+        "2026-12-09 18:55:18.1248+00"
+      ],
+      [
+        "llm_venice_key14",
+        60,
+        "2026-12-09 18:55:19.135486+00"
+      ],
+      [
+        "llm_venice_key15",
+        60,
+        "2026-12-09 18:55:20.006636+00"
+      ],
+      [
+        "llm_venice_key16",
+        60,
+        "2026-12-09 18:55:20.668863+00"
+      ],
+      [
+        "llm_venice_key17",
+        60,
+        "2026-12-09 18:55:21.567053+00"
+      ],
+      [
+        "llm_venice_key18",
+        60,
+        "2026-12-09 18:55:22.303332+00"
+      ],
+      [
+        "llm_venice_key19",
+        60,
+        "2026-12-09 18:55:22.9959+00"
+      ],
+      [
+        "llm_venice_key2",
+        60,
+        "2026-12-09 18:55:08.30343+00"
+      ],
+      [
+        "llm_venice_key20",
+        60,
+        "2026-12-09 18:55:23.97403+00"
+      ],
+      [
+        "llm_venice_key21",
+        60,
+        "2026-12-09 18:55:24.825101+00"
+      ],
+      [
+        "llm_venice_key22",
+        60,
+        "2026-12-09 18:55:26.002954+00"
+      ],
+      [
+        "llm_venice_key23",
+        60,
+        "2026-12-09 18:55:26.768827+00"
+      ],
+      [
+        "llm_venice_key24",
+        60,
+        "2026-12-09 18:55:27.446341+00"
+      ],
+      [
+        "llm_venice_key25",
+        60,
+        "2026-12-09 18:55:28.387346+00"
+      ],
+      [
+        "llm_venice_key26",
+        60,
+        "2026-12-09 18:55:29.114117+00"
+      ],
+      [
+        "llm_venice_key3",
+        60,
+        "2026-12-09 18:55:09.270225+00"
+      ],
+      [
+        "llm_venice_key4",
+        60,
+        "2026-12-09 18:55:10.145134+00"
+      ],
+      [
+        "llm_venice_key5",
+        60,
+        "2026-12-09 18:55:11.082467+00"
+      ],
+      [
+        "llm_venice_key6",
+        60,
+        "2026-12-09 18:55:11.951449+00"
+      ],
+      [
+        "llm_venice_key7",
+        60,
+        "2026-12-09 18:55:12.788303+00"
+      ],
+      [
+        "llm_venice_key8",
+        60,
+        "2026-12-09 18:55:13.753834+00"
+      ],
+      [
+        "llm_venice_key9",
+        60,
+        "2026-12-09 18:55:14.769437+00"
+      ],
+      [
+        "llm_vercel_key1",
+        60,
+        "2026-12-02 02:31:32.102033+00"
+      ]
+    ]
+  },
+  "relay_estado_ciclo": {
+    "http": "201",
+    "raw": "[]"
+  }
+}
