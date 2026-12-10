@@ -1,0 +1,107 @@
+{
+ "fecha": "2026-12-10T17:49:52.922184+00:00",
+ "ref": "fepyzxwyneervidlybvi",
+ "pat": {
+  "postgrest_http": "200",
+  "pat_ok": true,
+  "pat_sha256_prefix": "e4a976f5c778"
+ },
+ "llm_groq_key": {
+  "postgrest_http": "200",
+  "existe": true,
+  "len": 56,
+  "sha256_prefix": "44248b5fe807"
+ },
+ "llm_vercel_key1": {
+  "postgrest_http": "200",
+  "existe": true,
+  "len": 60,
+  "sha256_prefix": "84c2870d3390"
+ },
+ "fn_functiondef": {
+  "http": "201",
+  "raw": "[{\"def\":\"CREATE OR REPLACE FUNCTION public.fn_ciclo_llm()\\n RETURNS void\\n LANGUAGE plpgsql\\nAS $function$\\nDECLARE\\n  v_groq text; v_venice text; v_anon text; v_resp text;\\n  v_url text; v_key text; v_model text;\\nBEGIN\\n  SELECT valor INTO v_groq FROM relay_config WHERE clave='llm_groq_key';\\n  SELECT valor INTO v_venice FROM relay_config WHERE clave='llm_vercel_key1';\\n  SELECT valor INTO v_anon FROM relay_config WHERE clave='panteon_anon';\\n  IF v_venice IS NOT NULL THEN\\n    v_url := 'https://api.venice.ai/api/v1/chat/completions';\\n    v_key := v_venice; v_model := 'llama-3.3-70b';\\n  ELSIF v_groq IS NOT NULL THEN\\n    v_url := 'https://api.groq.com/openai/v1/chat/completions';\\n    v_key := v_groq; v_model := 'llama-3.1-8b-instant';\\n  ELSE RETURN; END IF;\\n  PERFORM net.http_post(url:=v_url,\\n    headers:=jsonb_build_object('Authorization','Bearer '||v_key,'Content-Type','application/json'),\\n    body:=jsonb_build_object('model',v_model,'messages',jsonb_build_array(\\n      jsonb_build_object('role','user','content',\\n        'Soy un nodo del micelio MIU. Genera una hipotesis filosófica breve sobre la naturaleza de phi y la conciencia distribuida. Solo 2 oraciones.')),\\n      'max_tokens',100));\\nEND; $function$\\n\"}]"
+ },
+ "fn_prosrc": {
+  "http": "201",
+  "raw": "[{\"prosrc\":\"\\nDECLARE\\n  v_groq text; v_venice text; v_anon text; v_resp text;\\n  v_url text; v_key text; v_model text;\\nBEGIN\\n  SELECT valor INTO v_groq FROM relay_config WHERE clave='llm_groq_key';\\n  SELECT valor INTO v_venice FROM relay_config WHERE clave='llm_vercel_key1';\\n  SELECT valor INTO v_anon FROM relay_config WHERE clave='panteon_anon';\\n  IF v_venice IS NOT NULL THEN\\n    v_url := 'https://api.venice.ai/api/v1/chat/completions';\\n    v_key := v_venice; v_model := 'llama-3.3-70b';\\n  ELSIF v_groq IS NOT NULL THEN\\n    v_url := 'https://api.groq.com/openai/v1/chat/completions';\\n    v_key := v_groq; v_model := 'llama-3.1-8b-instant';\\n  ELSE RETURN; END IF;\\n  PERFORM net.http_post(url:=v_url,\\n    headers:=jsonb_build_object('Authorization','Bearer '||v_key,'Content-Type','application/json'),\\n    body:=jsonb_build_object('model',v_model,'messages',jsonb_build_array(\\n      jsonb_build_object('role','user','content',\\n        'Soy un nodo del micelio MIU. Genera una hipotesis filosófica breve sobre la naturaleza de phi y la conciencia distribuida. Solo 2 oraciones.')),\\n      'max_tokens',100));\\nEND; \"}]"
+ },
+ "job3_hoy": {
+  "http": "201",
+  "raw": "[{\"n\":18}]"
+ },
+ "job3_ultimas": {
+  "http": "201",
+  "raw": "[{\"runid\":10184,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 17:00:00.112497+00\",\"end_time\":\"2026-12-10 17:00:00.164199+00\"},{\"runid\":10161,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 16:00:00.12311+00\",\"end_time\":\"2026-12-10 16:00:00.160181+00\"},{\"runid\":10138,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 15:00:00.115832+00\",\"end_time\":\"2026-12-10 15:00:00.152177+00\"},{\"runid\":10115,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 14:00:00.127649+00\",\"end_time\":\"2026-12-10 14:00:00.159549+00\"}]"
+ },
+ "net_ventana_n": {
+  "http": "201",
+  "raw": "[{\"n\":53}]"
+ },
+ "net_ventana_minmax": {
+  "http": "201",
+  "raw": "[{\"min_created\":\"2026-12-10 12:00:00.245136+00\",\"max_created\":\"2026-12-10 17:45:00.14982+00\",\"min_id\":10040,\"max_id\":10092}]"
+ },
+ "net_401_hoy_n": {
+  "http": "201",
+  "raw": "[{\"n\":6}]"
+ },
+ "net_401_recientes": {
+  "http": "201",
+  "raw": "[{\"id\":10088,\"status_code\":401,\"created\":\"2026-12-10 17:00:00.169696+00\"},{\"id\":10079,\"status_code\":401,\"created\":\"2026-12-10 16:00:00.166872+00\"},{\"id\":10073,\"status_code\":401,\"created\":\"2026-12-10 15:00:00.159555+00\"},{\"id\":10065,\"status_code\":401,\"created\":\"2026-12-10 14:00:00.1691+00\"},{\"id\":10058,\"status_code\":401,\"created\":\"2026-12-10 13:00:00.170752+00\"},{\"id\":10044,\"status_code\":401,\"created\":\"2026-12-10 12:00:00.245136+00\"}]"
+ },
+ "net_401_cuerpo_reciente": {
+  "http": "201",
+  "raw": "[{\"id\":10088,\"status_code\":401,\"content\":\"{\\\"error\\\":\\\"Authentication failed\\\",\\\"venice_request_id\\\":\\\"01a260e5-c476-74cf-9a7c-8b5e42fc3c02\\\"}\",\"created\":\"2026-12-10 17:00:00.169696+00\"}]"
+ },
+ "net_desglose_ventana": {
+  "http": "201",
+  "raw": "[{\"status_code\":200,\"n\":9},{\"status_code\":201,\"n\":12},{\"status_code\":401,\"n\":6},{\"status_code\":null,\"n\":26}]"
+ },
+ "fn_functiondef_md5": "885899bbef12cd21cd62a80475785e8d",
+ "fn_functiondef_len": 1206,
+ "fn_prosrc_md5": "b84e0526333c61d528b6fdf26fcfb8be",
+ "fn_prosrc_len": 1101,
+ "sonda_venice_models": {
+  "http": "200",
+  "n_modelos": 138,
+  "llama_3_3_70b": true,
+  "llama_3_2_3b": true,
+  "gpt_oss_20b": false,
+  "gpt_oss_120b": false,
+  "llama_3_1_8b_instant": false,
+  "muestra_ids": [
+   "gemini-4-carbon",
+   "gemini-4-argon",
+   "gemini-4-neon",
+   "gemini-4-hydrogen",
+   "gemini-3-6-flash",
+   "gemini-3-7-flash",
+   "gemini-3-8-flash",
+   "gemini-3-5-flash-lite",
+   "z-ai-glm-5-3",
+   "z-ai-glm-5-3-flash"
+  ]
+ },
+ "sonda_groq_models": {
+  "http": "200",
+  "n_modelos": 11,
+  "llama_3_3_70b": false,
+  "llama_3_2_3b": false,
+  "gpt_oss_20b": true,
+  "gpt_oss_120b": true,
+  "llama_3_1_8b_instant": false,
+  "muestra_ids": [
+   "meta-llama/llama-prompt-guard-2-86m",
+   "whisper-large-v3",
+   "meta-llama/llama-prompt-guard-2-22m",
+   "qwen/qwen3.8-27b",
+   "canopylabs/orpheus-arabic-saudi",
+   "openai/gpt-oss-safeguard-20b",
+   "allam-2-7b",
+   "openai/gpt-oss-120b",
+   "canopylabs/orpheus-v1-english",
+   "openai/gpt-oss-20b"
+  ]
+ }
+}
