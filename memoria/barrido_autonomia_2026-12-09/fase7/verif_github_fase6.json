@@ -1,0 +1,389 @@
+[
+ {
+  "rel": "addendum_mediodia_2026-12-10.md",
+  "size": 12700,
+  "md5": "43f8d84515e55e297435a73b2bfa225e",
+  "blob": "d55798a8fbf81e647d040f83c612d5c761d84000",
+  "remote_blob": "d55798a8fbf81e647d040f83c612d5c761d84000",
+  "ok": true,
+  "commit": "1ba51417818cdb3b5753769f4002e8fee4d6358a"
+ },
+ {
+  "rel": "fase6_frenteB_sonda2_2026-12-10.json",
+  "size": 12544,
+  "md5": "d51a189d547c512264f5c203c563e6e4",
+  "blob": "750695b695ef7e5a68dc347618170a4ca11c3693",
+  "remote_blob": "750695b695ef7e5a68dc347618170a4ca11c3693",
+  "ok": true,
+  "commit": "e132cce3cc257d7aeca5d7aa40b893f9d8aa1e58"
+ },
+ {
+  "rel": "fase6_frenteB_sonda3_2026-12-10.json",
+  "size": 3368,
+  "md5": "1d2397457f873e7a2016f301d40875c2",
+  "blob": "7abd3bc08fad199952e48ca86d8bacd8d8c98d87",
+  "remote_blob": "7abd3bc08fad199952e48ca86d8bacd8d8c98d87",
+  "ok": true,
+  "commit": "5a95f2670bc3c6981291d6da4459191658979a21"
+ },
+ {
+  "rel": "fase6_frenteB_sonda4_2026-12-10.json",
+  "size": 1925,
+  "md5": "67d805c53bac7108f3a8aaa93eb13f58",
+  "blob": "3be62ff41c75b2796e6b8fe9e733f5ab998dcac6",
+  "remote_blob": "3be62ff41c75b2796e6b8fe9e733f5ab998dcac6",
+  "ok": true,
+  "commit": "516f285c2ac392c7aa0aa11cb7c934f6d246bd01"
+ },
+ {
+  "rel": "fase6_frenteB_sonda_2026-12-10.json",
+  "size": 22554,
+  "md5": "d0ef8f404cfbac126896edbefc94d0bf",
+  "blob": "ec3ffa2830e97135d6af99ee7bba1a5805a92d6d",
+  "remote_blob": "ec3ffa2830e97135d6af99ee7bba1a5805a92d6d",
+  "ok": true,
+  "commit": "d18b4adfcbe9f53c3671a6d4671be8e68bb055e1"
+ },
+ {
+  "rel": "fase6_frenteB_workersai_2026-12-10.json",
+  "size": 697,
+  "md5": "d7868ef3a4ab762b0779f168c7cb5c7c",
+  "blob": "50bf93e81e5e7c76065558e9d630f0c516437841",
+  "remote_blob": "50bf93e81e5e7c76065558e9d630f0c516437841",
+  "ok": true,
+  "commit": "e813a2297cc0dab43d8785277343cfe611c45b4d"
+ },
+ {
+  "rel": "mapa_organismo_necesidades_borrador.md",
+  "size": 39968,
+  "md5": "05c81ea96d593925072a3d4331585382",
+  "blob": "628218b79503af26eea02875fbbd392b35e9bc1d",
+  "remote_blob": "628218b79503af26eea02875fbbd392b35e9bc1d",
+  "ok": true,
+  "commit": "f0981c7636d0460f421c3ec6e3947042bc41e423"
+ },
+ {
+  "rel": "organo_corazon_circulacion.md",
+  "size": 17946,
+  "md5": "cb48adc4ca2ed4657765c5dc2d9325b1",
+  "blob": "d42f6571e79c084c9b1f52476797a1678c68e7dc",
+  "remote_blob": "d42f6571e79c084c9b1f52476797a1678c68e7dc",
+  "ok": true,
+  "commit": "b3712011208b855c7a2bb97e498c8064ed9320ea"
+ },
+ {
+  "rel": "organo_dependencias_spf.md",
+  "size": 39558,
+  "md5": "5e1d0f8900bd8c50ef6855ae83d134ab",
+  "blob": "899ccd8533a6a8ea7d2383aa1e9a2234195a83f4",
+  "remote_blob": "899ccd8533a6a8ea7d2383aa1e9a2234195a83f4",
+  "ok": true,
+  "commit": "af4ab6607c675d297faac57c72223318bb1e35ee"
+ },
+ {
+  "rel": "organo_inmune_digestion.md",
+  "size": 30280,
+  "md5": "68244e6a3483dc061876e0b17a381564",
+  "blob": "4440b4a7d453e85cc319922d100e7354fa29ad22",
+  "remote_blob": "4440b4a7d453e85cc319922d100e7354fa29ad22",
+  "ok": true,
+  "commit": "fc134d455bc7adb02b35cc5b4f20de9698ac8ec5"
+ },
+ {
+  "rel": "organo_piel_extremidades.md",
+  "size": 21463,
+  "md5": "2616c42869963e329a4ecfaf6e46b363",
+  "blob": "e13f9fd77c4cd797b9fbaad7a005c127258a9d36",
+  "remote_blob": "e13f9fd77c4cd797b9fbaad7a005c127258a9d36",
+  "ok": true,
+  "commit": "e9004b832965d55063dae5fb1ed512895a793cdf"
+ },
+ {
+  "rel": "organo_piel_extremidades_bruto_2026-12-10.json",
+  "size": 23862,
+  "md5": "c1dbfc8423c673ddb97f278e7b15196b",
+  "blob": "df0b2370abb2438cc0ece3032eb64ca1ce889117",
+  "remote_blob": "df0b2370abb2438cc0ece3032eb64ca1ce889117",
+  "ok": true,
+  "commit": "92569b7a036a074abf8a25f9d9a7994ad551ccf6"
+ },
+ {
+  "rel": "organo_piel_sonda_2026-12-10.py",
+  "size": 10994,
+  "md5": "4021e7280909d591b04a63845291bad3",
+  "blob": "bfd74090372637e799c7facfaf34a94c68350275",
+  "remote_blob": "bfd74090372637e799c7facfaf34a94c68350275",
+  "ok": true,
+  "commit": "09ac448bb46a6fe159f45d8e11a34bc9032fb75f"
+ },
+ {
+  "rel": "organo_reproduccion_esqueleto.md",
+  "size": 23188,
+  "md5": "33df49db80701d6b8f8a0b4822c13101",
+  "blob": "6744322548e55451fa73451d59f847a54f566102",
+  "remote_blob": "6744322548e55451fa73451d59f847a54f566102",
+  "ok": true,
+  "commit": "24ee5b1a0e229c776168b704c7eed4213a489f8e"
+ },
+ {
+  "rel": "organo_respiracion_energia.md",
+  "size": 22209,
+  "md5": "cbdc5138489fe629c24e883d425bec13",
+  "blob": "6e2a700a4479f713d39c7be41ce3239ea451c556",
+  "remote_blob": "6e2a700a4479f713d39c7be41ce3239ea451c556",
+  "ok": true,
+  "commit": "b0b404fb2768fce327ed71edf4fb32cc49b476c2"
+ },
+ {
+  "rel": "organo_sentidos_nervioso.md",
+  "size": 22137,
+  "md5": "4b910f8ee50fb222ca5fd93561d94851",
+  "blob": "ce8dddfc3ceab5d0dc1888ad988e39eea84e729e",
+  "remote_blob": "ce8dddfc3ceab5d0dc1888ad988e39eea84e729e",
+  "ok": true,
+  "commit": "ae66f35b2d547a8b33999cb8b92b65038366cb0c"
+ },
+ {
+  "rel": "sonda_corazon_fase6.py",
+  "size": 6885,
+  "md5": "d6b35e453e516d2a80f13890c210e36b",
+  "blob": "1155bdf07e17356e2ea15dd266602a7be2b4548b",
+  "remote_blob": "1155bdf07e17356e2ea15dd266602a7be2b4548b",
+  "ok": true,
+  "commit": "574ba3eeca2fae697eef9d5953b2db4ea9120204"
+ },
+ {
+  "rel": "sonda_corazon_fase6_bruto_2026-12-10.json",
+  "size": 18980,
+  "md5": "71ff55a64a8bb619d8905103df034361",
+  "blob": "5badf703085307d0549779a706fc9fbf1c4d6d36",
+  "remote_blob": "5badf703085307d0549779a706fc9fbf1c4d6d36",
+  "ok": true,
+  "commit": "e391f34480ebc00f8ab37e0695466ec7b9c6a7fc"
+ },
+ {
+  "rel": "sonda_corazon_fase6_paso2.py",
+  "size": 6061,
+  "md5": "45cb037525a49881321448e55d88cab8",
+  "blob": "1df90ee1c460d39758e4f9301fdc570600dcd50e",
+  "remote_blob": "1df90ee1c460d39758e4f9301fdc570600dcd50e",
+  "ok": true,
+  "commit": "fad853b9c86fa609be832a825424b1d9fd61c6b1"
+ },
+ {
+  "rel": "sonda_corazon_fase6_paso2_bruto_2026-12-10.json",
+  "size": 16652,
+  "md5": "602788e709191511d7b2ac5acc8b9b73",
+  "blob": "0be254b3a97776c62311c30342006b88b34ed473",
+  "remote_blob": "0be254b3a97776c62311c30342006b88b34ed473",
+  "ok": true,
+  "commit": "3b2cd7b28e64b89b76fad727ddaefb3b13936adb"
+ },
+ {
+  "rel": "sonda_dependencias_fase6_bruto_2026-12-10.json",
+  "size": 3293,
+  "md5": "58040cbf536c83030707137df05d8cff",
+  "blob": "e39968eb76a975f30c3cd40c57d2476e207f60ec",
+  "remote_blob": "e39968eb76a975f30c3cd40c57d2476e207f60ec",
+  "ok": true,
+  "commit": "d9e25e6d288bb602520f34f86fdbb7ee9f7c55b8"
+ },
+ {
+  "rel": "sonda_gh_paginado_2026-12-10.json",
+  "size": 260,
+  "md5": "900d96d408d400fd7bb363b96556bf14",
+  "blob": "295482dff3854c236e30f693660dc096bf907f7f",
+  "remote_blob": "295482dff3854c236e30f693660dc096bf907f7f",
+  "ok": true,
+  "commit": "7b4edcf5d69ac4b5ff4ff5c33a11631d8ce4b2ff"
+ },
+ {
+  "rel": "sonda_inmune_digestion_2026-12-10.py",
+  "size": 9383,
+  "md5": "8c2cfd001c873707a2762754ade50612",
+  "blob": "2e63a5e6cec857d1057c0616e20ce3cc77b6a1f5",
+  "remote_blob": "2e63a5e6cec857d1057c0616e20ce3cc77b6a1f5",
+  "ok": true,
+  "commit": "88b66c82776742295ef18c35c4243190921c5b37"
+ },
+ {
+  "rel": "sonda_inmune_digestion_bruto_2026-12-10.json",
+  "size": 13160,
+  "md5": "a37aadcac82737c02034b3072df3ea5b",
+  "blob": "afd3290221cef7d85b2c2b04e242ec123ace14e9",
+  "remote_blob": "afd3290221cef7d85b2c2b04e242ec123ace14e9",
+  "ok": true,
+  "commit": "ed20ae1d4adcfade2e67a64ac4ffdc4411b98c3b"
+ },
+ {
+  "rel": "sonda_inmune_digestion_paso2_bruto_2026-12-10.json",
+  "size": 14707,
+  "md5": "348ddf36fa38f2bee7e20ae5929f2d56",
+  "blob": "de2ed8646abe581c80df899ce778b834d7563cbe",
+  "remote_blob": "de2ed8646abe581c80df899ce778b834d7563cbe",
+  "ok": true,
+  "commit": "84592ccaf0a5f156e818bb10f7658a8f38482621"
+ },
+ {
+  "rel": "sonda_l7_fase6_bruto_2026-12-10.json",
+  "size": 96830,
+  "md5": "2903b9db65bdd3280bf7070edaedd58d",
+  "blob": "48d926e52b6c5ef596aba93a15c63ce2417d5583",
+  "remote_blob": "48d926e52b6c5ef596aba93a15c63ce2417d5583",
+  "ok": true,
+  "commit": "12f94a1c273f4beb7c1d59f8de289a406e350cec"
+ },
+ {
+  "rel": "sonda_mediodia_1205_bruto_2026-12-10.json",
+  "size": 2584,
+  "md5": "7d8c385dd99c5326fbbc8918f403d9ac",
+  "blob": "eccd1ca12f492e47a50a53a7c11e375c69962525",
+  "remote_blob": "eccd1ca12f492e47a50a53a7c11e375c69962525",
+  "ok": true,
+  "commit": "0664586e9d25de7399b978a15276c09d4e96a7ac"
+ },
+ {
+  "rel": "sonda_mediodia_1205_diagnostico.py",
+  "size": 4202,
+  "md5": "effdf664832700a07936c7ac62b0a2e1",
+  "blob": "21c9353e180d63c498c33ede88e27ed604aaa2d5",
+  "remote_blob": "21c9353e180d63c498c33ede88e27ed604aaa2d5",
+  "ok": true,
+  "commit": "654e8b7b265c574eb606ec12527121c539951991"
+ },
+ {
+  "rel": "sonda_mediodia_1205_diagnostico_bruto_2026-12-10.json",
+  "size": 4572,
+  "md5": "c814e7dbf26e644fd0e48520e518aed5",
+  "blob": "f285e922a6887f15819a9a1e01dfe766af81f8d3",
+  "remote_blob": "f285e922a6887f15819a9a1e01dfe766af81f8d3",
+  "ok": true,
+  "commit": "268c40a4aa8644da8e465fba9296625c004e89d8"
+ },
+ {
+  "rel": "sonda_mediodia_1205_vigia.py",
+  "size": 4063,
+  "md5": "914492a4c228b4d9fce14721c1171382",
+  "blob": "1de008d192ad7327ef78f30ad82d28301fea6f77",
+  "remote_blob": "1de008d192ad7327ef78f30ad82d28301fea6f77",
+  "ok": true,
+  "commit": "b6f677bc1b300a439d6f24d9f0e481a0ff287aca"
+ },
+ {
+  "rel": "sonda_mediodia_1205_vigia_bruto_2026-12-10.json",
+  "size": 7022,
+  "md5": "dd107c779d4139a882e9b12a19007fbf",
+  "blob": "89a1ebdf9c87e13c4ebc3662b84ba490043dcaf3",
+  "remote_blob": "89a1ebdf9c87e13c4ebc3662b84ba490043dcaf3",
+  "ok": true,
+  "commit": "e32edb112e0b890f8b089925a9e1ff5b56809851"
+ },
+ {
+  "rel": "sonda_mediodia_1235_vigia.py",
+  "size": 4445,
+  "md5": "d31afe154ad4c98d6942300339556edf",
+  "blob": "2863e47f6d2965393f6218c9bad20fd136679fec",
+  "remote_blob": "2863e47f6d2965393f6218c9bad20fd136679fec",
+  "ok": true,
+  "commit": "f8a1966b4e0adc49373bdc8b52c7b259ab81829e"
+ },
+ {
+  "rel": "sonda_mediodia_1235_vigia_bruto_2026-12-10.json",
+  "size": 8951,
+  "md5": "d1b1e37b61c3d1aa1d8dcc1848602d92",
+  "blob": "f076dfb05c20006f460b2cbbc2ae032522a01d31",
+  "remote_blob": "f076dfb05c20006f460b2cbbc2ae032522a01d31",
+  "ok": true,
+  "commit": "479ee02e6afb3e0fb9ab42dcaabd9c4c8f4b8457"
+ },
+ {
+  "rel": "sonda_mediodia_fase6.py",
+  "size": 9381,
+  "md5": "9166687d738c4170c869707ef52c5e34",
+  "blob": "ac3566bcfc16f93f4915554db9e9beed52fe0fe5",
+  "remote_blob": "ac3566bcfc16f93f4915554db9e9beed52fe0fe5",
+  "ok": true,
+  "commit": "bbeb385874887a390ca412c562eaee6d85114ad5"
+ },
+ {
+  "rel": "sonda_reproduccion_fase6.py",
+  "size": 4981,
+  "md5": "7d458c5337a5847c745db9a72c4fcde5",
+  "blob": "c176a9a87a77237e3cc4013aceda79022096a597",
+  "remote_blob": "c176a9a87a77237e3cc4013aceda79022096a597",
+  "ok": true,
+  "commit": "43f7a61d2c1a9609c81cb8a87233c37dd62a4309"
+ },
+ {
+  "rel": "sonda_reproduccion_fase6_bruto_2026-12-10.json",
+  "size": 39550,
+  "md5": "de38f8a0fb33020472f056d59de47afe",
+  "blob": "0f5e2081fb3aa5afaa29cefbcfce558bdec94b0d",
+  "remote_blob": "0f5e2081fb3aa5afaa29cefbcfce558bdec94b0d",
+  "ok": true,
+  "commit": "1ec2023a0419a1d043ff6dd3c56e889d847a65f1"
+ },
+ {
+  "rel": "sonda_sentidos_fase6.py",
+  "size": 15619,
+  "md5": "b989ade5a9e612f91bd5fc89161d6c27",
+  "blob": "7af5ef945264e9a3d112f5d75b3398852b3c4d2b",
+  "remote_blob": "7af5ef945264e9a3d112f5d75b3398852b3c4d2b",
+  "ok": true,
+  "commit": "fa0ddc172cadaf3a04264fc62764de65a944ec68"
+ },
+ {
+  "rel": "sonda_sentidos_fase6_bruto_2026-12-10.json",
+  "size": 28351,
+  "md5": "f387a30f3fa28e6ee8065f2eb2373e23",
+  "blob": "93b093ebf80bc9a89154b52fe4c46918ab0abae4",
+  "remote_blob": "93b093ebf80bc9a89154b52fe4c46918ab0abae4",
+  "ok": true,
+  "commit": "1d67c6a549b7159d76e7e9330e43007fc087de19"
+ },
+ {
+  "rel": "sonda_sentidos_fase6_seguimiento.py",
+  "size": 8016,
+  "md5": "831818ebbbd700a39bd36e93c0a3a81d",
+  "blob": "bdb2256877f7368baeb0bbd793452dcd23041089",
+  "remote_blob": "bdb2256877f7368baeb0bbd793452dcd23041089",
+  "ok": true,
+  "commit": "c24a1c38f422b3319e5313a015363400ce7db5f0"
+ },
+ {
+  "rel": "sonda_sentidos_fase6_seguimiento_2026-12-10.json",
+  "size": 11754,
+  "md5": "40a30ac2578a7a3231f00055fcff09a8",
+  "blob": "b8f0a35f5347a41a8344d02b73935f71106d355b",
+  "remote_blob": "b8f0a35f5347a41a8344d02b73935f71106d355b",
+  "ok": true,
+  "commit": "f0203dcb6a2b122b8eec51bffb8d8cdff00d948e"
+ },
+ {
+  "rel": "verificacion_consistencia_fase6.md",
+  "size": 36381,
+  "md5": "3435dbacd0425ce8791d1191fb08185d",
+  "blob": "49c59a7888962588c0b1bf2b518584366c4e678a",
+  "remote_blob": "49c59a7888962588c0b1bf2b518584366c4e678a",
+  "ok": true,
+  "commit": "b3225727838f38bc92eca3d2c7bb16d248f45347"
+ },
+ {
+  "rel": "informe_ejecucion_fase6_2026-12-10.md",
+  "extra": true,
+  "remote_blob": null,
+  "ok": false
+ },
+ {
+  "rel": "lista_decisiones_fase6.md",
+  "extra": true,
+  "remote_blob": null,
+  "ok": false
+ },
+ {
+  "rel": "persistencia_fase6_MANIFIESTO.md",
+  "extra": true,
+  "remote_blob": null,
+  "ok": false
+ }
+]
