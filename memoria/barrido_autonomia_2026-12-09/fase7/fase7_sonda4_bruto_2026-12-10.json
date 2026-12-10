@@ -1,0 +1,90 @@
+{
+ "fecha_inicio_utc": "2026-12-10T15:09:28.112856+00:00",
+ "dryrun": {
+  "error": "lectura_coord",
+  "http": 0
+ },
+ "count_compuesto_repite": {
+  "http": "201",
+  "raw": "[{\"relay\":1,\"guion_bajo\":29,\"gossip\":6497,\"ts_now\":\"2026-12-10 15:09:32.522441+00\"}]"
+ },
+ "count_1_ahora": {
+  "http": "201",
+  "raw": "[{\"n\":1157}]"
+ },
+ "pgnet_200_ts": {
+  "http": "201",
+  "raw": "[{\"id\":10050,\"status_code\":200,\"created\":\"2026-12-10 12:30:00.190426+00\"},{\"id\":10056,\"status_code\":200,\"created\":\"2026-12-10 12:30:00.190426+00\"},{\"id\":10054,\"status_code\":200,\"created\":\"2026-12-10 12:30:00.190426+00\"},{\"id\":10053,\"status_code\":200,\"created\":\"2026-12-10 12:30:00.190426+00\"},{\"id\":10049,\"status_code\":200,\"created\":\"2026-12-10 12:30:00.190426+00\"},{\"id\":10055,\"status_code\":200,\"created\":\"2026-12-10 12:30:00.190426+00\"},{\"id\":10051,\"status_code\":200,\"created\":\"2026-12-10 12:30:00.190426+00\"},{\"id\":10052,\"status_code\":200,\"created\":\"2026-12-10 12:30:00.190426+00\"},{\"id\":10048,\"status_code\":200,\"created\":\"2026-12-10 12:30:00.190426+00\"}]"
+ },
+ "pgnet_401_ts": {
+  "http": "201",
+  "raw": "[{\"id\":10028,\"status_code\":401,\"err\":\"\",\"created\":\"2026-12-10 10:00:00.170525+00\"},{\"id\":10034,\"status_code\":401,\"err\":\"\",\"created\":\"2026-12-10 11:00:00.164985+00\"},{\"id\":10044,\"status_code\":401,\"err\":\"\",\"created\":\"2026-12-10 12:00:00.245136+00\"},{\"id\":10058,\"status_code\":401,\"err\":\"\",\"created\":\"2026-12-10 13:00:00.170752+00\"},{\"id\":10065,\"status_code\":401,\"err\":\"\",\"created\":\"2026-12-10 14:00:00.1691+00\"},{\"id\":10073,\"status_code\":401,\"err\":\"\",\"created\":\"2026-12-10 15:00:00.159555+00\"}]"
+ },
+ "pgnet_201_ts": {
+  "http": "201",
+  "raw": "[{\"n\":13,\"min_c\":\"2026-12-10 09:10:00.120176+00\",\"max_c\":\"2026-12-10 15:00:00.159555+00\"}]"
+ },
+ "destinos_conteo": {
+  "axgi": {
+   "ref": "axgivfmedgnyfktknmfl",
+   "token_http": "200",
+   "ts_utc": "2026-12-10T15:09:37.579191+00:00",
+   "token_tipo": "jwt",
+   "token_en_coord": true,
+   "relay_content_range": "*/784",
+   "relay_http_status": "HTTP/1.1 206 Partial Content",
+   "curl_rc": 0
+  },
+  "dypq": {
+   "ref": "dypqkmseafwhjzigkxrm",
+   "token_http": "200",
+   "ts_utc": "2026-12-10T15:09:40.299986+00:00",
+   "token_tipo": "jwt",
+   "token_en_coord": true,
+   "relay_content_range": "*/794",
+   "relay_http_status": "HTTP/1.1 206 Partial Content",
+   "curl_rc": 0
+  },
+  "gsfq": {
+   "ref": "gsfqmrvjpeszasxyyelw",
+   "token_http": "200",
+   "ts_utc": "2026-12-10T15:09:42.105778+00:00",
+   "token_tipo": "jwt",
+   "token_en_coord": true,
+   "relay_content_range": "*/784",
+   "relay_http_status": "HTTP/1.1 206 Partial Content",
+   "curl_rc": 0
+  },
+  "hwvz": {
+   "ref": "hwvznynuyxkxzvkzcuhn",
+   "token_http": "200",
+   "ts_utc": "2026-12-10T15:09:44.505890+00:00",
+   "token_tipo": "jwt",
+   "token_en_coord": true,
+   "relay_content_range": "*/785",
+   "relay_http_status": "HTTP/1.1 206 Partial Content",
+   "curl_rc": 0
+  },
+  "nrlz": {
+   "ref": "nrlzomttwyrenjmbqlkj",
+   "token_http": "200",
+   "ts_utc": "2026-12-10T15:09:47.009780+00:00",
+   "token_tipo": "jwt",
+   "token_en_coord": true,
+   "relay_content_range": "*/638",
+   "relay_http_status": "HTTP/1.1 206 Partial Content",
+   "curl_rc": 0
+  },
+  "qayr": {
+   "ref": "qayrfuuvwnbikesqyhwo",
+   "token_http": "200",
+   "ts_utc": "2026-12-10T15:09:49.154761+00:00",
+   "token_tipo": "jwt",
+   "token_en_coord": true,
+   "relay_content_range": "*/795",
+   "relay_http_status": "HTTP/1.1 206 Partial Content",
+   "curl_rc": 0
+  }
+ },
+ "fecha_fin_utc": "2026-12-10T15:09:50.247861+00:00"
+}
