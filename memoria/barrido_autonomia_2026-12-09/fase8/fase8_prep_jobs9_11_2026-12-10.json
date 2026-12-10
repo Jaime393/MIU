@@ -1,0 +1,52 @@
+{
+ "fecha": "2026-12-10T17:51:18.516932+00:00",
+ "ref": "fepyzxwyneervidlybvi",
+ "cron_job_9_11": {
+  "http": "201",
+  "raw": "[{\"jobid\":9,\"jobname\":\"medicion-semanal\",\"schedule\":\"0 6 * * 0\",\"active\":true,\"command\":\"SELECT public.fn_medicion_semanal(NULL)\"},{\"jobid\":11,\"jobname\":\"resondeo-excluidos-semanal\",\"schedule\":\"0 5 * * 0\",\"active\":true,\"command\":\"SELECT fn_resondeo_excluidos();\"}]"
+ },
+ "job_run_details_9_11": {
+  "http": "201",
+  "raw": "[]"
+ },
+ "net_req_9729_9732": {
+  "http": "201",
+  "raw": "[{\"n\":0}]"
+ },
+ "net_ventana_actual": {
+  "http": "201",
+  "raw": "[{\"min_id\":10040,\"max_id\":10092,\"n\":53,\"min_created\":\"2026-12-10 12:00:00.245136+00\",\"max_created\":\"2026-12-10 17:45:00.14982+00\"}]"
+ },
+ "tokens_estado_4_objetivo": {
+  "http": "201",
+  "raw": "[{\"clave\":\"groq_api_key_3\",\"estado\":\"muerto\",\"fallos_consecutivos\":109,\"ultimo_fallo\":null,\"ts\":\"2026-10-31 00:00:00+00\"},{\"clave\":\"groq_key3\",\"estado\":\"muerto\",\"fallos_consecutivos\":109,\"ultimo_fallo\":null,\"ts\":\"2026-10-31 00:00:00+00\"},{\"clave\":\"llm_groq_key_4\",\"estado\":\"muerto\",\"fallos_consecutivos\":109,\"ultimo_fallo\":null,\"ts\":\"2026-10-31 00:00:00+00\"},{\"clave\":\"llm_groq_key_5\",\"estado\":\"muerto\",\"fallos_consecutivos\":109,\"ultimo_fallo\":null,\"ts\":\"2026-10-31 00:00:00+00\"}]"
+ },
+ "resondeo_req_actual": {
+  "http": "201",
+  "raw": "[{\"clave\":\"resondeo_req_groq_api_key_3\",\"valor\":\"{\\\"ts\\\": \\\"2026-12-09T19:03:22.875307+00:00\\\", \\\"req\\\": 9729}\",\"updated_at\":\"2026-12-09 19:03:22.875307+00\"},{\"clave\":\"resondeo_req_groq_key3\",\"valor\":\"{\\\"ts\\\": \\\"2026-12-09T19:03:22.875307+00:00\\\", \\\"req\\\": 9730}\",\"updated_at\":\"2026-12-09 19:03:22.875307+00\"},{\"clave\":\"resondeo_req_llm_groq_key_4\",\"valor\":\"{\\\"ts\\\": \\\"2026-12-09T19:03:22.875307+00:00\\\", \\\"req\\\": 9731}\",\"updated_at\":\"2026-12-09 19:03:22.875307+00\"},{\"clave\":\"resondeo_req_llm_groq_key_5\",\"valor\":\"{\\\"ts\\\": \\\"2026-12-09T19:03:22.875307+00:00\\\", \\\"req\\\": 9732}\",\"updated_at\":\"2026-12-09 19:03:22.875307+00\"}]"
+ },
+ "veredictos_frente": {
+  "http": "201",
+  "raw": "[]"
+ },
+ "medicion_semanal_por_semana": {
+  "http": "201",
+  "raw": "[{\"semana_id\":\"2026-W50\",\"n\":12}]"
+ },
+ "medicion_no_medido": {
+  "http": "201",
+  "raw": "[{\"n\":6}]"
+ },
+ "medicion_puntero": {
+  "http": "201",
+  "raw": "[{\"clave\":\"medicion_semanal_ultima\",\"valor\":\"{\\\"avisos\\\": [], \\\"frenos\\\": [], \\\"medido_en\\\": \\\"2026-12-09T18:39:54.513723+00:00\\\", \\\"semana_id\\\": \\\"2026-W50\\\", \\\"proyectos_ok\\\": 1, \\\"pg_net_en_coord\\\": true, \\\"proyectos_error\\\": 10}\",\"updated_at\":\"2026-12-09 18:39:54.513723+00\"}]"
+ },
+ "gossip_medicion_semanal": {
+  "http": "201",
+  "raw": "[{\"id\":9500,\"tipo\":\"medicion_semanal\",\"origen\":\"pg_cron-medicion-semanal\",\"ts\":\"2026-12-09 18:39:54.513723+00\"},{\"id\":9498,\"tipo\":\"medicion_semanal\",\"origen\":\"pg_cron-medicion-semanal\",\"ts\":\"2026-12-09 18:38:36.604882+00\"}]"
+ },
+ "tokens_estado_columnas": {
+  "http": "201",
+  "raw": "[{\"column_name\":\"clave\",\"data_type\":\"text\"},{\"column_name\":\"tipo\",\"data_type\":\"text\"},{\"column_name\":\"estado\",\"data_type\":\"text\"},{\"column_name\":\"ultimo_ok\",\"data_type\":\"timestamp with time zone\"},{\"column_name\":\"ultimo_fallo\",\"data_type\":\"timestamp with time zone\"},{\"column_name\":\"fallos_consecutivos\",\"data_type\":\"integer\"},{\"column_name\":\"ts\",\"data_type\":\"timestamp with time zone\"},{\"column_name\":\"latencia_ms\",\"data_type\":\"integer\"}]"
+ }
+}
