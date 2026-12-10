@@ -1,0 +1,36 @@
+{
+ "fecha": "2026-12-10T07:55:24.027768+00:00",
+ "ref": "fepyzxwyneervidlybvi",
+ "respuestas_hora_en_punto_7d": {
+  "http": "201",
+  "raw": "[{\"h\":\"2026-12-10 07:00:00+00\",\"status_code\":401,\"n\":1},{\"h\":\"2026-12-10 07:00:00+00\",\"status_code\":null,\"n\":3},{\"h\":\"2026-12-10 06:00:00+00\",\"status_code\":401,\"n\":1},{\"h\":\"2026-12-10 06:00:00+00\",\"status_code\":503,\"n\":2},{\"h\":\"2026-12-10 06:00:00+00\",\"status_code\":null,\"n\":2},{\"h\":\"2026-12-10 05:00:00+00\",\"status_code\":401,\"n\":1},{\"h\":\"2026-12-10 05:00:00+00\",\"status_code\":503,\"n\":2},{\"h\":\"2026-12-10 05:00:00+00\",\"status_code\":null,\"n\":1},{\"h\":\"2026-12-10 04:00:00+00\",\"status_code\":401,\"n\":1},{\"h\":\"2026-12-10 04:00:00+00\",\"status_code\":null,\"n\":3},{\"h\":\"2026-12-10 03:00:00+00\",\"status_code\":401,\"n\":1},{\"h\":\"2026-12-10 03:00:00+00\",\"status_code\":null,\"n\":3},{\"h\":\"2026-12-10 02:00:00+00\",\"status_code\":401,\"n\":1},{\"h\":\"2026-12-10 02:00:00+00\",\"status_code\":null,\"n\":3}]"
+ },
+ "respuestas_hora_en_punto_200_muestra": {
+  "http": "201",
+  "raw": "[]"
+ },
+ "respuestas_hora_en_punto_antes_0200": {
+  "http": "201",
+  "raw": "[]"
+ },
+ "cola_columnas": {
+  "http": "201",
+  "raw": "[{\"column_name\":\"id\",\"data_type\":\"bigint\"},{\"column_name\":\"method\",\"data_type\":\"text\"},{\"column_name\":\"url\",\"data_type\":\"text\"},{\"column_name\":\"headers\",\"data_type\":\"jsonb\"},{\"column_name\":\"body\",\"data_type\":\"bytea\"},{\"column_name\":\"timeout_milliseconds\",\"data_type\":\"integer\"}]"
+ },
+ "cola_groq_total": {
+  "http": "201",
+  "raw": "[{\"n\":0}]"
+ },
+ "cola_venice_total": {
+  "http": "201",
+  "raw": "[{\"n\":0}]"
+ },
+ "cola_total": {
+  "http": "201",
+  "raw": "[{\"n\":0}]"
+ },
+ "http_response_total": {
+  "http": "201",
+  "raw": "[{\"n\":124,\"min_c\":\"2026-12-10 02:00:00.154123+00\",\"max_c\":\"2026-12-10 07:55:00.098344+00\"}]"
+ }
+}
