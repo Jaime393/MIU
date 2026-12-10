@@ -1,0 +1,27 @@
+{
+ "fecha": "2026-12-10T18:37:59.339221+00:00",
+ "corpus_conteo": {
+  "http": "201",
+  "raw": "[{\"n\":58689,\"max_ts\":\"2026-12-10 18:30:00.428771+00\"}]"
+ },
+ "corpus_hora_18": {
+  "http": "201",
+  "raw": "[{\"n\":2036}]"
+ },
+ "corpus_fuente_18h": {
+  "http": "201",
+  "raw": "[{\"fuente\":\"relay_config\",\"n\":2034},{\"fuente\":\"hipotesis_activa\",\"n\":2}]"
+ },
+ "db_size": {
+  "http": "201",
+  "raw": "[{\"bytes\":1667069619}]"
+ },
+ "job208_ultima": {
+  "http": "201",
+  "raw": "[{\"jobid\":208,\"runid\":363143,\"status\":\"succeeded\",\"return_message\":\"DO\",\"start_time\":\"2026-12-10 18:30:00.420031+00\",\"end_time\":\"2026-12-10 18:30:05.301008+00\"},{\"jobid\":208,\"runid\":361268,\"status\":\"succeeded\",\"return_message\":\"DO\",\"start_time\":\"2026-12-10 12:30:00.556404+00\",\"end_time\":\"2026-12-10 12:30:09.107021+00\"}]"
+ },
+ "dup_grupos": {
+  "http": "201",
+  "raw": "[{\"grupos\":1836,\"exceso\":\"8526\"}]"
+ }
+}
