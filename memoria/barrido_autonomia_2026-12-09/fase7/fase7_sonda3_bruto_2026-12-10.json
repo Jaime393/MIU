@@ -1,0 +1,152 @@
+{
+ "fecha_inicio_utc": "2026-12-10T15:07:58.459886+00:00",
+ "count_star_vuelta1": {
+  "http": "201",
+  "raw": "[{\"n\":1154}]"
+ },
+ "count_star_vuelta2": {
+  "http": "201",
+  "raw": "[{\"n\":1154}]"
+ },
+ "count_star_vuelta3": {
+  "http": "201",
+  "raw": "[{\"n\":1154}]"
+ },
+ "count_star_con_where": {
+  "http": "201",
+  "raw": "[{\"n\":1155}]"
+ },
+ "count_star_golden": {
+  "http": "201",
+  "raw": "[{\"n\":275}]"
+ },
+ "count_star_supaext": {
+  "http": "201",
+  "raw": "[{\"n\":11}]"
+ },
+ "count_star_llm": {
+  "http": "201",
+  "raw": "[{\"n\":149}]"
+ },
+ "rls_relay": {
+  "http": "201",
+  "raw": "[{\"relname\":\"relay_config\",\"relrowsecurity\":false,\"relforcerowsecurity\":false}]"
+ },
+ "policies_relay": {
+  "http": "201",
+  "raw": "[]"
+ },
+ "count_star_offset": {
+  "http": "201",
+  "raw": "[{\"n\":1156}]"
+ },
+ "comparacion_listas": {
+  "postgrest_http": "200",
+  "postgrest_n": 1156,
+  "mgmt_snapshot_n": 1106,
+  "solo_postgrest": [
+   "barrido_fase6_corazon_2026-12-10",
+   "barrido_fase6_dependencias_2026-12-10",
+   "barrido_fase6_frenteB_2026-12-10",
+   "barrido_fase6_inmune_2026-12-10",
+   "barrido_fase6_l7_2026-12-10",
+   "barrido_fase6_mapa_2026-12-10",
+   "barrido_fase6_mediodia_2026-12-10",
+   "barrido_fase6_persistencia_2026-12-10",
+   "barrido_fase6_piel_2026-12-10",
+   "barrido_fase6_reproduccion_2026-12-10",
+   "barrido_fase6_respiracion_2026-12-10",
+   "barrido_fase6_sentidos_2026-12-10",
+   "golden_gemini_4238",
+   "golden_gemini_4239",
+   "golden_gemini_4240",
+   "golden_github_4241",
+   "golden_github_4242",
+   "golden_github_4243",
+   "golden_groq_4206",
+   "golden_groq_4207",
+   "golden_groq_4208",
+   "golden_groq_4209",
+   "golden_groq_4210",
+   "golden_groq_4211",
+   "golden_groq_4212",
+   "golden_groq_4213",
+   "golden_groq_4214",
+   "golden_groq_4215",
+   "golden_groq_4216",
+   "golden_groq_4217",
+   "golden_groq_4218",
+   "golden_groq_4219",
+   "golden_groq_4220",
+   "golden_groq_4221",
+   "golden_groq_4222",
+   "golden_groq_4223",
+   "golden_groq_4224",
+   "golden_groq_4225",
+   "golden_groq_4226",
+   "golden_groq_4227",
+   "golden_groq_4228",
+   "golden_groq_4229",
+   "golden_groq_4230",
+   "golden_groq_4231",
+   "golden_groq_4232",
+   "golden_groq_4233",
+   "golden_groq_4234",
+   "golden_groq_4235",
+   "golden_groq_4236",
+   "golden_groq_4237"
+  ],
+  "solo_mgmt": [],
+  "duplicados_postgrest": 0,
+  "duplicados_mgmt": 0,
+  "guion_bajo_postgrest": 29,
+  "guion_bajo_mgmt": 29,
+  "golden_postgrest": 275,
+  "golden_mgmt": 237
+ },
+ "destinos_conteo": {
+  "axgi": {
+   "ref": "axgivfmedgnyfktknmfl",
+   "token_http": "[REDACTADO: contenia JWT completo por bug de asignacion en la sonda; ver informe]",
+   "token_body_len": 3,
+   "ts_utc": "2026-12-10T15:08:13.002371+00:00",
+   "token_en_coord": "NO_MEDIDO_EN_ESTA_SONDA_BUG"
+  },
+  "dypq": {
+   "ref": "dypqkmseafwhjzigkxrm",
+   "token_http": "[REDACTADO: contenia JWT completo por bug de asignacion en la sonda; ver informe]",
+   "token_body_len": 3,
+   "ts_utc": "2026-12-10T15:08:13.709452+00:00",
+   "token_en_coord": "NO_MEDIDO_EN_ESTA_SONDA_BUG"
+  },
+  "gsfq": {
+   "ref": "gsfqmrvjpeszasxyyelw",
+   "token_http": "[REDACTADO: contenia JWT completo por bug de asignacion en la sonda; ver informe]",
+   "token_body_len": 3,
+   "ts_utc": "2026-12-10T15:08:14.724898+00:00",
+   "token_en_coord": "NO_MEDIDO_EN_ESTA_SONDA_BUG"
+  },
+  "hwvz": {
+   "ref": "hwvznynuyxkxzvkzcuhn",
+   "token_http": "[REDACTADO: contenia JWT completo por bug de asignacion en la sonda; ver informe]",
+   "token_body_len": 3,
+   "ts_utc": "2026-12-10T15:08:15.597578+00:00",
+   "token_en_coord": "NO_MEDIDO_EN_ESTA_SONDA_BUG"
+  },
+  "nrlz": {
+   "ref": "nrlzomttwyrenjmbqlkj",
+   "token_http": "[REDACTADO: contenia JWT completo por bug de asignacion en la sonda; ver informe]",
+   "token_body_len": 3,
+   "ts_utc": "2026-12-10T15:08:16.167474+00:00",
+   "token_en_coord": "NO_MEDIDO_EN_ESTA_SONDA_BUG"
+  },
+  "qayr": {
+   "ref": "qayrfuuvwnbikesqyhwo",
+   "token_http": "[REDACTADO: contenia JWT completo por bug de asignacion en la sonda; ver informe]",
+   "token_body_len": 3,
+   "ts_utc": "2026-12-10T15:08:17.041049+00:00",
+   "token_en_coord": "NO_MEDIDO_EN_ESTA_SONDA_BUG"
+  }
+ },
+ "fecha_fin_utc": "2026-12-10T15:08:17.041115+00:00"
+}
