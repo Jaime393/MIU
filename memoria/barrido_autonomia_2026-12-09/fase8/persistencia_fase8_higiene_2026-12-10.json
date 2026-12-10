@@ -1,0 +1,156 @@
+{
+  "fecha_utc": "2026-12-10T20:07:43Z",
+  "archivos_escaneados": 64,
+  "totales_por_patron": {
+    "jwt_eyJ_10plus": 0,
+    "jwt_eyJ_20plus": 0,
+    "telegram_bot_token": 0,
+    "sbp_valor": 0,
+    "sk_valor": 0,
+    "sk_proj_valor": 0,
+    "ghp_valor": 0,
+    "gsk_valor": 0,
+    "AIza_valor": 0,
+    "xoxb_valor": 0,
+    "AKIA_valor": 0,
+    "bearer_largo": 0,
+    "flag_jwt_redactado": 5,
+    "flag_telegram_redacted": 4
+  },
+  "por_archivo": {
+    "b3_fallback_gpt_oss_20b.sql": {},
+    "fase8_baseline_job12.py": {},
+    "fase8_baseline_job12_2026-12-10.json": {},
+    "fase8_fn_vigia_sonda_canada_2026-12-10.json": {},
+    "fase8_job12_basal.py": {},
+    "fase8_job12_basal_2026-12-10.json": {},
+    "fase8_job12_funcion.py": {},
+    "fase8_job12_funcion_2026-12-10.json": {},
+    "fase8_prep_jobs9_11.py": {},
+    "fase8_prep_jobs9_11_2026-12-10.json": {},
+    "fase8_relay_diff.py": {},
+    "fase8_relay_diff_2026-12-10.json": {},
+    "fase8_reverificacion_2026-12-10.json": {},
+    "fase8_sonda_canada_vigia.py": {},
+    "fase8_sonda_canada_vigia_2026-12-10.json": {},
+    "fase8_sonda_complemento2_2026-12-10.json": {},
+    "fase8_sonda_complemento3_2026-12-10.json": {},
+    "fase8_sonda_complemento_2026-12-10.json": {},
+    "fase8_sonda_lote1830.py": {},
+    "fase8_sonda_lote1830_2026-12-10.json": {},
+    "fase8_sonda_lote1830_verif_2026-12-10.json": {},
+    "fase8_verif_job10_4ta.py": {},
+    "fase8_verif_job10_4ta_2026-12-10.json": {},
+    "fase8_verif_job10_correccion.py": {},
+    "fase8_verif_job10_correccion_2026-12-10.json": {},
+    "fase8_verif_job12_1800.py": {},
+    "fase8_verif_job12_1800_2026-12-10.json": {},
+    "lista_decisiones_fase8.md": {},
+    "persistencia_fase8_MANIFIESTO.md": {
+      "flag_jwt_redactado": 1,
+      "flag_telegram_redacted": 1
+    },
+    "persistencia_fase8_coord_aplicar.py": {},
+    "persistencia_fase8_coord_aplicar_2026-12-10.json": {},
+    "persistencia_fase8_coord_generar.py": {},
+    "persistencia_fase8_coord_payloads.json": {},
+    "persistencia_fase8_coord_verif.py": {},
+    "persistencia_fase8_coord_verif_2026-12-10.json": {},
+    "persistencia_fase8_drive_antes_2026-12-10.json": {},
+    "persistencia_fase8_drive_despues_2026-12-10.json": {},
+    "persistencia_fase8_drive_listar.py": {},
+    "persistencia_fase8_drive_log_2026-12-10.jsonl": {},
+    "persistencia_fase8_drive_subir.py": {},
+    "persistencia_fase8_github_log_2026-12-10.jsonl": {},
+    "persistencia_fase8_github_subir.py": {},
+    "persistencia_fase8_github_verif.py": {},
+    "persistencia_fase8_github_verif_2026-12-10.json": {},
+    "persistencia_fase8_higiene.py": {},
+    "persistencia_fase8_higiene_2026-12-10.json": {},
+    "persistencia_fase8_manifiesto_generar.py": {
+      "flag_jwt_redactado": 1,
+      "flag_telegram_redacted": 1
+    },
+    "persistencia_fase8_meta_subir.py": {},
+    "preparacion_a12_c5_duplicados_d2_2026-12-10.md": {},
+    "re_diagnostico_canada_relay_probe_2026-12-10.json": {},
+    "re_diagnostico_canada_sonda.py": {
+      "flag_jwt_redactado": 1,
+      "flag_telegram_redacted": 1
+    },
+    "re_diagnostico_canada_sonda1_2026-12-10.json": {},
+    "re_diagnostico_canada_sonda2_2026-12-10.json": {},
+    "re_diagnostico_canada_viva_2026-12-10.md": {
+      "flag_jwt_redactado": 1
+    },
+    "reparacion_ciclo_llm_vias_sql_2026-12-10.md": {},
+    "rollback_fn_ciclo_llm_original.sql": {},
+    "verif_jobs264_231_2026-12-11.py": {
+      "flag_jwt_redactado": 1,
+      "flag_telegram_redacted": 1
+    },
+    "verificacion_consistencia_fase8.md": {},
+    "via1_diagnosticar_venice.sql": {},
+    "via2_caida_http_groq.sql": {},
+    "via2_prueba_pgnet.sql": {},
+    "via2b_maquina_estados.sql": {},
+    "via3_invertir_preferencia.sql": {},
+    "vigilancia_job10_job12_groq_2026-12-10.md": {}
+  },
+  "hallazgos_contexto_enmascarado": [
+    {
+      "archivo": "persistencia_fase8_MANIFIESTO.md",
+      "patron": "flag_jwt_redactado",
+      "benigno_probable": false,
+      "contexto_enmascarado": "solo texto del sanitizador, no valores: `3` ocurrencias de `[REDACTED-MATCH]` y `2` de `[TELEGRAM-BOT-TOKEN-REDACTED]` (en `re_diagnosti"
+    },
+    {
+      "archivo": "persistencia_fase8_MANIFIESTO.md",
+      "patron": "flag_telegram_redacted",
+      "benigno_probable": false,
+      "contexto_enmascarado": "no valores: `3` ocurrencias de `[JWT-REDACTADO]` y `2` de `[REDACTED-MATCH]` (en `re_diagnostico_canada_sonda.py`, `verif_jobs264_231_2"
+    },
+    {
+      "archivo": "persistencia_fase8_manifiesto_generar.py",
+      "patron": "flag_jwt_redactado",
+      "benigno_probable": true,
+      "contexto_enmascarado": "or, no valores: `{t['flag_jwt_redactado']}` ocurrencias de `[REDACTED-MATCH]` y `{t['flag_telegram_redacted']}` de `[TELEGRAM-BOT-TOKEN-"
+    },
+    {
+      "archivo": "persistencia_fase8_manifiesto_generar.py",
+      "patron": "flag_telegram_redacted",
+      "benigno_probable": false,
+      "contexto_enmascarado": "de `[JWT-REDACTADO]` y `{t['flag_telegram_redacted']}` de `[REDACTED-MATCH]` (en `re_diagnostico_canada_sonda.py`, `verif_jobs264_231_2"
+    },
+    {
+      "archivo": "re_diagnostico_canada_sonda.py",
+      "patron": "flag_jwt_redactado",
+      "benigno_probable": true,
+      "contexto_enmascarado": "r): return s s = re.sub(r\"eyJ[A-Za-z0-9_\\-]*\", \"[REDACTED-MATCH]\", s) s = re.sub(r\"\\b\\d{8,10}:[A-Za-z0-9_\\-]{30,}\\b\", \"["
+    },
+    {
+      "archivo": "re_diagnostico_canada_sonda.py",
+      "patron": "flag_telegram_redacted",
+      "benigno_probable": false,
+      "contexto_enmascarado": "]\", s) s = re.sub(r\"\\b\\d{8,10}:[A-Za-z0-9_\\-]{30,}\\b\", \"[REDACTED-MATCH]\", s) s = re.sub(r\"sbp_[A-Za-z0-9]+\", \"[PAT-REDACTADO]\","
+    },
+    {
+      "archivo": "re_diagnostico_canada_viva_2026-12-10.md",
+      "patron": "flag_jwt_redactado",
+      "benigno_probable": false,
+      "contexto_enmascarado": "ectura de credenciales, así que `canada_anon` llegaba como `[REDACTED-MATCH]` y los PAT como `[PAT-REDACTADO]` — el 401 era credencial r"
+    },
+    {
+      "archivo": "verif_jobs264_231_2026-12-11.py",
+      "patron": "flag_jwt_redactado",
+      "benigno_probable": true,
+      "contexto_enmascarado": "r): return s s = re.sub(r\"eyJ[A-Za-z0-9_\\-]*\", \"[REDACTED-MATCH]\", s) s = re.sub(r\"\\b\\d{8,10}:[A-Za-z0-9_\\-]{30,}\\b\", \"["
+    },
+    {
+      "archivo": "verif_jobs264_231_2026-12-11.py",
+      "patron": "flag_telegram_redacted",
+      "benigno_probable": false,
+      "contexto_enmascarado": "]\", s) s = re.sub(r\"\\b\\d{8,10}:[A-Za-z0-9_\\-]{30,}\\b\", \"[REDACTED-MATCH]\", s) s = re.sub(r\"sbp_[A-Za-z0-9]+\", \"[PAT-REDACTADO]\","
+    }
+  ]
+}
