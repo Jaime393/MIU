@@ -1,0 +1,105 @@
+{
+  "fecha_utc": "2026-12-10T15:08:19Z",
+  "modo": "apply",
+  "relay_config_total_antes": 1144,
+  "relay_config_total_despues": 1157,
+  "publicados": 13,
+  "resultados": [
+    {
+      "clave": "barrido_fase6_corazon_2026-12-10",
+      "accion": "publicar",
+      "http_post": null,
+      "nota": "respuesta_perdida_readback_ok",
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T15:07:23.344687+00:00"
+    },
+    {
+      "clave": "barrido_fase6_respiracion_2026-12-10",
+      "accion": "publicar",
+      "http_post": null,
+      "nota": "respuesta_perdida_readback_ok",
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T15:07:28.081861+00:00"
+    },
+    {
+      "clave": "barrido_fase6_sentidos_2026-12-10",
+      "accion": "publicar",
+      "http_post": 201,
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T15:07:40.944454+00:00"
+    },
+    {
+      "clave": "barrido_fase6_piel_2026-12-10",
+      "accion": "publicar",
+      "http_post": 201,
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T15:07:42.792285+00:00"
+    },
+    {
+      "clave": "barrido_fase6_inmune_2026-12-10",
+      "accion": "publicar",
+      "http_post": 201,
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T15:07:44.930535+00:00"
+    },
+    {
+      "clave": "barrido_fase6_reproduccion_2026-12-10",
+      "accion": "publicar",
+      "http_post": 201,
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T15:07:46.928211+00:00"
+    },
+    {
+      "clave": "barrido_fase6_dependencias_2026-12-10",
+      "accion": "publicar",
+      "http_post": 201,
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T15:07:48.752119+00:00"
+    },
+    {
+      "clave": "barrido_fase6_frenteB_2026-12-10",
+      "accion": "publicar",
+      "http_post": null,
+      "nota": "respuesta_perdida_readback_ok",
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T15:07:50.860055+00:00"
+    },
+    {
+      "clave": "barrido_fase6_mediodia_2026-12-10",
+      "accion": "publicar",
+      "http_post": 201,
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T15:07:55.903435+00:00"
+    },
+    {
+      "clave": "barrido_fase6_mapa_2026-12-10",
+      "accion": "publicar",
+      "http_post": 201,
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T15:07:57.952039+00:00"
+    },
+    {
+      "clave": "barrido_fase6_l7_2026-12-10",
+      "accion": "publicar",
+      "http_post": 201,
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T15:08:03.927644+00:00"
+    },
+    {
+      "clave": "barrido_fase6_persistencia_2026-12-10",
+      "accion": "publicar",
+      "http_post": null,
+      "nota": "respuesta_perdida_readback_ok",
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T15:08:06.35118+00:00"
+    },
+    {
+      "clave": "barrido_fase6_2026-12-10",
+      "accion": "publicar",
+      "http_post": null,
+      "nota": "respuesta_perdida_readback_ok",
+      "read_back_ok": true,
+      "read_back_updated_at": "2026-12-10T15:08:15.772266+00:00"
+    }
+  ]
+}
