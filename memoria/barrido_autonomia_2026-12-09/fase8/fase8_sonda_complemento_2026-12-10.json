@@ -1,0 +1,54 @@
+{
+ "poda_v1": {
+  "http": "201",
+  "raw": "[{\"proname\":\"fn_corpus_poda\",\"len\":912,\"md5\":\"35fbc8caf743a7032562b226da972dfa\",\"prosecdef\":true}]"
+ },
+ "poda_v2": {
+  "http": "201",
+  "raw": "[{\"proname\":\"fn_corpus_poda\",\"nspname\":\"public\"}]"
+ },
+ "coord_tavily": {
+  "http": "201",
+  "raw": "[]"
+ },
+ "coord_activepieces": {
+  "http": "201",
+  "raw": "[]"
+ },
+ "coord_ably": {
+  "http": "201",
+  "raw": "[]"
+ },
+ "coord_pusher_app": {
+  "http": "201",
+  "raw": "[]"
+ },
+ "coord_pusher_key": {
+  "http": "201",
+  "raw": "[]"
+ },
+ "coord_pusher_secret": {
+  "http": "201",
+  "raw": "[]"
+ },
+ "canada_gossip_hipotesis": {
+  "http": "201",
+  "raw": "[{\"n\":4}]"
+ },
+ "coord_tiene_hipotesis": {
+  "http": "201",
+  "raw": "[{\"n\":0}]"
+ },
+ "canada_tablas_hipotesis": {
+  "http": "201",
+  "raw": "[{\"table_name\":\"hipotesis\"}]"
+ },
+ "canada_hipotesis_activa": {
+  "http": "201",
+  "raw": "[{\"n\":36,\"max_ts\":\"2026-12-10 17:30:03.484+00\"}]"
+ },
+ "canada_hipotesis_total": {
+  "http": "201",
+  "raw": "[{\"n\":6086,\"max_ts\":\"2026-12-10 17:50:00.157399+00\"}]"
+ }
+}
