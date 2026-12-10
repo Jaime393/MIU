@@ -1,0 +1,920 @@
+{
+  "fecha_utc": "2026-12-10T01:31:17Z",
+  "ref": "fepyzxwyneervidlybvi",
+  "reintento_de": "frente_ajeno_sonda_2026-12-10.json",
+  "jwt_encontrado": true,
+  "relay_total_http": 206,
+  "relay_total": 1126,
+  "relay_total_intentos": 1,
+  "relay_total_error": null,
+  "recientes_http": 206,
+  "recientes": [
+    {
+      "clave": "pulso_v1_estado",
+      "updated_at": "2026-12-10T01:30:00.115185+00:00"
+    },
+    {
+      "clave": "heartbeat_ultimo_visto",
+      "updated_at": "2026-12-10T01:30:00.115185+00:00"
+    },
+    {
+      "clave": "workflow_estado",
+      "updated_at": "2026-12-10T01:30:00.115185+00:00"
+    },
+    {
+      "clave": "termux_estado",
+      "updated_at": "2026-12-10T01:30:00.115185+00:00"
+    },
+    {
+      "clave": "espejo_v152_estado",
+      "updated_at": "2026-12-10T01:30:00.115185+00:00"
+    },
+    {
+      "clave": "puente_estado",
+      "updated_at": "2026-12-10T01:30:00.115185+00:00"
+    },
+    {
+      "clave": "heartbeat_estado",
+      "updated_at": "2026-12-10T01:30:00.115185+00:00"
+    },
+    {
+      "clave": "barrido_fase4_decisiones_2026-12-09",
+      "updated_at": "2026-12-09T23:43:07.744422+00:00"
+    },
+    {
+      "clave": "barrido_fase4_2026-12-09",
+      "updated_at": "2026-12-09T23:13:17.72597+00:00"
+    },
+    {
+      "clave": "barrido_fase4_frente_ajeno_2026-12-09",
+      "updated_at": "2026-12-09T23:13:14.644199+00:00"
+    },
+    {
+      "clave": "barrido_fase4_rotacion_reparto_2026-12-09",
+      "updated_at": "2026-12-09T23:13:11.755023+00:00"
+    },
+    {
+      "clave": "barrido_fase4_tiempo_propiedades_nodos_2026-12-09",
+      "updated_at": "2026-12-09T23:13:09.20497+00:00"
+    },
+    {
+      "clave": "barrido_fase4_censo_github_vercel_drive_gas_2026-12-09",
+      "updated_at": "2026-12-09T23:13:06.562988+00:00"
+    },
+    {
+      "clave": "barrido_fase4_censo_llm_servicios_2026-12-09",
+      "updated_at": "2026-12-09T23:13:03.817844+00:00"
+    },
+    {
+      "clave": "barrido_fase4_censo_supabase_cloudflare_2026-12-09",
+      "updated_at": "2026-12-09T23:13:00.905157+00:00"
+    },
+    {
+      "clave": "barrido_fase4_atlas_2026-12-09",
+      "updated_at": "2026-12-09T23:12:58.341066+00:00"
+    },
+    {
+      "clave": "barrido_fase3_codigo_vivo_2026-12-09",
+      "updated_at": "2026-12-09T19:34:21.433175+00:00"
+    },
+    {
+      "clave": "barrido_fase3_estatuto_v152_2026-12-09",
+      "updated_at": "2026-12-09T19:19:46.74161+00:00"
+    },
+    {
+      "clave": "estatuto_boveda_v152_2026-12-09",
+      "updated_at": "2026-12-09T19:18:28.16333+00:00"
+    },
+    {
+      "clave": "canada_pro_descartada_2026-12-09",
+      "updated_at": "2026-12-09T19:16:01.996858+00:00"
+    },
+    {
+      "clave": "barrido_fase3_depositar_manifiestos_2026-12-09",
+      "updated_at": "2026-12-09T19:15:59.310959+00:00"
+    },
+    {
+      "clave": "barrido_fase3_venice_llm_2026-12-09",
+      "updated_at": "2026-12-09T19:15:56.867405+00:00"
+    },
+    {
+      "clave": "barrido_fase3_vigia_284_2026-12-09_cierre_20261209",
+      "updated_at": "2026-12-09T19:15:54.326386+00:00"
+    },
+    {
+      "clave": "barrido_fase3_siembra_corpus_2026-12-09",
+      "updated_at": "2026-12-09T19:15:50.554502+00:00"
+    },
+    {
+      "clave": "barrido_fase3_deadmen_p3_2026-12-09",
+      "updated_at": "2026-12-09T19:15:47.502773+00:00"
+    },
+    {
+      "clave": "barrido_fase3_medicion_semanal_2026-12-09",
+      "updated_at": "2026-12-09T19:15:44.930496+00:00"
+    },
+    {
+      "clave": "barrido_fase3_replica_relay_2026-12-09",
+      "updated_at": "2026-12-09T19:15:42.016646+00:00"
+    },
+    {
+      "clave": "barrido_fase3_distribuidor_v2_2026-12-09",
+      "updated_at": "2026-12-09T19:15:39.277946+00:00"
+    },
+    {
+      "clave": "barrido_fase2_2026-12-09",
+      "updated_at": "2026-12-09T19:15:35.947562+00:00"
+    },
+    {
+      "clave": "barrido_fase3_vigia_284_2026-12-09",
+      "updated_at": "2026-12-09T19:07:41.449779+00:00"
+    },
+    {
+      "clave": "vigilante_claves_ultima",
+      "updated_at": "2026-12-09T19:03:47.537044+00:00"
+    },
+    {
+      "clave": "vigilante_claves_cursor",
+      "updated_at": "2026-12-09T19:03:47.537044+00:00"
+    },
+    {
+      "clave": "resondeo_req_groq_api_key_3",
+      "updated_at": "2026-12-09T19:03:22.875307+00:00"
+    },
+    {
+      "clave": "resondeo_req_groq_key3",
+      "updated_at": "2026-12-09T19:03:22.875307+00:00"
+    },
+    {
+      "clave": "resondeo_req_llm_groq_key_4",
+      "updated_at": "2026-12-09T19:03:22.875307+00:00"
+    },
+    {
+      "clave": "resondeo_req_llm_groq_key_5",
+      "updated_at": "2026-12-09T19:03:22.875307+00:00"
+    },
+    {
+      "clave": "llm_rotacion_cuenta_pendiente",
+      "updated_at": "2026-12-09T18:55:35.315461+00:00"
+    },
+    {
+      "clave": "llm_no_claves_lista",
+      "updated_at": "2026-12-09T18:55:32.629842+00:00"
+    },
+    {
+      "clave": "llm_venice_key26",
+      "updated_at": "2026-12-09T18:55:29.114117+00:00"
+    },
+    {
+      "clave": "llm_venice_key25",
+      "updated_at": "2026-12-09T18:55:28.387346+00:00"
+    },
+    {
+      "clave": "llm_venice_key24",
+      "updated_at": "2026-12-09T18:55:27.446341+00:00"
+    },
+    {
+      "clave": "llm_venice_key23",
+      "updated_at": "2026-12-09T18:55:26.768827+00:00"
+    },
+    {
+      "clave": "llm_venice_key22",
+      "updated_at": "2026-12-09T18:55:26.002954+00:00"
+    },
+    {
+      "clave": "llm_venice_key21",
+      "updated_at": "2026-12-09T18:55:24.825101+00:00"
+    },
+    {
+      "clave": "llm_venice_key20",
+      "updated_at": "2026-12-09T18:55:23.97403+00:00"
+    },
+    {
+      "clave": "llm_venice_key19",
+      "updated_at": "2026-12-09T18:55:22.9959+00:00"
+    },
+    {
+      "clave": "llm_venice_key18",
+      "updated_at": "2026-12-09T18:55:22.303332+00:00"
+    },
+    {
+      "clave": "llm_venice_key17",
+      "updated_at": "2026-12-09T18:55:21.567053+00:00"
+    },
+    {
+      "clave": "llm_venice_key16",
+      "updated_at": "2026-12-09T18:55:20.668863+00:00"
+    },
+    {
+      "clave": "llm_venice_key15",
+      "updated_at": "2026-12-09T18:55:20.006636+00:00"
+    },
+    {
+      "clave": "llm_venice_key14",
+      "updated_at": "2026-12-09T18:55:19.135486+00:00"
+    },
+    {
+      "clave": "llm_venice_key13",
+      "updated_at": "2026-12-09T18:55:18.1248+00:00"
+    },
+    {
+      "clave": "llm_venice_key12",
+      "updated_at": "2026-12-09T18:55:17.248329+00:00"
+    },
+    {
+      "clave": "llm_venice_key11",
+      "updated_at": "2026-12-09T18:55:16.391909+00:00"
+    },
+    {
+      "clave": "llm_venice_key10",
+      "updated_at": "2026-12-09T18:55:15.65677+00:00"
+    },
+    {
+      "clave": "llm_venice_key9",
+      "updated_at": "2026-12-09T18:55:14.769437+00:00"
+    },
+    {
+      "clave": "llm_venice_key8",
+      "updated_at": "2026-12-09T18:55:13.753834+00:00"
+    },
+    {
+      "clave": "llm_venice_key7",
+      "updated_at": "2026-12-09T18:55:12.788303+00:00"
+    },
+    {
+      "clave": "llm_venice_key6",
+      "updated_at": "2026-12-09T18:55:11.951449+00:00"
+    },
+    {
+      "clave": "llm_venice_key5",
+      "updated_at": "2026-12-09T18:55:11.082467+00:00"
+    }
+  ],
+  "desde_fase4_http": 200,
+  "desde_fase4": [
+    {
+      "clave": "puente_estado",
+      "updated_at": "2026-12-10T01:30:00.115185+00:00"
+    },
+    {
+      "clave": "espejo_v152_estado",
+      "updated_at": "2026-12-10T01:30:00.115185+00:00"
+    },
+    {
+      "clave": "pulso_v1_estado",
+      "updated_at": "2026-12-10T01:30:00.115185+00:00"
+    },
+    {
+      "clave": "termux_estado",
+      "updated_at": "2026-12-10T01:30:00.115185+00:00"
+    },
+    {
+      "clave": "workflow_estado",
+      "updated_at": "2026-12-10T01:30:00.115185+00:00"
+    },
+    {
+      "clave": "heartbeat_estado",
+      "updated_at": "2026-12-10T01:30:00.115185+00:00"
+    },
+    {
+      "clave": "heartbeat_ultimo_visto",
+      "updated_at": "2026-12-10T01:30:00.115185+00:00"
+    },
+    {
+      "clave": "barrido_fase4_decisiones_2026-12-09",
+      "updated_at": "2026-12-09T23:43:07.744422+00:00"
+    },
+    {
+      "clave": "barrido_fase4_2026-12-09",
+      "updated_at": "2026-12-09T23:13:17.72597+00:00"
+    },
+    {
+      "clave": "barrido_fase4_frente_ajeno_2026-12-09",
+      "updated_at": "2026-12-09T23:13:14.644199+00:00"
+    },
+    {
+      "clave": "barrido_fase4_rotacion_reparto_2026-12-09",
+      "updated_at": "2026-12-09T23:13:11.755023+00:00"
+    },
+    {
+      "clave": "barrido_fase4_tiempo_propiedades_nodos_2026-12-09",
+      "updated_at": "2026-12-09T23:13:09.20497+00:00"
+    },
+    {
+      "clave": "barrido_fase4_censo_github_vercel_drive_gas_2026-12-09",
+      "updated_at": "2026-12-09T23:13:06.562988+00:00"
+    },
+    {
+      "clave": "barrido_fase4_censo_llm_servicios_2026-12-09",
+      "updated_at": "2026-12-09T23:13:03.817844+00:00"
+    },
+    {
+      "clave": "barrido_fase4_censo_supabase_cloudflare_2026-12-09",
+      "updated_at": "2026-12-09T23:13:00.905157+00:00"
+    },
+    {
+      "clave": "barrido_fase4_atlas_2026-12-09",
+      "updated_at": "2026-12-09T23:12:58.341066+00:00"
+    }
+  ],
+  "patrones": {
+    "cloudflare": {
+      "http": 200,
+      "intentos": 2,
+      "n": 1,
+      "nombres": [
+        [
+          "barrido_fase4_censo_supabase_cloudflare_2026-12-09",
+          "2026-12-09T23:13:00.905157+00:00"
+        ]
+      ],
+      "error": null
+    },
+    "barrido_fase5": {
+      "http": 200,
+      "intentos": 1,
+      "n": 0,
+      "nombres": [],
+      "error": null
+    },
+    "cf_motor": {
+      "http": 200,
+      "intentos": 1,
+      "n": 0,
+      "nombres": [],
+      "error": null
+    },
+    "security": {
+      "http": 200,
+      "intentos": 1,
+      "n": 0,
+      "nombres": [],
+      "error": null
+    },
+    "email": {
+      "http": 200,
+      "intentos": 1,
+      "n": 0,
+      "nombres": [],
+      "error": null
+    }
+  },
+  "gossip_reciente_http": 206,
+  "gossip_reciente": [
+    {
+      "id": 9668,
+      "ts": "2026-12-10T01:30:51.249682+00:00",
+      "tipo": "vigia_silencio",
+      "origen": "miu-vigia-silencio"
+    },
+    {
+      "id": 9666,
+      "ts": "2026-12-10T01:30:00.115185+00:00",
+      "tipo": "puente_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9667,
+      "ts": "2026-12-10T01:30:00.115185+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9665,
+      "ts": "2026-12-10T01:27:52.765+00:00",
+      "tipo": "bcrp",
+      "origen": null
+    },
+    {
+      "id": 9664,
+      "ts": "2026-12-10T01:27:34.406+00:00",
+      "tipo": "heartbeat",
+      "origen": null
+    },
+    {
+      "id": 9663,
+      "ts": "2026-12-10T01:21:08.895+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9662,
+      "ts": "2026-12-10T01:20:40.924958+00:00",
+      "tipo": "navegador_resultado",
+      "origen": "navegador@cloudflare"
+    },
+    {
+      "id": 9661,
+      "ts": "2026-12-10T01:15:51.410208+00:00",
+      "tipo": "vigia_silencio",
+      "origen": "miu-vigia-silencio"
+    },
+    {
+      "id": 9660,
+      "ts": "2026-12-10T01:15:00.147149+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9659,
+      "ts": "2026-12-10T01:15:00.147149+00:00",
+      "tipo": "puente_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9658,
+      "ts": "2026-12-10T01:07:26.895+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9657,
+      "ts": "2026-12-10T01:00:51.284213+00:00",
+      "tipo": "vigia_silencio",
+      "origen": "miu-vigia-silencio"
+    },
+    {
+      "id": 9655,
+      "ts": "2026-12-10T01:00:00.131628+00:00",
+      "tipo": "puente_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9656,
+      "ts": "2026-12-10T01:00:00.131628+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9654,
+      "ts": "2026-12-10T00:57:19.988+00:00",
+      "tipo": "heartbeat",
+      "origen": null
+    },
+    {
+      "id": 9653,
+      "ts": "2026-12-10T00:54:46.541+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9651,
+      "ts": "2026-12-10T00:45:00.121565+00:00",
+      "tipo": "puente_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9652,
+      "ts": "2026-12-10T00:45:00.121565+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9650,
+      "ts": "2026-12-10T00:42:14.284+00:00",
+      "tipo": "heartbeat",
+      "origen": null
+    },
+    {
+      "id": 9649,
+      "ts": "2026-12-10T00:40:51.599+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9648,
+      "ts": "2026-12-10T00:30:53.313371+00:00",
+      "tipo": "vigia_silencio",
+      "origen": "miu-vigia-silencio"
+    },
+    {
+      "id": 9647,
+      "ts": "2026-12-10T00:30:00.138403+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9646,
+      "ts": "2026-12-10T00:30:00.138403+00:00",
+      "tipo": "puente_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9645,
+      "ts": "2026-12-10T00:27:33.391+00:00",
+      "tipo": "heartbeat",
+      "origen": null
+    },
+    {
+      "id": 9644,
+      "ts": "2026-12-10T00:26:05.121+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9643,
+      "ts": "2026-12-10T00:15:51.285264+00:00",
+      "tipo": "vigia_silencio",
+      "origen": "miu-vigia-silencio"
+    },
+    {
+      "id": 9641,
+      "ts": "2026-12-10T00:15:00.145646+00:00",
+      "tipo": "puente_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9642,
+      "ts": "2026-12-10T00:15:00.145646+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9640,
+      "ts": "2026-12-10T00:14:12.191+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9639,
+      "ts": "2026-12-10T00:12:23.874+00:00",
+      "tipo": "heartbeat",
+      "origen": null
+    },
+    {
+      "id": 9638,
+      "ts": "2026-12-10T00:00:51.275625+00:00",
+      "tipo": "vigia_silencio",
+      "origen": "miu-vigia-silencio"
+    },
+    {
+      "id": 9637,
+      "ts": "2026-12-10T00:00:40.996+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9634,
+      "ts": "2026-12-10T00:00:00.197428+00:00",
+      "tipo": "puente_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9635,
+      "ts": "2026-12-10T00:00:00.197428+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9636,
+      "ts": "2026-12-10T00:00:00.151779+00:00",
+      "tipo": "corpus_sync_v2",
+      "origen": "corpus_sync_v2"
+    },
+    {
+      "id": 9633,
+      "ts": "2026-12-09T23:57:15.933+00:00",
+      "tipo": "heartbeat",
+      "origen": null
+    },
+    {
+      "id": 9632,
+      "ts": "2026-12-09T23:47:39.779+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9631,
+      "ts": "2026-12-09T23:47:00.95+00:00",
+      "tipo": "heartbeat",
+      "origen": null
+    },
+    {
+      "id": 9630,
+      "ts": "2026-12-09T23:45:54.700372+00:00",
+      "tipo": "vigia_silencio",
+      "origen": "miu-vigia-silencio"
+    },
+    {
+      "id": 9629,
+      "ts": "2026-12-09T23:45:00.113023+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    }
+  ],
+  "gossip_desde_fase4_http": 200,
+  "gossip_desde_fase4": [
+    {
+      "id": 9668,
+      "ts": "2026-12-10T01:30:51.249682+00:00",
+      "tipo": "vigia_silencio",
+      "origen": "miu-vigia-silencio"
+    },
+    {
+      "id": 9667,
+      "ts": "2026-12-10T01:30:00.115185+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9666,
+      "ts": "2026-12-10T01:30:00.115185+00:00",
+      "tipo": "puente_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9665,
+      "ts": "2026-12-10T01:27:52.765+00:00",
+      "tipo": "bcrp",
+      "origen": null
+    },
+    {
+      "id": 9664,
+      "ts": "2026-12-10T01:27:34.406+00:00",
+      "tipo": "heartbeat",
+      "origen": null
+    },
+    {
+      "id": 9663,
+      "ts": "2026-12-10T01:21:08.895+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9662,
+      "ts": "2026-12-10T01:20:40.924958+00:00",
+      "tipo": "navegador_resultado",
+      "origen": "navegador@cloudflare"
+    },
+    {
+      "id": 9661,
+      "ts": "2026-12-10T01:15:51.410208+00:00",
+      "tipo": "vigia_silencio",
+      "origen": "miu-vigia-silencio"
+    },
+    {
+      "id": 9660,
+      "ts": "2026-12-10T01:15:00.147149+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9659,
+      "ts": "2026-12-10T01:15:00.147149+00:00",
+      "tipo": "puente_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9658,
+      "ts": "2026-12-10T01:07:26.895+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9657,
+      "ts": "2026-12-10T01:00:51.284213+00:00",
+      "tipo": "vigia_silencio",
+      "origen": "miu-vigia-silencio"
+    },
+    {
+      "id": 9655,
+      "ts": "2026-12-10T01:00:00.131628+00:00",
+      "tipo": "puente_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9656,
+      "ts": "2026-12-10T01:00:00.131628+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9654,
+      "ts": "2026-12-10T00:57:19.988+00:00",
+      "tipo": "heartbeat",
+      "origen": null
+    },
+    {
+      "id": 9653,
+      "ts": "2026-12-10T00:54:46.541+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9651,
+      "ts": "2026-12-10T00:45:00.121565+00:00",
+      "tipo": "puente_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9652,
+      "ts": "2026-12-10T00:45:00.121565+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9650,
+      "ts": "2026-12-10T00:42:14.284+00:00",
+      "tipo": "heartbeat",
+      "origen": null
+    },
+    {
+      "id": 9649,
+      "ts": "2026-12-10T00:40:51.599+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9648,
+      "ts": "2026-12-10T00:30:53.313371+00:00",
+      "tipo": "vigia_silencio",
+      "origen": "miu-vigia-silencio"
+    },
+    {
+      "id": 9647,
+      "ts": "2026-12-10T00:30:00.138403+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9646,
+      "ts": "2026-12-10T00:30:00.138403+00:00",
+      "tipo": "puente_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9645,
+      "ts": "2026-12-10T00:27:33.391+00:00",
+      "tipo": "heartbeat",
+      "origen": null
+    },
+    {
+      "id": 9644,
+      "ts": "2026-12-10T00:26:05.121+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9643,
+      "ts": "2026-12-10T00:15:51.285264+00:00",
+      "tipo": "vigia_silencio",
+      "origen": "miu-vigia-silencio"
+    },
+    {
+      "id": 9641,
+      "ts": "2026-12-10T00:15:00.145646+00:00",
+      "tipo": "puente_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9642,
+      "ts": "2026-12-10T00:15:00.145646+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9640,
+      "ts": "2026-12-10T00:14:12.191+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9639,
+      "ts": "2026-12-10T00:12:23.874+00:00",
+      "tipo": "heartbeat",
+      "origen": null
+    },
+    {
+      "id": 9638,
+      "ts": "2026-12-10T00:00:51.275625+00:00",
+      "tipo": "vigia_silencio",
+      "origen": "miu-vigia-silencio"
+    },
+    {
+      "id": 9637,
+      "ts": "2026-12-10T00:00:40.996+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9634,
+      "ts": "2026-12-10T00:00:00.197428+00:00",
+      "tipo": "puente_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9635,
+      "ts": "2026-12-10T00:00:00.197428+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9636,
+      "ts": "2026-12-10T00:00:00.151779+00:00",
+      "tipo": "corpus_sync_v2",
+      "origen": "corpus_sync_v2"
+    },
+    {
+      "id": 9633,
+      "ts": "2026-12-09T23:57:15.933+00:00",
+      "tipo": "heartbeat",
+      "origen": null
+    },
+    {
+      "id": 9632,
+      "ts": "2026-12-09T23:47:39.779+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9631,
+      "ts": "2026-12-09T23:47:00.95+00:00",
+      "tipo": "heartbeat",
+      "origen": null
+    },
+    {
+      "id": 9630,
+      "ts": "2026-12-09T23:45:54.700372+00:00",
+      "tipo": "vigia_silencio",
+      "origen": "miu-vigia-silencio"
+    },
+    {
+      "id": 9629,
+      "ts": "2026-12-09T23:45:00.113023+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9628,
+      "ts": "2026-12-09T23:36:25.038+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9627,
+      "ts": "2026-12-09T23:30:51.326039+00:00",
+      "tipo": "vigia_silencio",
+      "origen": "miu-vigia-silencio"
+    },
+    {
+      "id": 9626,
+      "ts": "2026-12-09T23:30:00.12847+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9625,
+      "ts": "2026-12-09T23:27:52.277+00:00",
+      "tipo": "bcrp",
+      "origen": null
+    },
+    {
+      "id": 9624,
+      "ts": "2026-12-09T23:27:16.271+00:00",
+      "tipo": "heartbeat",
+      "origen": null
+    },
+    {
+      "id": 9623,
+      "ts": "2026-12-09T23:25:23.238+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9622,
+      "ts": "2026-12-09T23:21:12.167786+00:00",
+      "tipo": "navegador_resultado",
+      "origen": "navegador@cloudflare"
+    },
+    {
+      "id": 9621,
+      "ts": "2026-12-09T23:15:00.113093+00:00",
+      "tipo": "termux_silencio",
+      "origen": "deadman-p3"
+    },
+    {
+      "id": 9620,
+      "ts": "2026-12-09T23:14:26.109+00:00",
+      "tipo": "oracle_v24",
+      "origen": null
+    },
+    {
+      "id": 9619,
+      "ts": "2026-12-09T23:12:21.251+00:00",
+      "tipo": "heartbeat",
+      "origen": null
+    },
+    {
+      "id": 9618,
+      "ts": "2026-12-09T23:10:46.074471+00:00",
+      "tipo": "navegador_resultado",
+      "origen": "navegador@cloudflare"
+    },
+    {
+      "id": 9617,
+      "ts": "2026-12-09T23:07:55.310009+00:00",
+      "tipo": "tg_webhook_audit",
+      "origen": "gh-tg-webhook-register"
+    }
+  ]
+}
