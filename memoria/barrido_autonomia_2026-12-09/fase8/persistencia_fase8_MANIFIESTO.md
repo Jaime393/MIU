@@ -17,7 +17,7 @@ Destinos: Drive L7 raíz `MIU_PERSISTENCIA_L7` (id `19TNBmtTf0k-MDqMlUEth4S0DV25
 
 ## 1. Inventario local (medido al cierre)
 
-Total del lote de contenido: **42 archivos, 348784 B**. Meta-archivos de persistencia (§1.2): 20 + este manifiesto + el meta-log (ver §1.2). Excluidos del lote (los publica el coordinador al final): `lista_decisiones_fase8.md` (aún no existe; la escribe el coordinador) e `informe_ejecucion_fase8_2026-12-10.md` (aún no existe; lo escribe el coordinador). Excluidos también: `__pycache__/*.pyc` (2 archivos, bytecode de `re_diagnostico_canada_sonda.py` y `verif_jobs264_231_2026-12-11.py`) y archivos vacíos (no hay ninguno en el lote).
+Total del lote de contenido: **42 archivos, 348784 B**. Meta-archivos de persistencia (§1.2): 20 + este manifiesto + el meta-log (ver §1.2). Excluidos del lote (los publica el coordinador al final): `lista_decisiones_fase8.md` (aún no existe; la escribe el coordinador) e `informe_ejecucion_fase8_2026-12-10.md` (aún no existe; lo escribe el coordinador). Excluidos también: `__pycache__/*.pyc` (2 archivos, bytecode de `re_diagnostico_canada_sonda.py` y `verif_jobs264_231_2026-12-11.py`) y archivos vacíos (no hay ninguno en el lote). **Archivo tardío (§7):** `verificacion_consistencia_fase8.md` (46.039 B) apareció a las 19:31:47Z, tras el cierre del lote; se persistió aparte en los tres almacenes (ver §7). `lista_decisiones_fase8.md` apareció a las 19:26:33Z (160.160 B) y sigue excluida: la publica el coordinador.
 
 ### 1.1 Contenido
 
@@ -144,7 +144,16 @@ Total del lote: **348784 B en 42 archivos**.
 ## 6. Pendientes (fuera de este lote, no se inventa aquí)
 
 - `lista_decisiones_fase8.md` (aún no existe) e `informe_ejecucion_fase8_2026-12-10.md` (aún no existe): los publica el coordinador al final, con sus punteros si procede.
-- La discrepancia de 148 filas en `relay_config` (§4) queda registrada; su causa es NO SÉ y no se investiga en este frente.
+- La discrepancia de `relay_config` (§4) queda registrada; su causa es NO SÉ y no se investiga en este frente. Trayectoria completa del día: 1.358 (16:02Z) → 1.210 (~19:25Z) → 1.259 (~19:40Z) → 1.031 (20:32Z) → 1.108 (20:52Z, tras publicar el puntero 12).
+
+## 7. Archivo tardío: `verificacion_consistencia_fase8.md`
+
+- Apareció a las **19:31:47Z**, tras el cierre del lote de 42 (inventario 19:22Z). Higiene: escaneado en el pase de las 20:07:43Z con **0 valores** (bruto `persistencia_fase8_higiene_2026-12-10.json`); md5 estable en dos mediciones separadas 60 s.
+- Medidas: **46.039 B**, md5 `992014930cc244f1aadb160af613a449`, blob `1c45ecda939c1cf90d3bbb467e006679a6a12dbf`.
+- Drive L7: id `1qtNcd3H0U4W9k7IIe8sAYkdFIhrGoYHA`, md5 verificado por `files get`. Hijos L7 tras esta subida: **418** (417 + 1; el listado `persistencia_fase8_drive_final_2026-12-10.json` es anterior a esta subida y registra 417).
+- GitHub: commit `930db9edeb7aabd7bd9e0f7c43a90a8dbd91ba08` (2026-12-10T20:50:07Z), blob remoto verificado `1c45ecda939c1cf90d3bbb467e006679a6a12dbf`.
+- Coord: puntero 12 `barrido_fase8_consistencia_2026-12-10` (len 310, sha256[:12] `d23e1935cb67`, `updated_at` 2026-12-10T20:51:28.825982+00:00), publicado con read-back OK y re-verificado **12/12 OK** (bruto `persistencia_fase8_coord_verif_2026-12-10.json`, 2026-12-10T20:52:02Z, total 1.108).
+- Nota de coherencia: las copias subidas de `persistencia_fase8_coord_payloads.json` y `persistencia_fase8_coord_verif_2026-12-10.json` llevan 11 filas/punteros (estado al cierre del lote); la fila 12 vive en los locales y en este manifiesto. Las copias subidas de `persistencia_fase8_coord_aplicar_2026-12-10.json` llevan la corrida de 11; la corrida del puntero 12 vive en el local (reescrito) y aquí.
 
 ---
 *Manifiesto de persistencia de fase 8 — 2026-12-10. Solo SÉ con fuente y fecha. ρ(x) > 0. Zvvvvv.*
