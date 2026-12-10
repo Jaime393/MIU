@@ -1,0 +1,96 @@
+{
+ "fecha": "2026-12-10T07:52:55.861866+00:00",
+ "ref": "fepyzxwyneervidlybvi",
+ "conteos_coord": {
+  "http": "201",
+  "raw": "[{\"relay\":1144,\"gossip\":6256,\"gossip_max_ts\":\"2026-12-10 07:45:53.394816+00\",\"gossip_max_id\":9798,\"envios\":54,\"db_bytes\":23899283,\"db_pretty\":\"23 MB\"}]"
+ },
+ "relay_recientes": {
+  "http": "201",
+  "raw": "[{\"clave\": \"workflow_estado\", \"valor\": \"VIVO: ultima fila de workflow con edad 02:26:26.778706\", \"updated_at\": \"2026-12-10 07:45:00.115145+00\"}, {\"clave\": \"heartbeat_estado\", \"valor\": \"VIVO: heartbeat con edad 00:02:35.663145\", \"updated_at\": \"2026-12-10 07:45:00.115145+00\"}, {\"clave\": \"puente_estado\", \"valor\": \"VIVO: bridge_ts con edad 04:19:18.115145\", \"updated_at\": \"2026-12-10 07:45:00.115145+00\"}, {\"clave\": \"termux_estado\", \"valor\": \"SILENCIO: sin filas tipo=termux_heartbeat en toda la historia (POST 400, P11i pendiente)\", \"updated_at\": \"2026-12-10 07:45:00.115145+00\"}, {\"clave\": \"pulso_v1_estado\", \"valor\": \"NO_SE: sin feeder (clave pulso_v1_ultima_fila ausente)\", \"updated_at\": \"2026-12-10 07:45:00.115145+00\"}, {\"clave\": \"espejo_v152_estado\", \"valor\": \"NO_SE: sin feeder (clave espejo_v152_modifiedtime ausente)\", \"updated_at\": \"2026-12-10 07:45:00.115145+00\"}, {\"clave\": \"heartbeat_ultimo_visto\", \"valor\": \"2026-12-10 07:42:24.452+00\", \"updated_at\": \"2026-12-10 07:45:00.115145+00\"}, {\"clave\": \"steel_api_key_jaimepvicente_20261209\", \"valor\": \"[VALOR REDACTADO \\u2014 solo nombre y updated_at]\", \"updated_at\": \"2026-12-10 05:06:55.048242+00\"}, {\"clave\": \"brightdata_browserapi_jaimepvicente_20261209\", \"valor\": \"[VALOR REDACTADO \\u2014 solo nombre y updated_at]\", \"updated_at\": \"2026-12-10 03:40:13.704048+00\"}, {\"clave\": \"barrido_fase5_2026-12-10_cierre_20261210\", \"valor\": \"Informe ejecucion fase 5 MIU 2026-12-10: 12/12 frentes. Local + Drive L7 + GitHub Jaime393/MIU memoria/barrido_autonomia\", \"updated_at\": \"2026-12-10 02:12:43.719317+00\"}, {\"clave\": \"barrido_fase5_decisiones_2026-12-10\", \"valor\": \"Lista decisiones fase 5 MIU 2026-12-10: 23 items A-G. Local + Drive L7 + GitHub Jaime393/MIU memoria/barrido_autonomia_2\", \"updated_at\": \"2026-12-10 02:12:25.274117+00\"}, {\"clave\": \"barrido_fase5_2026-12-10\", \"valor\": \"Fase 5 barrido MIU, cierre 2026-12-10: persistencia de los archivos de fase 5 (verificaciones de primeras corridas, Term\", \"updated_at\": \"2026-12-10 02:03:24.03945+00\"}, {\"clave\": \"barrido_fase5_persistencia_2026-12-10\", \"valor\": \"Fase 5 barrido MIU, persistencia 2026-12-10: manifiesto + scripts de despliegue. Archivos: persistencia_fase5_coord_payl\", \"updated_at\": \"2026-12-10 02:03:21.98077+00\"}, {\"clave\": \"barrido_fase5_coord_nombres_2026-12-10\", \"valor\": \"Fase 5 barrido MIU, 2026-12-10: Origen de los nombres en Coord (instantanea de nombres para difuminar/diferenciar autore\", \"updated_at\": \"2026-12-10 02:03:09.359662+00\"}, {\"clave\": \"barrido_fase5_lectura_vigia_2026-12-10\", \"valor\": \"Fase 5 barrido MIU, 2026-12-10: Lectura del vigia y verificacion del job 10 (3 pasos): scripts + brutos JSON. Local: hid\", \"updated_at\": \"2026-12-10 02:03:03.535193+00\"}]"
+ },
+ "job10_runs": {
+  "http": "201",
+  "raw": "[{\"jobid\":10,\"runid\":9937,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 06:30:00.135149+00\",\"end_time\":\"2026-12-10 06:30:00.271682+00\",\"return_message\":\"1 row\"},{\"jobid\":10,\"runid\":9796,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 00:30:00.130566+00\",\"end_time\":\"2026-12-10 00:30:00.268138+00\",\"return_message\":\"1 row\"}]"
+ },
+ "marcador_last_completo": {
+  "http": "201",
+  "raw": "[{\"clave\":\"_dist_coord_v2_cursor\",\"valor\":\"hf|2026-12-10 06:30 UTC\",\"updated_at\":\"2026-12-09 18:39:34.710972+00\"},{\"clave\":\"_dist_coord_v2_last\",\"valor\":\"12-10 06:30|prov=github|encolados=9|saltados=0|keys=21|ref=all|chequeo=ok: 0 faltantes|verif_prev ok=9 fallo=0 sin_resp_1h=0 aun_pendientes=0 | gemini/axgivfmedgnyfktknmfl:ok(200);gemini/cgogbodocwptbfftxjpc:ok(200);gemini/dypqkmseafwhjzigkxrm:ok(200);gemini/gsfqmrvjpeszasxyyelw:ok(200);gemini/hwvznynuyxkxzvkzcuhn:ok(200);gemini/nrlzomttwyrenjmbqlkj:ok(200);gemini/oxnisuqycclgjkkkarma:ok(200);gemini/prygdcqyvjdejjsdlafs:ok(200);gemini/qayrfuuvwnbikesqyhwo:ok(200);\",\"updated_at\":\"2026-12-09 18:39:34.710972+00\"},{\"clave\":\"_supa_ext_faltantes\",\"valor\":\"ninguna|2026-12-10 06:30 UTC\",\"updated_at\":\"2026-12-09 18:39:34.710972+00\"}]"
+ },
+ "distribuidor_envios_resumen": {
+  "http": "400",
+  "raw": "{\"message\":\"Failed to run sql query: ERROR:  42703: column \\\"created_at\\\" does not exist\\nLINE 1: SELECT estado, proveedor, count(*) AS n, max(created_at) AS max_created FROM distribuidor_envios GROUP BY estado, proveedor ORDER BY proveedor, estado\\n                                                     ^\\n\"}"
+ },
+ "distribuidor_envios_recientes": {
+  "http": "400",
+  "raw": "{\"message\":\"Failed to run sql query: ERROR:  42703: column \\\"created_at\\\" does not exist\\nLINE 1: SELECT proveedor, ref_destino, request_id, estado, created_at FROM distribuidor_envios ORDER BY created_at DESC LIMIT 40\\n                                                           ^\\n\"}"
+ },
+ "distribuidor_rotacion_reciente": {
+  "http": "201",
+  "raw": "[{\"proveedor\":\"github\",\"ref_destino\":\"gsfqmrvjpeszasxyyelw\",\"envios_ok\":1,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 06:30:00.13518+00\"},{\"proveedor\":\"github\",\"ref_destino\":\"qayrfuuvwnbikesqyhwo\",\"envios_ok\":1,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 06:30:00.13518+00\"},{\"proveedor\":\"github\",\"ref_destino\":\"oxnisuqycclgjkkkarma\",\"envios_ok\":1,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 06:30:00.13518+00\"},{\"proveedor\":\"github\",\"ref_destino\":\"dypqkmseafwhjzigkxrm\",\"envios_ok\":1,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 06:30:00.13518+00\"},{\"proveedor\":\"github\",\"ref_destino\":\"hwvznynuyxkxzvkzcuhn\",\"envios_ok\":1,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 06:30:00.13518+00\"},{\"proveedor\":\"github\",\"ref_destino\":\"cgogbodocwptbfftxjpc\",\"envios_ok\":1,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 06:30:00.13518+00\"},{\"proveedor\":\"github\",\"ref_destino\":\"axgivfmedgnyfktknmfl\",\"envios_ok\":1,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 06:30:00.13518+00\"},{\"proveedor\":\"github\",\"ref_destino\":\"nrlzomttwyrenjmbqlkj\",\"envios_ok\":1,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 06:30:00.13518+00\"},{\"proveedor\":\"github\",\"ref_destino\":\"prygdcqyvjdejjsdlafs\",\"envios_ok\":1,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 06:30:00.13518+00\"},{\"proveedor\":\"gemini\",\"ref_destino\":\"oxnisuqycclgjkkkarma\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 00:30:00.130595+00\"},{\"proveedor\":\"gemini\",\"ref_destino\":\"dypqkmseafwhjzigkxrm\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 00:30:00.130595+00\"},{\"proveedor\":\"gemini\",\"ref_destino\":\"nrlzomttwyrenjmbqlkj\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 00:30:00.130595+00\"},{\"proveedor\":\"gemini\",\"ref_destino\":\"cgogbodocwptbfftxjpc\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 00:30:00.130595+00\"},{\"proveedor\":\"gemini\",\"ref_destino\":\"hwvznynuyxkxzvkzcuhn\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 00:30:00.130595+00\"},{\"proveedor\":\"gemini\",\"ref_destino\":\"axgivfmedgnyfktknmfl\",\"envios_ok\":2,\"envios_fallo\":0,\"ultimo_envio\":\"2026-12-10 00:30:00.130595+00\"}]"
+ },
+ "net_http_gemini_9839_9847": {
+  "http": "201",
+  "raw": "[]"
+ },
+ "net_http_desde_0630": {
+  "http": "201",
+  "raw": "[{\"id\":9995,\"status_code\":503,\"err\":\"\",\"created\":\"2026-12-10 07:50:00.11366+00\"},{\"id\":9994,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 07:45:00.142607+00\"},{\"id\":9993,\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10003.049000 ms (DNS time: 9.121000 ms, TCP/SSL handshake time: 22.948000 ms, H\",\"created\":\"2026-12-10 07:45:00.142607+00\"},{\"id\":9992,\"status_code\":503,\"err\":\"\",\"created\":\"2026-12-10 07:40:00.127537+00\"},{\"id\":9991,\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10001.169000 ms (DNS time: 37.793000 ms, TCP/SSL handshake time: 21.737000 ms, \",\"created\":\"2026-12-10 07:35:00.146412+00\"},{\"id\":9990,\"status_code\":null,\"err\":\"Timeout of 5000 ms reached. Total time: 5001.535000 ms (DNS time: 3.592000 ms, TCP/SSL handshake time: 25.392000 ms, HTT\",\"created\":\"2026-12-10 07:30:00.121602+00\"},{\"id\":9989,\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10008.241000 ms (DNS time: 4.197000 ms, TCP/SSL handshake time: 30.810000 ms, H\",\"created\":\"2026-12-10 07:30:00.121602+00\"},{\"id\":9988,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 07:30:00.121602+00\"},{\"id\":9987,\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10001.209000 ms (DNS time: 13.110000 ms, TCP/SSL handshake time: 24.431000 ms, \",\"created\":\"2026-12-10 07:25:00.130617+00\"},{\"id\":9986,\"status_code\":503,\"err\":\"\",\"created\":\"2026-12-10 07:20:00.132975+00\"},{\"id\":9985,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 07:15:00.133754+00\"},{\"id\":9984,\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10001.486000 ms (DNS time: 14.326000 ms, TCP/SSL handshake time: 21.328000 ms, \",\"created\":\"2026-12-10 07:15:00.133754+00\"},{\"id\":9983,\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10001.968000 ms (DNS time: 6.587000 ms, TCP/SSL handshake time: 25.961000 ms, H\",\"created\":\"2026-12-10 07:10:00.120799+00\"},{\"id\":9982,\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10001.569000 ms (DNS time: 21.246000 ms, TCP/SSL handshake time: 24.286000 ms, \",\"created\":\"2026-12-10 07:05:00.238869+00\"},{\"id\":9981,\"status_code\":null,\"err\":\"Timeout of 5000 ms reached. Total time: 5000.846000 ms (DNS time: 1.174000 ms, TCP/SSL handshake time: 39.008000 ms, HTT\",\"created\":\"2026-12-10 07:00:00.134416+00\"},{\"id\":9980,\"status_code\":401,\"err\":\"\",\"created\":\"2026-12-10 07:00:00.134416+00\"},{\"id\":9979,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 07:00:00.134416+00\"},{\"id\":9978,\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10001.959000 ms (DNS time: 8.061000 ms, TCP/SSL handshake time: 54.802000 ms, H\",\"created\":\"2026-12-10 07:00:00.134416+00\"},{\"id\":9977,\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10001.787000 ms (DNS time: 14.191000 ms, TCP/SSL handshake time: 31.859000 ms, \",\"created\":\"2026-12-10 06:55:00.161374+00\"},{\"id\":9976,\"status_code\":null,\"err\":\"Timeout of 10000 ms reached. Total time: 10001.230000 ms (DNS time: 15.742000 ms, TCP/SSL handshake time: 32.156000 ms, \",\"created\":\"2026-12-10 06:50:00.111671+00\"},{\"id\":9975,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 06:45:00.26372+00\"},{\"id\":9974,\"status_code\":503,\"err\":\"\",\"created\":\"2026-12-10 06:45:00.26372+00\"},{\"id\":9973,\"status_code\":503,\"err\":\"\",\"created\":\"2026-12-10 06:40:00.119447+00\"},{\"id\":9972,\"status_code\":503,\"err\":\"\",\"created\":\"2026-12-10 06:35:00.356461+00\"},{\"id\":9971,\"status_code\":200,\"err\":\"\",\"created\":\"2026-12-10 06:30:01.965408+00\"}]"
+ },
+ "cron_job_6_12": {
+  "http": "201",
+  "raw": "[{\"jobid\":6,\"jobname\":\"vigia-retorno-canada\",\"schedule\":\"*/5 * * * *\",\"active\":true,\"command\":\"SELECT fn_vigia_retorno_canada()\"},{\"jobid\":7,\"jobname\":\"deadman-p3\",\"schedule\":\"*/15 * * * *\",\"active\":true,\"command\":\"SELECT fn_deadman_p3()\"},{\"jobid\":8,\"jobname\":\"deadman-p3-prueba-diaria\",\"schedule\":\"0 12 * * *\",\"active\":true,\"command\":\" INSERT INTO gossip_log (tipo, origen, destino, ts) VALUES ('heartbeat_vigia_prueba', 'deadman-p3', 'enjambre', now()) \"},{\"jobid\":9,\"jobname\":\"medicion-semanal\",\"schedule\":\"0 6 * * 0\",\"active\":true,\"command\":\"SELECT public.fn_medicion_semanal(NULL)\"},{\"jobid\":10,\"jobname\":\"distribuidor-coord-v2-6h\",\"schedule\":\"30 */6 * * *\",\"active\":true,\"command\":\"SELECT public.fn_distribuidor_coord_v2(NULL, NULL, false)\"},{\"jobid\":11,\"jobname\":\"resondeo-excluidos-semanal\",\"schedule\":\"0 5 * * 0\",\"active\":true,\"command\":\"SELECT fn_resondeo_excluidos();\"},{\"jobid\":12,\"jobname\":\"corpus-sync-v2-6h\",\"schedule\":\"0 */6 * * *\",\"active\":true,\"command\":\"SELECT fn_corpus_sync_v2()\"}]"
+ },
+ "cron_job_todos": {
+  "http": "201",
+  "raw": "[{\"jobid\":1,\"jobname\":\"heartbeat-panteon\",\"schedule\":\"*/15 * * * *\",\"active\":true},{\"jobid\":2,\"jobname\":\"reporte-canada\",\"schedule\":\"*/30 * * * *\",\"active\":true},{\"jobid\":3,\"jobname\":\"ciclo-llm-1h\",\"schedule\":\"0 * * * *\",\"active\":true},{\"jobid\":4,\"jobname\":\"sync-estado-6h\",\"schedule\":\"0 */6 * * *\",\"active\":true},{\"jobid\":5,\"jobname\":\"corpus-push-12h\",\"schedule\":\"0 */12 * * *\",\"active\":true},{\"jobid\":6,\"jobname\":\"vigia-retorno-canada\",\"schedule\":\"*/5 * * * *\",\"active\":true},{\"jobid\":7,\"jobname\":\"deadman-p3\",\"schedule\":\"*/15 * * * *\",\"active\":true},{\"jobid\":8,\"jobname\":\"deadman-p3-prueba-diaria\",\"schedule\":\"0 12 * * *\",\"active\":true},{\"jobid\":9,\"jobname\":\"medicion-semanal\",\"schedule\":\"0 6 * * 0\",\"active\":true},{\"jobid\":10,\"jobname\":\"distribuidor-coord-v2-6h\",\"schedule\":\"30 */6 * * *\",\"active\":true},{\"jobid\":11,\"jobname\":\"resondeo-excluidos-semanal\",\"schedule\":\"0 5 * * 0\",\"active\":true},{\"jobid\":12,\"jobname\":\"corpus-sync-v2-6h\",\"schedule\":\"0 */6 * * *\",\"active\":true}]"
+ },
+ "ultima_corrida_por_job": {
+  "http": "201",
+  "raw": "[{\"jobid\":6,\"runid\":9967,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 07:50:00.084311+00\",\"end_time\":\"2026-12-10 07:50:00.111964+00\",\"msg\":\"1 row\"},{\"jobid\":7,\"runid\":9966,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 07:45:00.115112+00\",\"end_time\":\"2026-12-10 07:45:00.295986+00\",\"msg\":\"1 row\"},{\"jobid\":10,\"runid\":9937,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 06:30:00.135149+00\",\"end_time\":\"2026-12-10 06:30:00.271682+00\",\"msg\":\"1 row\"},{\"jobid\":12,\"runid\":9921,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 06:00:00.149346+00\",\"end_time\":\"2026-12-10 06:00:00.428724+00\",\"msg\":\"1 row\"}]"
+ },
+ "job6_runs_recientes": {
+  "http": "201",
+  "raw": "[{\"jobid\":6,\"runid\":9967,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 07:50:00.084311+00\",\"end_time\":\"2026-12-10 07:50:00.111964+00\"},{\"jobid\":6,\"runid\":9964,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 07:45:00.116324+00\",\"end_time\":\"2026-12-10 07:45:00.14491+00\"},{\"jobid\":6,\"runid\":9963,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 07:40:00.100928+00\",\"end_time\":\"2026-12-10 07:40:00.126935+00\"},{\"jobid\":6,\"runid\":9962,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 07:35:00.100671+00\",\"end_time\":\"2026-12-10 07:35:00.14119+00\"},{\"jobid\":6,\"runid\":9958,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 07:30:00.107227+00\",\"end_time\":\"2026-12-10 07:30:00.123981+00\"}]"
+ },
+ "job7_runs_recientes": {
+  "http": "201",
+  "raw": "[{\"jobid\":7,\"runid\":9966,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 07:45:00.115112+00\",\"end_time\":\"2026-12-10 07:45:00.295986+00\"},{\"jobid\":7,\"runid\":9961,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 07:30:00.101438+00\",\"end_time\":\"2026-12-10 07:30:00.260013+00\"},{\"jobid\":7,\"runid\":9955,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 07:15:00.113+00\",\"end_time\":\"2026-12-10 07:15:00.307094+00\"},{\"jobid\":7,\"runid\":9950,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 07:00:00.123154+00\",\"end_time\":\"2026-12-10 07:00:00.145707+00\"},{\"jobid\":7,\"runid\":9943,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 06:45:00.219706+00\",\"end_time\":\"2026-12-10 06:45:00.451738+00\"}]"
+ },
+ "job12_runs_recientes": {
+  "http": "201",
+  "raw": "[{\"jobid\":12,\"runid\":9921,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 06:00:00.149346+00\",\"end_time\":\"2026-12-10 06:00:00.428724+00\",\"msg\":\"1 row\"},{\"jobid\":12,\"runid\":9779,\"status\":\"succeeded\",\"start_time\":\"2026-12-10 00:00:00.150424+00\",\"end_time\":\"2026-12-10 00:00:00.443074+00\",\"msg\":\"1 row\"}]"
+ },
+ "job8_9_11_historial": {
+  "http": "201",
+  "raw": "[]"
+ },
+ "vigia_canada_estado": {
+  "http": "201",
+  "raw": "[{\"clave\":\"vigia_canada_estado\",\"valor\":\"{\\\"ts\\\": \\\"2026-12-10T07:50:00.084333+00:00\\\", \\\"req\\\": 9995, \\\"fase\\\": \\\"sonda\\\", \\\"estado\\\": \\\"vigilando\\\"}\",\"updated_at\":\"2026-12-09 01:04:59.276122+00\"}]"
+ },
+ "canada_estado_serie": {
+  "http": "201",
+  "raw": "[]"
+ },
+ "gossip_vigia_reciente": {
+  "http": "201",
+  "raw": "[{\"id\":9798,\"tipo\":\"vigia_silencio\",\"origen\":\"miu-vigia-silencio\",\"ts\":\"2026-12-10 07:45:53.394816+00\"},{\"id\":9793,\"tipo\":\"vigia_silencio\",\"origen\":\"miu-vigia-silencio\",\"ts\":\"2026-12-10 07:30:51.44867+00\"},{\"id\":9788,\"tipo\":\"vigia_silencio\",\"origen\":\"miu-vigia-silencio\",\"ts\":\"2026-12-10 07:15:51.757294+00\"},{\"id\":9784,\"tipo\":\"vigia_silencio\",\"origen\":\"miu-vigia-silencio\",\"ts\":\"2026-12-10 07:00:53.549261+00\"},{\"id\":9780,\"tipo\":\"vigia_silencio\",\"origen\":\"miu-vigia-silencio\",\"ts\":\"2026-12-10 06:45:51.244454+00\"},{\"id\":9775,\"tipo\":\"vigia_silencio\",\"origen\":\"miu-vigia-silencio\",\"ts\":\"2026-12-10 06:30:53.334917+00\"},{\"id\":9771,\"tipo\":\"vigia_silencio\",\"origen\":\"miu-vigia-silencio\",\"ts\":\"2026-12-10 06:15:51.631678+00\"},{\"id\":9767,\"tipo\":\"vigia_silencio\",\"origen\":\"miu-vigia-silencio\",\"ts\":\"2026-12-10 06:00:53.439777+00\"},{\"id\":9762,\"tipo\":\"vigia_silencio\",\"origen\":\"miu-vigia-silencio\",\"ts\":\"2026-12-10 05:45:51.440924+00\"},{\"id\":9757,\"tipo\":\"vigia_silencio\",\"origen\":\"miu-vigia-silencio\",\"ts\":\"2026-12-10 05:30:51.41261+00\"}]"
+ },
+ "heartbeat_vigia_prueba": {
+  "http": "201",
+  "raw": "[{\"n\":0,\"max_ts\":null}]"
+ },
+ "canada_rest_sin_clave": {
+  "http": "401",
+  "body_head": "{\"message\":\"No API key found in request\",\"hint\":\"No `apikey` request header or url param was found.\"}"
+ },
+ "canada_raiz": {
+  "http": "404",
+  "body_head": "{\"error\":\"requested path is invalid\"}"
+ },
+ "coord_rest_sin_clave": {
+  "http": "401",
+  "body_head": "{\"message\":\"No API key found in request\",\"hint\":\"No `apikey` request header or url param was found.\"}"
+ }
+}
