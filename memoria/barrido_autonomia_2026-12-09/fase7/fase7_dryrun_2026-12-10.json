@@ -1,0 +1,106 @@
+{
+ "fecha_utc": "2026-12-10T15:10:32.792114+00:00",
+ "modo": "dry-run",
+ "transporte": "curl (urllib fase3 falla hoy: IncompleteRead 122828 B)",
+ "destinos": {
+  "pryg": {
+   "ref": "prygdcqyvjdejjsdlafs",
+   "relay_http": "200",
+   "relay_filas": 425,
+   "duplicados_nombre": 0,
+   "dryrun": {
+    "nuevos": 745,
+    "iguales": 363,
+    "conflictos": 15
+   },
+   "conflictos_nombres": [
+    "ciclo_real",
+    "gas_relay_dieguito_url",
+    "gas_relay_javier_url",
+    "gas_relay_jhuarcaya938_url",
+    "llm_gemini_key1",
+    "llm_groq_key4",
+    "llm_groq_key5",
+    "nodo_id",
+    "oracle_url",
+    "panteon_url",
+    "phi_pool_v1",
+    "phi_real",
+    "primario_url",
+    "self_anon",
+    "sustrato_owner"
+   ],
+   "venice_en_destino": 26
+  },
+  "cgog": {
+   "ref": "cgogbodocwptbfftxjpc",
+   "relay_http": "200",
+   "relay_filas": 427,
+   "duplicados_nombre": 0,
+   "dryrun": {
+    "nuevos": 745,
+    "iguales": 363,
+    "conflictos": 15
+   },
+   "conflictos_nombres": [
+    "ciclo_real",
+    "gas_relay_dieguito_url",
+    "gas_relay_javier_url",
+    "gas_relay_jhuarcaya938_url",
+    "llm_gemini_key1",
+    "llm_groq_key4",
+    "llm_groq_key5",
+    "nodo_id",
+    "oracle_url",
+    "panteon_url",
+    "phi_pool_v1",
+    "phi_real",
+    "primario_url",
+    "self_anon",
+    "sustrato_owner"
+   ],
+   "venice_en_destino": 26
+  },
+  "oxni": {
+   "ref": "oxnisuqycclgjkkkarma",
+   "relay_http": "200",
+   "relay_filas": 425,
+   "duplicados_nombre": 0,
+   "dryrun": {
+    "nuevos": 745,
+    "iguales": 363,
+    "conflictos": 15
+   },
+   "conflictos_nombres": [
+    "ciclo_real",
+    "gas_relay_dieguito_url",
+    "gas_relay_javier_url",
+    "gas_relay_jhuarcaya938_url",
+    "llm_gemini_key1",
+    "llm_groq_key4",
+    "llm_groq_key5",
+    "nodo_id",
+    "oracle_url",
+    "panteon_url",
+    "phi_pool_v1",
+    "phi_real",
+    "primario_url",
+    "self_anon",
+    "sustrato_owner"
+   ],
+   "venice_en_destino": 26
+  }
+ },
+ "coord_filas": 1157,
+ "coord_alcance": 1123,
+ "coord_duplicados_nombre": 0,
+ "coord_exclusiones_presentes": [
+  "golden_keys_estado_oct24",
+  "llm_gemini_estado",
+  "llm_keys_vivas_oct19",
+  "llm_pool_union_v1",
+  "llm_pool_union_v2"
+ ],
+ "coord_guion_bajo": 29,
+ "fecha_fin_utc": "2026-12-10T15:10:43.541300+00:00"
+}
