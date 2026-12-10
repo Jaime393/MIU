@@ -1,0 +1,341 @@
+{
+ "fecha": "2026-12-10T07:55:32.335865+00:00",
+ "sondas": {
+  "heartbeat_24h_ts": {
+   "http": "200",
+   "n": 94
+  },
+  "heartbeat_huecos_gt1200s": [
+   {
+    "entre": [
+     "2026-12-09T19:57:28.187+00:00",
+     "2026-12-09T20:27:24.967+00:00"
+    ],
+    "gap_s": 1797
+   },
+   {
+    "entre": [
+     "2026-12-10T00:57:19.988+00:00",
+     "2026-12-10T01:27:34.406+00:00"
+    ],
+    "gap_s": 1814
+   }
+  ],
+  "heartbeat_primero": "2026-12-09T07:57:14.441+00:00",
+  "heartbeat_ultimo": "2026-12-10T07:42:24.452+00:00",
+  "gh_miu-ecosistema": {
+   "http": "200",
+   "total_count": 6773,
+   "n_leidos": 100,
+   "c24_n": 81,
+   "c24_eventos": {
+    "schedule": 30,
+    "dynamic": 14,
+    "workflow_dispatch": 37
+   },
+   "c24_conclusiones": {
+    "failure": 3,
+    "success": 78
+   },
+   "c24_mas_reciente": "2026-12-10T07:39:37Z",
+   "savia_runs": [
+    [
+     "2026-12-10T03:25:38Z",
+     "miu-savia-bridge",
+     "schedule",
+     "success",
+     "completed"
+    ],
+    [
+     "2026-12-09T11:47:41Z",
+     "miu-savia-bridge",
+     "schedule",
+     "success",
+     "completed"
+    ]
+   ]
+  },
+  "gh_MIU": {
+   "http": "200",
+   "total_count": 9729,
+   "n_leidos": 100,
+   "c24_n": 100,
+   "c24_eventos": {
+    "schedule": 4,
+    "push": 96
+   },
+   "c24_conclusiones": {
+    "null": 1,
+    "success": 98,
+    "failure": 1
+   },
+   "c24_mas_reciente": "2026-12-10T07:55:44Z",
+   "savia_runs": []
+  },
+  "gh_wf_miu-ecosistema": {
+   "http": "200",
+   "total_count": 31,
+   "n": 31,
+   "nombres": [
+    [
+     "Signal evaluador-admision update",
+     "active",
+     ".github/workflows/evaluador-admision-signal.yml"
+    ],
+    [
+     "HF — Update dataset READMEs and brain backup",
+     "active",
+     ".github/workflows/hf-docs-update.yml"
+    ],
+    [
+     "LLM Key Prober (autonomo)",
+     "active",
+     ".github/workflows/llm-key-prober.yml"
+    ],
+    [
+     "LLM Pool Probe (disparar con keys desde relay)",
+     "active",
+     ".github/workflows/llm-pool-probe.yml"
+    ],
+    [
+     "MIU harvest and probe contracts",
+     "active",
+     ".github/workflows/llm-probe-contracts.yml"
+    ],
+    [
+     "miu-autocura",
+     "active",
+     ".github/workflows/miu-autocura.yml"
+    ],
+    [
+     "miu-bot-audit",
+     "active",
+     ".github/workflows/miu-bot-audit.yml"
+    ],
+    [
+     "miu-cablear-oracle-v28",
+     "active",
+     ".github/workflows/miu-cablear-oracle-v28.yml"
+    ],
+    [
+     "MIU Corpus Sync Push V270",
+     "active",
+     ".github/workflows/miu-corpus-push.yml"
+    ],
+    [
+     "MIU Ecosystem Pulse V269",
+     "active",
+     ".github/workflows/miu-ecosystem-pulse.yml"
+    ],
+    [
+     "miu-espejos",
+     "active",
+     ".github/workflows/miu-espejos.yml"
+    ],
+    [
+     "miu-expand-alcance",
+     "active",
+     ".github/workflows/miu-expand-alcance.yml"
+    ],
+    [
+     "miu-fix-direct",
+     "active",
+     ".github/workflows/miu-fix-direct.yml"
+    ],
+    [
+     "miu-fix-groq-alias",
+     "active",
+     ".github/workflows/miu-fix-groq-alias.yml"
+    ],
+    [
+     "miu-fix-now",
+     "active",
+     ".github/workflows/miu-fix-now.yml"
+    ],
+    [
+     "MIU Flow-ID Coverage Monitor",
+     "active",
+     ".github/workflows/miu-flow-id-monitor.yml"
+    ],
+    [
+     "miu-guardian-flujo",
+     "active",
+     ".github/workflows/miu-guardian-flujo.yml"
+    ],
+    [
+     "miu-instalar-reconciliador",
+     "active",
+     ".github/workflows/miu-instalar-reconciliador.yml"
+    ],
+    [
+     "miu-install-ciclo-sync-cron",
+     "active",
+     ".github/workflows/miu-install-ciclo-sync-cron.yml"
+    ],
+    [
+     "miu-mundo",
+     "active",
+     ".github/workflows/miu-mundo.yml"
+    ],
+    [
+     "MIU Observabilidad V270",
+     "active",
+     ".github/workflows/miu-observabilidad-v270.yml"
+    ],
+    [
+     "miu-oracle-update",
+     "active",
+     ".github/workflows/miu-oracle-update.yml"
+    ],
+    [
+     "MIU Pulse COMPLETO V2",
+     "active",
+     ".github/workflows/miu-pulse-v2.yml"
+    ],
+    [
+     "MIU Enjambre Pulse V269b",
+     "active",
+     ".github/workflows/miu-pulse.yml"
+    ],
+    [
+     "miu-savia-bridge",
+     "active",
+     ".github/workflows/miu-savia-bridge.yml"
+    ],
+    [
+     "MIU Self-Diagnosis (autonomo)",
+     "active",
+     ".github/workflows/miu-self-diagnosis.yml"
+    ],
+    [
+     "MIU State Writer V270",
+     "active",
+     ".github/workflows/miu-state-writer.yml"
+    ],
+    [
+     "miu-status",
+     "active",
+     ".github/workflows/miu-status.yml"
+    ],
+    [
+     "miu-navegador",
+     "active",
+     ".github/workflows/navegador.yml"
+    ],
+    [
+     "TG Webhook Register (autonomo)",
+     "active",
+     ".github/workflows/tg-webhook-register.yml"
+    ],
+    [
+     "pages-build-deployment",
+     "active",
+     "dynamic/pages/pages-build-deployment"
+    ]
+   ]
+  },
+  "gh_wf_MIU": {
+   "http": "200",
+   "total_count": 14,
+   "n": 14,
+   "nombres": [
+    [
+     "Edge Compute",
+     "active",
+     ".github/workflows/edge.yml"
+    ],
+    [
+     "Sync MIU Corpus to HuggingFace Hub",
+     "active",
+     ".github/workflows/hf_sync.yml"
+    ],
+    [
+     "MIU AI Pool Pulse V2",
+     "active",
+     ".github/workflows/miu-ai-pool-pulse.yml"
+    ],
+    [
+     "MIU Auto-Deploy Sin PAT",
+     "active",
+     ".github/workflows/miu-auto-deploy.yml"
+    ],
+    [
+     "MIU Corpus Normalizador",
+     "active",
+     ".github/workflows/miu-corpus-normalizador.yml"
+    ],
+    [
+     "MIU Email Relay V1",
+     "active",
+     ".github/workflows/miu-email-relay.yml"
+    ],
+    [
+     "MIU Intenciones Consumidor V1",
+     "active",
+     ".github/workflows/miu-intenciones-consumidor.yml"
+    ],
+    [
+     "MIU Pattern Evolution V1",
+     "active",
+     ".github/workflows/miu-pattern-evolution.yml"
+    ],
+    [
+     "MIU Enjambre Pulse V270",
+     "active",
+     ".github/workflows/miu-pulse.yml"
+    ],
+    [
+     "MIU Swarm Brain V1",
+     "active",
+     ".github/workflows/miu-swarm-brain.yml"
+    ],
+    [
+     "MIU Model Evaluation",
+     "active",
+     ".github/workflows/model_eval.yml"
+    ],
+    [
+     "OpenHands Resolver",
+     "active",
+     ".github/workflows/openhands_resolver.yml"
+    ],
+    [
+     "Pipeline Entrenamiento",
+     "active",
+     ".github/workflows/train.yml"
+    ],
+    [
+     "Validate Artifacts V1",
+     "active",
+     ".github/workflows/validate-artifacts.yml"
+    ]
+   ]
+  }
+ },
+ "mgmt": {
+  "net_retencion": {
+   "http": "201",
+   "raw": "[{\"n_total\":124,\"min_created\":\"2026-12-10 02:00:00.154123+00\",\"max_created\":\"2026-12-10 07:55:00.098344+00\",\"n_antes_0153\":0,\"n_desde_0153\":124}]"
+  },
+  "net_ventana_0630": {
+   "http": "201",
+   "raw": "[{\"id\":9960,\"status_code\":503,\"err\":\"\",\"created\":\"2026-12-10 06:30:00.161962+00\"},{\"id\":9961,\"status_code\":null,\"err\":\"Couldn't resolve host name\",\"created\":\"2026-12-10 06:30:00.161962+00\"},{\"id\":9962,\"status_code\":503,\"err\":\"\",\"created\":\"2026-12-10 06:30:00.161962+00\"},{\"id\":9963,\"status_code\":200,\"err\":\"\",\"created\":\"2026-12-10 06:30:01.965408+00\"},{\"id\":9964,\"status_code\":200,\"err\":\"\",\"created\":\"2026-12-10 06:30:01.965408+00\"},{\"id\":9965,\"status_code\":200,\"err\":\"\",\"created\":\"2026-12-10 06:30:01.965408+00\"},{\"id\":9966,\"status_code\":200,\"err\":\"\",\"created\":\"2026-12-10 06:30:01.965408+00\"},{\"id\":9967,\"status_code\":200,\"err\":\"\",\"created\":\"2026-12-10 06:30:01.965408+00\"},{\"id\":9968,\"status_code\":200,\"err\":\"\",\"created\":\"2026-12-10 06:30:01.965408+00\"},{\"id\":9969,\"status_code\":200,\"err\":\"\",\"created\":\"2026-12-10 06:30:01.965408+00\"},{\"id\":9970,\"status_code\":200,\"err\":\"\",\"created\":\"2026-12-10 06:30:01.965408+00\"},{\"id\":9971,\"status_code\":200,\"err\":\"\",\"created\":\"2026-12-10 06:30:01.965408+00\"}]"
+  },
+  "net_ventana_0030": {
+   "http": "201",
+   "raw": "[{\"n\":0,\"n200\":0}]"
+  },
+  "net_por_hora": {
+   "http": "201",
+   "raw": "[{\"hora\":\"2026-12-10 02:00:00+00\",\"n\":19,\"n200\":0,\"n_sin_resp\":17},{\"hora\":\"2026-12-10 03:00:00+00\",\"n\":19,\"n200\":0,\"n_sin_resp\":13},{\"hora\":\"2026-12-10 04:00:00+00\",\"n\":19,\"n200\":0,\"n_sin_resp\":14},{\"hora\":\"2026-12-10 05:00:00+00\",\"n\":19,\"n200\":0,\"n_sin_resp\":4},{\"hora\":\"2026-12-10 06:00:00+00\",\"n\":29,\"n200\":9,\"n_sin_resp\":7},{\"hora\":\"2026-12-10 07:00:00+00\",\"n\":19,\"n200\":1,\"n_sin_resp\":14}]"
+  },
+  "distribuidor_envios": {
+   "http": "201",
+   "raw": "[{\"estado\":\"ok\",\"proveedor\":\"gemini\",\"n\":18,\"max_encolado\":\"2026-12-10 00:30:00.130595+00\",\"max_verificado\":\"2026-12-10 06:30:00.13518+00\"},{\"estado\":\"ok\",\"proveedor\":\"github\",\"n\":9,\"max_encolado\":\"2026-12-09 18:46:19.807994+00\",\"max_verificado\":\"2026-12-09 18:47:21.115176+00\"},{\"estado\":\"pendiente\",\"proveedor\":\"github\",\"n\":9,\"max_encolado\":\"2026-12-10 06:30:00.13518+00\",\"max_verificado\":null},{\"estado\":\"ok\",\"proveedor\":\"groq\",\"n\":9,\"max_encolado\":\"2026-12-09 18:49:11.025695+00\",\"max_verificado\":\"2026-12-10 00:30:00.130595+00\"},{\"estado\":\"ok\",\"proveedor\":\"hf\",\"n\":9,\"max_encolado\":\"2026-12-09 18:47:21.115176+00\",\"max_verificado\":\"2026-12-09 18:49:11.025695+00\"}]"
+  },
+  "distribuidor_recientes": {
+   "http": "201",
+   "raw": "[{\"proveedor\":\"github\",\"ref_destino\":\"qayrfuuvwnbikesqyhwo\",\"request_id\":9971,\"estado\":\"pendiente\",\"status_code\":null,\"encolado_ts\":\"2026-12-10 06:30:00.13518+00\",\"verificado_ts\":null},{\"proveedor\":\"github\",\"ref_destino\":\"prygdcqyvjdejjsdlafs\",\"request_id\":9970,\"estado\":\"pendiente\",\"status_code\":null,\"encolado_ts\":\"2026-12-10 06:30:00.13518+00\",\"verificado_ts\":null},{\"proveedor\":\"github\",\"ref_destino\":\"oxnisuqycclgjkkkarma\",\"request_id\":9969,\"estado\":\"pendiente\",\"status_code\":null,\"encolado_ts\":\"2026-12-10 06:30:00.13518+00\",\"verificado_ts\":null},{\"proveedor\":\"github\",\"ref_destino\":\"nrlzomttwyrenjmbqlkj\",\"request_id\":9968,\"estado\":\"pendiente\",\"status_code\":null,\"encolado_ts\":\"2026-12-10 06:30:00.13518+00\",\"verificado_ts\":null},{\"proveedor\":\"github\",\"ref_destino\":\"hwvznynuyxkxzvkzcuhn\",\"request_id\":9967,\"estado\":\"pendiente\",\"status_code\":null,\"encolado_ts\":\"2026-12-10 06:30:00.13518+00\",\"verificado_ts\":null},{\"proveedor\":\"github\",\"ref_destino\":\"gsfqmrvjpeszasxyyelw\",\"request_id\":9966,\"estado\":\"pendiente\",\"status_code\":null,\"encolado_ts\":\"2026-12-10 06:30:00.13518+00\",\"verificado_ts\":null},{\"proveedor\":\"github\",\"ref_destino\":\"dypqkmseafwhjzigkxrm\",\"request_id\":9965,\"estado\":\"pendiente\",\"status_code\":null,\"encolado_ts\":\"2026-12-10 06:30:00.13518+00\",\"verificado_ts\":null},{\"proveedor\":\"github\",\"ref_destino\":\"cgogbodocwptbfftxjpc\",\"request_id\":9964,\"estado\":\"pendiente\",\"status_code\":null,\"encolado_ts\":\"2026-12-10 06:30:00.13518+00\",\"verificado_ts\":null},{\"proveedor\":\"github\",\"ref_destino\":\"axgivfmedgnyfktknmfl\",\"request_id\":9963,\"estado\":\"pendiente\",\"status_code\":null,\"encolado_ts\":\"2026-12-10 06:30:00.13518+00\",\"verificado_ts\":null},{\"proveedor\":\"gemini\",\"ref_destino\":\"qayrfuuvwnbikesqyhwo\",\"request_id\":9847,\"estado\":\"ok\",\"status_code\":200,\"encolado_ts\":\"2026-12-10 00:30:00.130595+00\",\"verificado_ts\":\"2026-12-10 06:30:00.13518+00\"},{\"proveedor\":\"gemini\",\"ref_destino\":\"prygdcqyvjdejjsdlafs\",\"request_id\":9846,\"estado\":\"ok\",\"status_code\":200,\"encolado_ts\":\"2026-12-10 00:30:00.130595+00\",\"verificado_ts\":\"2026-12-10 06:30:00.13518+00\"},{\"proveedor\":\"gemini\",\"ref_destino\":\"oxnisuqycclgjkkkarma\",\"request_id\":9845,\"estado\":\"ok\",\"status_code\":200,\"encolado_ts\":\"2026-12-10 00:30:00.130595+00\",\"verificado_ts\":\"2026-12-10 06:30:00.13518+00\"}]"
+  }
+ }
+}
